@@ -1,0 +1,34 @@
+#!/usr/bin/env python3
+"""Haber dosyasını denetler ve liste.json'a ekler: python3 ekle.py ID [ID...]"""
+import json, re, sys, pathlib
+K = pathlib.Path(__file__).parent
+KAT = "gundem politika ekonomi dunya spor magazin teknoloji saglik yasam egitim kultur-sanat otomotiv yerel".split()
+def denetle(i):
+    h = []
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d-[a-z0-9-]{3,100}", i): h.append("ID biçimi yanlış")
+    a = json.loads((K / "haberler" / f"{i}.json").read_text("utf-8"))
+    for k in ("baslik", "slug", "ozet", "kategori", "icerik"):
+        if not isinstance(a.get(k), str) or not a[k].strip(): return [f"eksik alan: {k}"]
+    if len(a["baslik"]) > 70: h.append(f"başlık {len(a['baslik'])} karakter (en çok 70)")
+    if not 90 <= len(a["ozet"]) <= 160: h.append(f"özet {len(a['ozet'])} karakter (90-160)")
+    if a["kategori"] not in KAT: h.append("kategori yok")
+    if not re.fullmatch(r"[a-z0-9-]{5,80}", a["slug"]): h.append("slug biçimi yanlış")
+    n = len(re.sub(r"<[^>]+>|\[[^\]]+\]", " ", a["icerik"]).split())
+    if n < 250: h.append(f"metin {n} kelime (en az 250)")
+    if re.search(r"<(a|script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
+    if "tarih" in a and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", a["tarih"]): h.append("tarih biçimi yanlış")
+    g = a.get("gorsel") or {}
+    if not all(g.get(k) for k in ("dosya", "alt", "aciklama")): h.append("görsel bilgisi eksik")
+    for d in K.glob("haberler/*.json"):
+        if d.stem != i and json.loads(d.read_text("utf-8")).get("slug") == a["slug"]: h.append(f"slug kullanılmış: {d.stem}")
+    return h
+ids = sys.argv[1:] or sys.exit("Kullanım: python3 ekle.py ID")
+hata = {i: h for i in ids if (h := denetle(i))}
+if hata: sys.exit("HATA " + json.dumps(hata, ensure_ascii=False, indent=1))
+p = K / "liste.json"; L = json.loads(p.read_text("utf-8"))
+for i in ids:
+    e = next((x for x in L if x["id"] == i), None)
+    v = e["surum"] + 1 if e else 1
+    if e: L.remove(e)          # güncellenen haber sona taşınır (site son 200 kaydı okur)
+    L.append({"id": i, "surum": v}); print("eklendi", i, "sürüm", v)
+p.write_text("[\n" + ",\n".join(json.dumps(x) for x in L) + "\n]\n", "utf-8")
