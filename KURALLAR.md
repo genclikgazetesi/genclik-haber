@@ -15,6 +15,7 @@ Fragman: `[gg_video id="YOUTUBE_ID" baslik="Başlık"]` (yalnızca yapımcının
 - Dış haber sitesine bağlantı verilmez; bilginin asıl sahibi metinde anılır ("AFAD'a göre").
 - Aynı konu ikinci kez yazılmaz; gelişme varsa mevcut haber güncellenir.
 - Görsel: konuyla ilgili yer, nesne, bina fotoğrafı. Tanınmış ya da özel kişilerin fotoğrafı kullanılmaz. Arşiv ya da temsilî ise açıklamada yazılır. Yazılı kart yapılmaz.
+- Görsel güncel görünmeli: son 5-6 yılda çekilmiş, net, renkli, yüksek çözünürlüklü fotoğraf seç. Aramaya yıl ekle (2022, 2023, 2024, 2025, 2026) ve adında yeni tarih geçen dosyaları adayların başına koy. Adından ya da açıklamasından eski olduğu anlaşılan (siyah beyaz, 2015 öncesi, taranmış, kartpostal) dosyaları kullanma; istisna yalnızca tarih konulu haberlerdir. Tarihi belirsiz dosyayı ancak daha iyisi yoksa en sona yaz.
 
 ## `onay: true` zorunlu olanlar
 Bir kişiyi ya da kurumu suçlayan veya suçla ilişkilendiren haber, siyasi tartışma, can kaybı sayısı çelişen olay, çocukların mağdur olduğu olay, tek kaynaklı iddia. İntihar haberi yazılmaz.
