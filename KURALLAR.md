@@ -183,6 +183,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Deprem: Seismogram at Weston Observatory.JPG, Historischer Seismograph.jpg
 - Maden: Coal lumps.jpg, Lumps of coal.jpg, Coal miner hard hat with headlamp..jpg
 - Bilim, laboratuvar: Compound Microscope Image.jpg
+- Galatasaray: Galatasaray Nef Stadium entrance 2022.jpg, Galatasaray Arena North-West Corner.jpg, Galatasaray Nef Stadium 2022 (2).jpg
 - TFF: TFFRivaFacility (1).jpg; Beşiktaş: Vodafone Park.jpg, Tüpraş Stadyumu 20231011 2.jpg
 - Mahkeme, dava: Legal Gavel (27571702173).jpg, Don’t let the gavel scare you (5442878).jpg
 - Altın: Gold bullion bars.jpg, Gold-295938.jpg
