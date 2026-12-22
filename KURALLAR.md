@@ -6,21 +6,35 @@
 3. `git pull --rebase` sonrası `main` dalına gönder. Site 10 dakikada bir bakar.
 
 ## Alanlar
-`baslik` (en çok 70 karakter), `slug`, `ozet` (110-155 karakter; aşağıdaki Özet kuralı), `kategori` (gundem, politika, ekonomi, dunya, spor, magazin, teknoloji, saglik, yasam, egitim, kultur-sanat, otomotiv, yerel), `etiketler` (2-4; son dakika haberinde "Son dakika"), `icerik` (HTML: p, h2, ul, ol, table, strong), isteğe bağlı `tarih` ("YYYY-AA-GGTSS:DD", Türkiye saati, ileri saatte yayın), isteğe bağlı `onay: true` (sahibin onayını bekler), `gorsel` {`dosya`: Wikimedia Commons'taki tam dosya adlarından 3-6 aday (liste), `alt`, `aciklama`}. Site lisansı açık, yatay ve en az 1000 piksel olan ilk adayı kullanır; künye ve lisansı kendisi yazar. Hiçbiri uymazsa haber yayınlanmaz, onay bekler. Dosya adlarını yalnızca arama sonuçlarından (commons.wikimedia.org) aynen al, uydurma. Bütün adaylar aynı konuyu göstermeli.
+`baslik` (en çok 70 karakter), `slug`, `ozet` (180-320 karakter; aşağıdaki Giriş metni kuralı), `kategori` (gundem, politika, ekonomi, dunya, spor, magazin, teknoloji, saglik, yasam, egitim, kultur-sanat, otomotiv, yerel), `etiketler` (2-4; son dakika haberinde "Son dakika"), `icerik` (HTML: p, h2, ul, ol, table, strong), isteğe bağlı `tarih` ("YYYY-AA-GGTSS:DD", Türkiye saati, ileri saatte yayın), isteğe bağlı `onay: true` (sahibin onayını bekler), `gorsel` {`dosya`: Wikimedia Commons'taki tam dosya adlarından 3-6 aday (liste), `alt`, `aciklama`}. Site lisansı açık, yatay ve en az 1000 piksel olan ilk adayı kullanır; künye ve lisansı kendisi yazar. Hiçbiri uymazsa haber yayınlanmaz, onay bekler. Dosya adlarını yalnızca arama sonuçlarından (commons.wikimedia.org) aynen al, uydurma. Bütün adaylar aynı konuyu göstermeli.
 Fragman: `[gg_video id="YOUTUBE_ID" baslik="Başlık"]` (yalnızca yapımcının resmî kanalı).
 
 ## Yazım
 - Her olgu, sayfası açılmış en az iki kaynaktan ya da resmî açıklamadan doğrulanır. Çelişen bilgi kesinmiş gibi yazılmaz.
-- Metin tamamen özgün, kısa haber 250-350, ayrıntılı haber 350-600 kelime, 2-6 ara başlıklı; okura iş gören bilgi (tablo, tarih, adım) içerir. Dolgu cümle yok.
+- Metin tamamen özgün, 2-6 ara başlıklı (uzunluk için aşağıdaki "Dil, derinlik ve uzunluk"); okura iş gören bilgi (tablo, tarih, adım) içerir. Dolgu cümle yok.
 - Dış haber sitesine bağlantı verilmez; bilginin asıl sahibi metinde anılır ("AFAD'a göre").
 - Aynı konu ikinci kez yazılmaz; gelişme varsa mevcut haber güncellenir.
 - Görsel: konuyla ilgili yer, nesne, bina fotoğrafı. Tanınmış ya da özel kişilerin fotoğrafı kullanılmaz. Arşiv ya da temsilî ise açıklamada yazılır. Yazılı kart yapılmaz.
 - Görsel güncel görünmeli: son 5-6 yılda çekilmiş, net, renkli, yüksek çözünürlüklü fotoğraf seç. Aramaya yıl ekle (2022, 2023, 2024, 2025, 2026) ve adında yeni tarih geçen dosyaları adayların başına koy. Adından ya da açıklamasından eski olduğu anlaşılan (siyah beyaz, 2015 öncesi, taranmış, kartpostal) dosyaları kullanma; istisna yalnızca tarih konulu haberlerdir. Tarihi belirsiz dosyayı ancak daha iyisi yoksa en sona yaz.
 
-## Özet kuralı (başlığın altındaki metin, Sercan'ın isteği)
-Bir ya da iki tam, doğal cümle. Okur yalnızca bunu okusa da haberi anlasın: en önemli bilgiyi ve somut sonucu söyle. Başlığı tekrar etme, bir şey ekle. "Ne zaman, kaç gün, kimler, nasıl?" gibi arama sorusu dizme, "İşte detaylar" yazma. Aranan ana kelime cümlenin içinde doğal geçsin.
-- Kötü: "Hangi yaşa ne kadar verilecek, geri ödeme nasıl, kimler başvurabilir? 2027 tutarları ve şartlar."
-- İyi: "Faizsiz evlilik kredisi ocakta 50 bin lira artıyor. İkisi de 18-25 yaşında olan çiftler 300 bin, diğerleri 250 bin lira alabilecek."
+## Giriş metni kuralı (`ozet`; başlığın altında büyük harflerle görünen metin, Sercan'ın isteği, 22 Aralık 2026)
+Bu metin bilgi notu değil, yazının GİRİZGÂHIDIR: iyi bir gazetenin deneyimli yazı işleri müdürünün kaleminden çıkmış gibi. 2-3 cümle, 180-320 karakter.
+- İlk cümle haberin özünü ve asıl bilgiyi verir. İkinci cümle anlamını açar: neyi değiştirdiğini, hangi gerilimi ya da soruyu taşıdığını, neden önemli olduğunu. Cümleler birbirine bağlı aksın.
+- Kopuk bilgi kırıntılarını yan yana dizme. Yaş, tarih, görev süresi gibi künye bilgisi ancak cümleye anlam katıyorsa girer.
+- Başlığı ve ilk paragrafı tekrar etme. İlk paragraf girizgâhın bıraktığı yerden devam eder.
+- Süs değil isabet: içi boş övgü, klişe ("gönüllerde taht kurdu", "adından söz ettirdi", "damga vurdu"), ünlem, üç nokta, soru yığını yok. Doğrulanmamış yorum yok. Ölüm ve afet haberinde sade ve ağırbaşlı ol, edebiyat yapma.
+- Kötü: "Tarihi geniş kitlelere sevdiren İlber Ortaylı, 13 Mart 2026'da 78 yaşında hayatını kaybetti. Yedi yıl Topkapı Sarayı Müzesi'ni yönetti."
+- İyi: "Tarihi akademinin dışına taşıyıp gündelik sohbetin konusu yapan İlber Ortaylı, geride kitaplarından fazlasını bıraktı. Arşivlerden Topkapı Sarayı'na uzanan hayatı, bir bilim insanının toplumla nasıl konuşabileceğinin de hikâyesi."
+- Kötü: "Faizsiz evlilik kredisi 50 bin lira artıyor. İkisi de 18-25 yaşında olan çiftler 300 bin lira alacak."
+- İyi: "Yeni yılda evlenecek gençlere verilen faizsiz kredi 300 bin liraya kadar çıkıyor. Ancak tutarı artık çiftin yaşı belirliyor: 25 yaşın altındakilerle birkaç yaş büyükler arasında 50 bin liralık fark var."
+
+## Dil, derinlik ve uzunluk (Sercan'ın isteği, 22 Aralık 2026; görev metnindeki eski kelime sayılarının yerine geçer)
+Okur eğitimli, seçici ve meraklıdır. Dil berrak, ölçülü, olgun; cümle uzunlukları değişken; kelime seçimi özenli. Basitleştiren, öğretmen edasıyla konuşan, madde madde sıralayan metin yazma.
+- Kısa haber 450-600, ayrıntılı haber 700-1.000, kişi yazısı ve dizi rehberi 900-1.400 kelime. Son dakika haberi ilk anda 250 kelimeyle girilebilir, bilgi geldikçe 450'nin üstüne çıkarılır.
+- Uzunluk tekrardan değil derinlikten gelir. Şunlardan konuya uyanları ekle: olayın arka planı ve buraya nasıl gelindiği, geçmiş yıllarla ya da başka ülkelerle karşılaştırma, kimin nasıl etkileneceği, uzmanların ya da tarafların ayrıştığı nokta, henüz bilinmeyenler, bundan sonraki takvim.
+- Her paragraf yeni bir bilgi ya da düşünce taşısın. Aynı bilgi girişte, tabloda ve metinde üç kez söylenmez; tablo varsa metin tabloyu yorumlar.
+- Ana anlatım paragraftır. Liste ve tablo yalnızca karşılaştırma, takvim ya da adım için. İki cümlelik ara başlık altları bırakma.
+- Doğrulanmış malzeme 450 kelimeyi doldurmuyorsa şişirme; konu haber değeri taşımıyordur, başka konu seç.
 
 Etiket sayısı: 3-4. Yalnızca haberde gerçekten geçen kişi, kurum, yer ve konu adları; daha fazlası arama sıralamasına katkı vermez.
 
@@ -55,7 +69,7 @@ Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, m
 Dosya yazıları, tarafsız siyaset haberleri ve siyasetçi biyografileri doğrudan yayınlanır. `onay: true` yalnızca şunlarda kalır: adı belli bir kişi ya da kurumu suçlayan veya suçla ilişkilendiren haber, can kaybı sayısı kaynaklarda çelişen olay, mağdur çocukların yer aldığı olay, tek kaynaklı iddia.
 
 ## Canlı akış (22 Aralık 2026, Sercan'ın isteği)
-Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 haber. Her saatte biri ayrıntılı, biri kısa haber (250-350 kelime) olabilir.
+Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 haber. Her saatte biri ayrıntılı, biri kısa haber olabilir.
 - Sürekli okunan konular: hava ve uyarılar, zam ve akaryakıt, altın ve döviz, maaş-emekli-asgari ücret, memur alımı ve sınav takvimi, maç sonucu ve programı, transfer (yalnızca resmî açıklama), dizi ve film, telefon ve uygulama yenilikleri, sağlık önerisi (uzman ya da kurum), ulaşım, resmî karar, dünyadan ilginç haber.
 - Son saatlerin haberini seç; dünden kalan haberi yalnızca yeni bir bilgi varsa yaz.
 - Başlık merak uyandırabilir ama yanıltamaz: asıl bilgiyi saklama ("O isim açıkladı!" gibi), üç nokta ve ünlem kullanma, tık tuzağı kurma.

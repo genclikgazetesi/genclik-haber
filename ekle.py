@@ -12,16 +12,18 @@ def denetle(i):
     if a.get("yama"):
         oz = a.get("ozet")
         if not a.get("slug") or not (gorsel_ok() if g else oz): h.append("yama için slug ve görsel ya da özet gerekli")
-        if oz and not 90 <= len(oz) <= 160: h.append(f"özet {len(oz)} karakter (90-160)")
+        if oz and not 170 <= len(oz) <= 330: h.append(f"giriş metni {len(oz)} karakter (170-330)")
         return h
     for k in ("baslik", "slug", "ozet", "kategori", "icerik"):
         if not isinstance(a.get(k), str) or not a[k].strip(): return [f"eksik alan: {k}"]
     if len(a["baslik"]) > 70: h.append(f"başlık {len(a['baslik'])} karakter (en çok 70)")
-    if not 90 <= len(a["ozet"]) <= 160: h.append(f"özet {len(a['ozet'])} karakter (90-160)")
+    if not 170 <= len(a["ozet"]) <= 330: h.append(f"giriş metni {len(a['ozet'])} karakter (170-330)")
     if a["kategori"] not in KAT: h.append("kategori yok")
     if not re.fullmatch(r"[a-z0-9-]{5,80}", a["slug"]): h.append("slug biçimi yanlış")
     n = len(re.sub(r"<[^>]+>|\[[^\]]+\]", " ", a["icerik"]).split())
-    if n < 250: h.append(f"metin {n} kelime (en az 250)")
+    # 22 Aralık 2026 öncesi/ilk gün haberleri eski uzunlukta güncellenebilir.
+    alt = 220 if i < "2026-12-23" or "Son dakika" in (a.get("etiketler") or []) else 430
+    if n < alt: h.append(f"metin {n} kelime (en az {alt})")
     if re.search(r"<(script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
     ic = re.findall(r'<a href="https://www\.genclikgazetesi\.com/[a-z0-9-]{5,90}/">', a["icerik"])
     if len(ic) != len(re.findall(r"<a\b", a["icerik"], re.I)): h.append("yalnızca sitedeki haberlere bağlantı verilebilir")
