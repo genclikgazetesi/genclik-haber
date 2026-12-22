@@ -198,3 +198,6 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Yağmur, hava durumu (İstanbul): 7971274 (İstiklal ve tramvay), 40378030, 7635646, 33411997, 34267924, 19207646
 - Sel, su baskını: 28447757, 28447763, 14562092, 17682749
 - Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066
+- Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
+- Sınav, YKS, LGS, ÖSYM (yüzsüz): 6683391, 6683393, 6683394, 6684222, 6684268, 6684209
+- İlaç, eczane: 37330388, 5452239, 3873149, 3873146, 7034131, 3873143
