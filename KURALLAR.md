@@ -62,7 +62,7 @@ Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 
 - Sayıyı doldurmak için kalite düşürülmez. Doğrulanmış ikinci haber yoksa bir haber yeter.
 
 ## Google'da anlık arananlar (konu seçiminde ilk ölçüt, Sercan'ın isteği, 22 Aralık 2026)
-Her çalışmada konu seçmeden önce şu sayfayı WebFetch ile aç: https://trends.google.com/trending/rss?geo=TR (o an Türkiye'de yükselen aramalar, yaklaşık hacim, ilgili haberler). Açılmazsa web aramasıyla o saatin en çok konuşulan konularını bul.
+Her çalışmada konu seçmeden önce şu sayfayı WebFetch ile aç: https://trends.google.com/trending/rss?geo=TR (o an Türkiye'de yükselen aramalar, yaklaşık hacim, ilgili haberler). ÖNEMLİ: Sayfa bazen aylar öncesinin kopyasını verir. Yayın tarihi (pubDate) bugünün tarihi değilse listeyi kullanma; adresin sonuna `&t=` ve o anki saat-dakikayı ekleyip bir kez daha dene. Yine eskiyse ya da açılmazsa web aramasıyla o saatin en çok konuşulan konularını bul.
 - Haberlerin en az yarısı bu listeden çıksın. Hacmi yüksek, son 6 saatte yükselmiş ve sitede henüz olmayan konu önce gelir.
 - Önce insanların NEDEN aradığını bul (maç, transfer, karar, dizi, ölüm, zam). Sebebi doğrulanamayan aramayı yazma; hacmi yüksek olsa da söylenti, ifşa, suçlama, intihar ve bahis konularına girme. Transferde yalnızca kulüp ya da oyuncu açıklaması haberdir, iddia "iddia" olarak ve sahibiyle anılır.
 - Aranan kişi tanınmıyorsa haberle birlikte "kimdir" bilgisi ver; yalnız kamuya açık bilgi.
