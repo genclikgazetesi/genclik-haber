@@ -99,3 +99,8 @@ Konya olayında güncel haber: 2026-12-22-konya-coken-bina-son-durum. 2026-12-22
 
 ## Son dakika taraması
 Hızlı bakış için https://www.turkiyegazetesi.com.tr/son-dakika (saatli liste) ve "son dakika" web araması kullanılır. TRT ve AA'nın RSS adresleri bazen saatler, günler öncesinin kopyasını verir; saat bugünün son saatleri değilse kullanma. Listede görülen başlık kaynak değildir, haber en az iki güvenilir kaynağın sayfasından doğrulanır. Ölen ve yaralanan özel kişilerin adı yazılmaz.
+
+## Günlük kategori planı (hedef, kota değil; değer testi önce gelir)
+Günlük haberler toplam 16-21: Gündem 4-5, Ekonomi 2-3, Spor 2-3, Dünya 1-2, Politika 1, Yaşam 1, Sağlık 1, Eğitim 1, Teknoloji 1, Magazin 1, Kültür-Sanat 0-1, Otomotiv ya da Yerel 1.
+Bunun dışında: kim kimdir ve dizi yazıları günde 4 (dosya günlerinde 2 + 1 dosya), son dakika haberleri gerektiği kadar.
+Her çalışmada bugün yayınlananları say, sayısı dolan kategoriden (son dakika hariç) yeni haber seçme, hiç girilmemiş kategoriye öncelik ver.
