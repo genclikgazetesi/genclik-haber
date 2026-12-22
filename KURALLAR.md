@@ -24,7 +24,7 @@ Bir kişiyi ya da kurumu suçlayan veya suçla ilişkilendiren haber, siyasi tar
 Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi eskidiyse önce onu güncelle: haber depodaysa aynı ID ile, ESKI-HABERLER.md'deyse sitedeki adresiyle (slug) güncelle. Yeni haber yazmak bundan sonra gelir.
 
 ## Görsel seçenekleri
-- `gorsel.pexels`: İngilizce kısa arama ("stethoscope on desk"). Yalnızca genel konularda (sağlık, yaşam, eğitim, ekonomi, teknoloji, yemek, hava) kullan; kişi değil nesne ya da mekân ara. Gerçek olay (deprem, kaza, yangın), belirli yer, kurum ve kulüp haberinde kullanma, orada Commons adayı ver. Yanına her zaman `dosya` adaylarını da yaz: Pexels anahtarı yoksa onlar kullanılır.
+- `gorsel.pexels` (Pexels ya da Pixabay'de aranır): İngilizce kısa arama ("stethoscope on desk"). Yalnızca genel konularda (sağlık, yaşam, eğitim, ekonomi, teknoloji, yemek, hava) kullan; kişi değil nesne ya da mekân ara. Gerçek olay (deprem, kaza, yangın), belirli yer, kurum ve kulüp haberinde kullanma, orada Commons adayı ver. Yanına her zaman `dosya` adaylarını da yaz: Pexels ya da Pixabay anahtarı yoksa onlar kullanılır.
 - Site Commons fotoğraflarında çekim yılına bakar: 2019 ve sonrası önceliklidir, 2016 öncesi kullanılmaz. Tarih konulu haberde `gorsel.eski: true` yaz.
 - Yayındaki haberin görselini de değiştirmek için `gorsel.yenile: true` ekleyip ekle.py'yi yeniden çalıştır.
 - Yalnızca görsel değiştirmek: `{"yama": true, "slug": "haberin-adresi", "gorsel": {...}}`.
