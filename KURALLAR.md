@@ -141,3 +141,6 @@ Zamanlanmış çalışmada ekranda kimse yoktur. Web araması sonucunda çıkmam
 
 ## liste.json çakışırsa
 İki çalışma aynı anda gönderirse `git pull --rebase` liste.json'da çakışma verir. Çözüm: `git checkout --ours liste.json` (rebase sırasında "ours" depodaki güncel listedir), kendi ID'lerin için `python3 ekle.py ID` komutunu yeniden çalıştır, `git add -A`, `GIT_EDITOR=true git rebase --continue`, gönder. Zorla gönderme (`--force`) yok.
+
+## Kurum ve kulüp haberinde görsel (Sercan'ın isteği, 22 Aralık 2026)
+Genel fotoğraf (top, çim saha, masa) koyma; görsel kurumu tanıtsın. Sıra: 1) o kurumun binası, tesisi, stadyumu, tabelası ya da bayrağı (Commons'ta gerçek fotoğraf; web aramasında dosya adını gör), 2) olayın geçtiği yer. Logoyu tek başına kapak yapma: logolar tescilli marka ve eser sayılır, serbest lisanslı değildir. Fotoğrafta tabelada görünmesinde sakınca yok. TFF için: TFFRivaFacility (1).jpg, TFFRivaFacility (6).jpg.
