@@ -37,6 +37,12 @@ def denetle(i):
 ids = sys.argv[1:] or sys.exit("Kullanım: python3 ekle.py ID")
 hata = {i: h for i in ids if (h := denetle(i))}
 if hata: sys.exit("HATA " + json.dumps(hata, ensure_ascii=False, indent=1))
+# Başlıkta düz kesme/tırnak paylaşım bağlantılarında &#8217; gibi kod olarak görünüyordu; tipografik hâle çevrilir.
+for i in ids:
+    f = K / "haberler" / f"{i}.json"; a = json.loads(f.read_text("utf-8")); b = a.get("baslik")
+    if b and ("'" in b or '"' in b):
+        a["baslik"] = re.sub(r'"([^"]*)"', "“\\1”", b).replace("'", "’")
+        f.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", "utf-8")
 p = K / "liste.json"; L = json.loads(p.read_text("utf-8"))
 for i in ids:
     e = next((x for x in L if x["id"] == i), None)
