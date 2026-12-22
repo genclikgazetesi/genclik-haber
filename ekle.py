@@ -37,9 +37,28 @@ def denetle(i):
 ids = sys.argv[1:] or sys.exit("Kullanım: python3 ekle.py ID")
 hata = {i: h for i in ids if (h := denetle(i))}
 if hata: sys.exit("HATA " + json.dumps(hata, ensure_ascii=False, indent=1))
+# Tablolar: telefonda sütun daralınca sözcük ortadan bölünmesin, yazı sola yaslansın.
+def tablo(m):
+    rows = re.findall(r"<tr\b.*?</tr>", m[0], re.S); ms = []; ilk = 1
+    for r in rows:
+        for n, c in enumerate(re.findall(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", r, re.S)):
+            s = re.sub(r"<[^>]+>|&#?\w+;", "x", c).strip(); w = max(map(len, s.split()), default=1)
+            if n == 0: ilk = max(ilk, w); w = max(w, len(s) if len(s) <= 15 else 9)
+            ms += [1] * (n + 1 - len(ms)); ms[n] = max(ms[n], w)
+    if sum(x * 0.51 + 1 for x in ms) > 21: ms[0] = ilk   # telefona sığmıyorsa ilk sütun iki satıra iner
+    def satir(r):
+        n = -1
+        def h(x):
+            nonlocal n; n += 1
+            return f'<{x[1]} style="min-width:{ms[n] * 0.51 + 1:.1f}em;text-align:left;vertical-align:top">'
+        return re.sub(r"<(t[hd])\b[^>]*>", h, r[0])
+    return re.sub(r"<tr\b.*?</tr>", satir, m[0], flags=re.S)
 # Başlıkta düz kesme/tırnak paylaşım bağlantılarında &#8217; gibi kod olarak görünüyordu; tipografik hâle çevrilir.
 for i in ids:
     f = K / "haberler" / f"{i}.json"; a = json.loads(f.read_text("utf-8")); b = a.get("baslik")
+    yeni = re.sub(r"<table\b.*?</table>", tablo, a.get("icerik") or "", flags=re.S)
+    if yeni != (a.get("icerik") or ""):
+        a["icerik"] = yeni; f.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", "utf-8")
     if b and ("'" in b or '"' in b):
         a["baslik"] = re.sub(r'"([^"]*)"', "“\\1”", b).replace("'", "’")
         f.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", "utf-8")
