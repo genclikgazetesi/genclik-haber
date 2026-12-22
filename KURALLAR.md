@@ -128,3 +128,11 @@ Görüntüsü önemli olan haberde (test, maç özeti, kurtarma, açıklama, fra
 ## Hesaplama araçları ve geri sayım
 Oran ve tarihler `araclar.json` dosyasında; site saatte bir okur. Yalnızca "hesaplama araçları güncellemesi" görevi ya da resmî tarih değişikliği haberi yazan çalışma değiştirir. Değerler resmî kaynaktan doğrulanır, biçim bozulmaz (bozuk bölüm yok sayılır).
 Konusu uyan haberde şu sayfalara bağlantı verilebilir (önce sayfanın sitede açıldığını kontrol et): vize-final-hesaplama, yks-net-hesaplama, lgs-net-hesaplama, brutten-nete-maas-hesaplama, maas-zam-hesaplama, kidem-tazminati-hesaplama, yillik-izin-hesaplama, kac-gun-kaldi, yks-kac-gun-kaldi, lgs-kac-gun-kaldi, ramazana-kac-gun-kaldi, yariyil-tatiline-kac-gun-kaldi.
+
+## İzin isteyen sayfalar (22 Aralık 2026; bütün zamanlanmış görevler için, diğer maddelerden önce gelir)
+Zamanlanmış çalışmada ekranda kimse yoktur. Web araması sonucunda çıkmamış bir adresi WebFetch ile açmak izin sorar ve çalışma dakikalarca bekleyip durur.
+- WebFetch ile yalnızca O ÇALIŞMADAKİ web araması sonuçlarında görünen adresleri aç. Google Trends RSS, mynet.com ana sayfaları, turkiyegazetesi.com.tr/son-dakika, YouTube oembed ve noembed adreslerini, aramada çıkmadıysa hiç deneme; bu dosyada ya da görev metninde yazması yetmez.
+- Bunların yerine: "son dakika", "Google Trends Türkiye bugün", "en çok aranan" ve "mynet haber" gibi 3-4 web araması yap, çıkan güncel haberlerden konu seç.
+- Video kanalı arama sonucunda (kanal adı ve başlık birlikte) açıkça görünmüyorsa video koyma, haberi videosuz yayınla.
+- Bir araç izin isterse ya da zaman aşımına uğrarsa aynı şeyi ikinci kez deneme, başka kaynakla devam et.
+- Depo: add_repo'yu her zaman `access: "push"` ile ve İLK iş olarak çağır. Gönderim reddedilirse add_repo'yu `push` ile bir kez daha çağırıp yeniden gönder. Yine olmazsa haberi ve hata metnini aynen son mesaja yaz.
