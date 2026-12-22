@@ -29,8 +29,20 @@ Bu metin bilgi notu değil, yazının GİRİZGÂHIDIR: iyi bir gazetenin deneyim
 - İyi: "Yeni yılda evlenecek gençlere verilen faizsiz kredi 300 bin liraya kadar çıkıyor. Ancak tutarı artık çiftin yaşı belirliyor: 25 yaşın altındakilerle birkaç yaş büyükler arasında 50 bin liralık fark var."
 
 ## Dil, derinlik ve uzunluk (Sercan'ın isteği, 22 Aralık 2026; görev metnindeki eski kelime sayılarının yerine geçer)
-Okur eğitimli, seçici ve meraklıdır. Dil berrak, ölçülü, olgun; cümle uzunlukları değişken; kelime seçimi özenli. Basitleştiren, öğretmen edasıyla konuşan, madde madde sıralayan metin yazma.
-- Kısa haber 450-600, ayrıntılı haber 650-900, kişi yazısı ve dizi rehberi 600-1.100 kelime. Örnek kişi yazıları: 2026-12-22-ilber-ortayli-kimdir ve 2026-12-22-ngolo-kante-kimdir; bu düzeyin altına düşme. Kaynakta olmayan duygu, sahne ya da "ilk kez" iddiası ekleme. Son dakika haberi ilk anda 250 kelimeyle girilebilir, bilgi geldikçe 450'nin üstüne çıkarılır.
+Sercan'ın eleştirisi: "Kısa kısa cümleler, bomboş gibi, sanki ilkokul çocuğu yazıyor. Kültürlü insanların okuduğunu, akademisyenlerin seviyesinde yazman gerektiğini unutma." Hedef üslup: nitelikli bir gazetenin pazar eki ya da saygın bir düşünce dergisi. Okur eğitimli, seçici, sabırlıdır; ona bilgi listesi değil, kurulmuş bir düşünce sunulur.
+ÜSLUP KURALLARI
+- Düşünceyi birden çok yargıyı bağlayan, akan cümlelerle kur. Neden-sonuç, karşıtlık, koşul ve zaman ilişkisini Türkçenin kendi araçlarıyla ver: -ken, -dıkça, -mekle birlikte, -sa da, -dığı için, -mak yerine, oysa, nitekim, üstelik, ne var ki, bu nedenle.
+- Aynı özneyle başlayan ardışık cümleleri birleştir. "X yaptı. X söyledi. Bu Y'dir." dizilişi YASAK.
+- Ortalama cümle 15-22 kelime. 9 kelimeden kısa cümle en çok yüzde 15; yalnızca vurgu için ve seyrek. En az beşte biri 20 kelimeden uzun. ekle.py bunu ölçer ve geçmeyeni reddeder. Ama yapay uzatma, noktalı virgülle yapıştırma da yok; cümle bir solukta okunabilmeli.
+- Paragraf 3-5 cümle ve tek bir düşünce taşır; ilk cümle savı kurar, sonrakiler onu açar, son cümle bir sonraki paragrafa bağlar.
+- Olguyu verdikten sonra anlamını söyle: neyin göstergesi, neyle çelişiyor, kime ne getiriyor. Yorum, metindeki veriden çıkmalı; veriyi aşan yargı yazılmaz.
+- Türkçe düşünerek kur; İngilizceden çeviri kokan kalıplardan kaçın ("tablo gösteriyor ki", "bu, ... anlamına geliyor", "gözler ... çevrildi", "masada", "kapıyı araladı"). Bir kalıbı yazıda ikinci kez kullanma.
+- Ara başlıkların yarıdan fazlası soru olmasın; en çok iki soru başlığı, kalanı içeriği özetleyen ifade.
+- Klişe, slogan, ünlem, okura "siz" diye ders verme yok. Ağdalı, eskimiş sözcüklerle de süslenmez; incelik açıklıktan gelir.
+ÖRNEK. Kötü: "Komisyon bugün toplandı. Rakam çıkmadı. TÜRK-İŞ toplantıya katılmadı. Talebi 46 bin lira."
+İyi: "Komisyon üçüncü kez toplanmasına karşın bir rakam üzerinde uzlaşamadı; işçi tarafını temsil etmesi gereken TÜRK-İŞ ise, yapısına itiraz ettiği bu kurulun toplantısına katılmak yerine 46 bin liralık talebini dışarıdan duyurmayı seçti."
+UZUNLUK
+- Kısa haber 450-600, ayrıntılı haber 650-900, kişi yazısı ve dizi rehberi 600-1.100 kelime. Örnek yazılar: 2026-12-22-ilber-ortayli-kimdir (kişi), 2026-12-22-asgari-ucret-ucuncu-toplanti-yapildi ve 2026-12-22-final-yapan-diziler (haber); yazmadan önce birini oku, bu düzeyin altına düşme. Kaynakta olmayan duygu, sahne ya da "ilk kez" iddiası ekleme. Son dakika haberi ilk anda 250 kelimeyle girilebilir, bilgi geldikçe 450'nin üstüne çıkarılır.
 - Uzunluk tekrardan değil derinlikten gelir. Şunlardan konuya uyanları ekle: olayın arka planı ve buraya nasıl gelindiği, geçmiş yıllarla ya da başka ülkelerle karşılaştırma, kimin nasıl etkileneceği, uzmanların ya da tarafların ayrıştığı nokta, henüz bilinmeyenler, bundan sonraki takvim.
 - Her paragraf yeni bir bilgi ya da düşünce taşısın. Aynı bilgi girişte, tabloda ve metinde üç kez söylenmez; tablo varsa metin tabloyu yorumlar.
 - Ana anlatım paragraftır. Liste ve tablo yalnızca karşılaştırma, takvim ya da adım için. İki cümlelik ara başlık altları bırakma.

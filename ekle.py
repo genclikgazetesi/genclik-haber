@@ -24,6 +24,17 @@ def denetle(i):
     # 22 Aralık 2026 öncesi/ilk gün haberleri eski uzunlukta güncellenebilir.
     alt = 220 if i < "2026-12-23" or "Son dakika" in (a.get("etiketler") or []) else 430
     if n < alt: h.append(f"metin {n} kelime (en az {alt})")
+    # Üslup ölçümü: kopuk kısa cümleler reddedilir (KURALLAR.md, "Dil, derinlik ve uzunluk").
+    x = re.sub(r"<(table|h2|ul|ol)\b.*?</\1>|\[gg_video[^\]]*\]", " ", a["icerik"], flags=re.S); c = []
+    for q in re.findall(r"<p>(.*?)</p>", x, re.S):
+        q = re.sub(r"<[^>]+>", "", q)
+        if q.startswith("Son güncelleme"): continue
+        q = re.sub(r"(?<=\d)\.(?=\d)|(?<=\d)\. (?=[a-zçğıöşü])", "", q)
+        c += [len(y.split()) for y in re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ\"“])", q) if y.strip()]
+    if c and (i >= "2026-12-22-z" or "--uslup" in sys.argv):
+        o, kisa, uzun = sum(c) / len(c), sum(v < 9 for v in c) / len(c), sum(v > 19 for v in c) / len(c)
+        if o < 14.5 or kisa > .17 or uzun < .15:
+            h.append(f"üslup: ortalama cümle {o:.1f} kelime (en az 14,5), kısa cümle %{kisa*100:.0f} (en çok 17), uzun cümle %{uzun*100:.0f} (en az 15); cümleleri bağlayarak yeniden yaz")
     if re.search(r"<(script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
     ic = re.findall(r'<a href="https://www\.genclikgazetesi\.com/[a-z0-9-]{5,90}/">', a["icerik"])
     if len(ic) != len(re.findall(r"<a\b", a["icerik"], re.I)): h.append("yalnızca sitedeki haberlere bağlantı verilebilir")
@@ -39,7 +50,7 @@ def denetle(i):
         b = json.loads(d.read_text("utf-8"))
         if d.stem != i and not b.get("yama") and b.get("slug") == a["slug"]: h.append(f"slug kullanılmış: {d.stem}")
     return h
-ids = sys.argv[1:] or sys.exit("Kullanım: python3 ekle.py ID")
+ids = [v for v in sys.argv[1:] if v != "--uslup"] or sys.exit("Kullanım: python3 ekle.py ID")
 hata = {i: h for i in ids if (h := denetle(i))}
 if hata: sys.exit("HATA " + json.dumps(hata, ensure_ascii=False, indent=1))
 # Tablolar: telefonda sütun daralınca sözcük ortadan bölünmesin, yazı sola yaslansın.
