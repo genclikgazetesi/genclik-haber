@@ -168,8 +168,8 @@ Zamanlanmış çalışmada ekranda kimse yoktur. Web araması sonucunda çıkmam
 ## Kurum ve kulüp haberinde görsel (Sercan'ın isteği, 22 Aralık 2026)
 Genel fotoğraf (top, çim saha, masa) koyma; görsel kurumu tanıtsın. Sıra: 1) o kurumun binası, tesisi, stadyumu, tabelası ya da bayrağı (Commons'ta gerçek fotoğraf; web aramasında dosya adını gör), 2) olayın geçtiği yer. Logoyu tek başına kapak yapma: logolar tescilli marka ve eser sayılır, serbest lisanslı değildir. Fotoğrafta tabelada görünmesinde sakınca yok. TFF için: TFFRivaFacility (1).jpg, TFFRivaFacility (6).jpg.
 
-## Logo (Sercan'ın isteği, 22 Aralık 2026) — DURUM: KAPALI (eklenti 1.14.0 siteye yüklenince AÇIK yapılacak)
-KAPALI iken `gorsel.logo` yazma. AÇIK iken: haber doğrudan bir kurum, marka ya da uygulama hakkındaysa ve o yerin iyi, güncel fotoğrafı yoksa logo kapak olabilir.
+## Logo (Sercan'ın isteği, 22 Aralık 2026) — DURUM: AÇIK (eklenti 1.14.1, 22 Aralık 2026)
+Haber doğrudan bir kurum, marka ya da uygulama hakkındaysa ve o yerin iyi, güncel fotoğrafı yoksa logo kapak olabilir.
 - Biçim: `"gorsel": {"logo": true, "dosya": ["Dosya adı.svg"], "alt": "... logosu", "aciklama": "... logosu."}`. Dosya adını web aramasında (commons.wikimedia.org) gör; güncel logo olsun, eski logo (adında yıl aralığı olan) değil.
 - Eklenti yalnızca Commons'ta kamu malı ya da serbest lisanslı logoyu alır. Kulüp armaları, TFF ve serbest olmayan logolar için deneme; bina, tesis, stadyum fotoğrafı kullan.
 - Kaza, suç, dava, ölüm haberinde logo kullanma; kurumu haksız yere suçlar gibi durur. Logoyu değiştirme, üzerine yazı koyma.
@@ -184,3 +184,8 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Maden: Coal lumps.jpg, Lumps of coal.jpg, Coal miner hard hat with headlamp..jpg
 - Bilim, laboratuvar: Compound Microscope Image.jpg
 - TFF: TFFRivaFacility (1).jpg; Beşiktaş: Vodafone Park.jpg, Tüpraş Stadyumu 20231011 2.jpg
+- Mahkeme, dava: Legal Gavel (27571702173).jpg, Don’t let the gavel scare you (5442878).jpg
+- Altın: Gold bullion bars.jpg, Gold-295938.jpg
+- Elektrik, enerji: Transmission Lines at Sunset.jpg
+- Kar, kış (İstanbul): Istanbul photos by J.Lubbock 2015 457.jpg, Istanbul photos by J.Lubbock 2015 469.jpg
+- Hastane, acil servis: ADÜ hastanesi ek bina.jpg, Taksim Eğitim Araştırma Hastanesi.jpg
