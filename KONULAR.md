@@ -32,3 +32,5 @@ Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin 
 - Sonda bağlantısız `<h2>Kaynakça</h2>` listesi. Metin içinde (Yazar, yıl).
 - Dil: berrak ve ölçülü akademik Türkçe. Terim ilk geçtiği yerde tek cümleyle açıklanır.
 - Başlık "Dosya:" ile başlar, `Dosya` etiketi konur, onaysız yayınlanır.
+
+- Dinçer Azaphan haberi Sercan’ın isteğiyle 22 Aralık’ta kaldırıldı; yeniden yazılmasın.
