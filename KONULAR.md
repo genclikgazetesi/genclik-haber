@@ -18,9 +18,9 @@ Yapay zekâ işimizi elimizden alacak mı; Üniversite diploması hâlâ değerl
 ## Kim kimdir kuralları
 - Doğrulanmış kamusal bilgi: doğum, eğitim, kariyer, eserler, ödüller, güncel durum. Kısa bilgi tablosu ve kariyer çizelgesi olsun.
 - Söylenti, aşk hayatı dedikodusu, servet tahmini, sağlık bilgisi, ev adresi, çocukların adı yazılmaz. Ölüm nedeni yalnızca aile ya da resmî açıklama varsa bir cümleyle; intihar ya da şüpheli ölümde neden yazılmaz.
-- Hakkında dava, suçlama ya da soruşturma bulunan kişide bu konuya girilecekse `onay: true`. Siyasetçilerde övgü ve yergi yok, `onay: true`.
+- Hakkında dava, suçlama ya da soruşturma bulunan kişide bu konuya girilecekse `onay: true`. Siyasetçilerde övgü ve yergi yok; tarafsız biyografi doğrudan yayınlanır.
 - Kişinin fotoğrafı kullanılmaz. Hayatındaki yer ya da nesne seçilir: kulübünün stadyumu, sahne, görev yaptığı bina, doğduğu şehir.
 
 ## Dosya kuralları
 - 600-900 kelime. Güncel ve resmî bir veriyle başla, kavramı sade anlat, iki tarafın en güçlü gerekçelerini eşit uzunlukta ver, hüküm verme, okura soru sorarak bitir.
-- Başlık "Dosya:" ile başlar, `Dosya` etiketi konur, `onay: true` yazılır.
+- Başlık "Dosya:" ile başlar, `Dosya` etiketi konur. Sercan bu yazıların onaysız, doğrudan yayınlanmasını istedi (22 Aralık 2026).

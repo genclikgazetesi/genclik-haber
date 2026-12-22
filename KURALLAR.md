@@ -40,3 +40,6 @@ Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, m
 - Poz verilmiş, stüdyo havalı, simgesel (el sıkışma, ampul, grafik oku) stok fotoğraflardan kaçın.
 - Yurt dışındaki olayda o ülkenin fotoğrafı kullanılır.
 - Son dakika haberi (deprem, kaza, çökme, yangın, saldırı) ve elde o yerden gerçek, güncel fotoğraf yoksa: `gorsel.sondakika: true`. Yanına varsa `dosya` adaylarını da yaz. Günde en çok 2-3 haberde kullan; sıradan haberde kullanma.
+
+## Onay kuralının güncel hali (22 Aralık 2026, Sercan'ın isteği)
+Dosya yazıları, tarafsız siyaset haberleri ve siyasetçi biyografileri doğrudan yayınlanır. `onay: true` yalnızca şunlarda kalır: adı belli bir kişi ya da kurumu suçlayan veya suçla ilişkilendiren haber, can kaybı sayısı kaynaklarda çelişen olay, mağdur çocukların yer aldığı olay, tek kaynaklı iddia.
