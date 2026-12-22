@@ -145,6 +145,7 @@ Zamanlanmış çalışmada ekranda kimse yoktur. Web araması sonucunda çıkmam
 - WebFetch ile yalnızca O ÇALIŞMADAKİ web araması sonuçlarında görünen adresleri aç. Google Trends RSS, mynet.com ana sayfaları, turkiyegazetesi.com.tr/son-dakika, YouTube oembed ve noembed adreslerini, aramada çıkmadıysa hiç deneme; bu dosyada ya da görev metninde yazması yetmez.
 - Bunların yerine: "son dakika", "Google Trends Türkiye bugün", "en çok aranan" ve "mynet haber" gibi 3-4 web araması yap, çıkan güncel haberlerden konu seç.
 - Video kanalı arama sonucunda (kanal adı ve başlık birlikte) açıkça görünmüyorsa video koyma, haberi videosuz yayınla.
+- Alt ajan (Agent) kullanma; bütün aramayı ve sayfa açmayı kendin yap. Alt ajanda adres aramada görünmemiş sayıldığı için izin sorusu çıkabiliyor.
 - Bir araç izin isterse ya da zaman aşımına uğrarsa aynı şeyi ikinci kez deneme, başka kaynakla devam et.
 - Depo: add_repo'yu her zaman `access: "push"` ile ve İLK iş olarak çağır. Gönderim reddedilirse add_repo'yu `push` ile bir kez daha çağırıp yeniden gönder. Yine olmazsa haberi ve hata metnini aynen son mesaja yaz.
 
