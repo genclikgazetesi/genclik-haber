@@ -144,3 +144,10 @@ Zamanlanmış çalışmada ekranda kimse yoktur. Web araması sonucunda çıkmam
 
 ## Kurum ve kulüp haberinde görsel (Sercan'ın isteği, 22 Aralık 2026)
 Genel fotoğraf (top, çim saha, masa) koyma; görsel kurumu tanıtsın. Sıra: 1) o kurumun binası, tesisi, stadyumu, tabelası ya da bayrağı (Commons'ta gerçek fotoğraf; web aramasında dosya adını gör), 2) olayın geçtiği yer. Logoyu tek başına kapak yapma: logolar tescilli marka ve eser sayılır, serbest lisanslı değildir. Fotoğrafta tabelada görünmesinde sakınca yok. TFF için: TFFRivaFacility (1).jpg, TFFRivaFacility (6).jpg.
+
+## Logo (Sercan'ın isteği, 22 Aralık 2026) — DURUM: KAPALI (eklenti 1.14.0 siteye yüklenince AÇIK yapılacak)
+KAPALI iken `gorsel.logo` yazma. AÇIK iken: haber doğrudan bir kurum, marka ya da uygulama hakkındaysa ve o yerin iyi, güncel fotoğrafı yoksa logo kapak olabilir.
+- Biçim: `"gorsel": {"logo": true, "dosya": ["Dosya adı.svg"], "alt": "... logosu", "aciklama": "... logosu."}`. Dosya adını web aramasında (commons.wikimedia.org) gör; güncel logo olsun, eski logo (adında yıl aralığı olan) değil.
+- Eklenti yalnızca Commons'ta kamu malı ya da serbest lisanslı logoyu alır. Kulüp armaları, TFF ve serbest olmayan logolar için deneme; bina, tesis, stadyum fotoğrafı kullan.
+- Kaza, suç, dava, ölüm haberinde logo kullanma; kurumu haksız yere suçlar gibi durur. Logoyu değiştirme, üzerine yazı koyma.
+- Günde en çok 3-4 haber.

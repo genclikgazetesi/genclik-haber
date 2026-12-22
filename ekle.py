@@ -45,12 +45,12 @@ def tablo(m):
             s = re.sub(r"<[^>]+>|&#?\w+;", "x", c).strip(); w = max(map(len, s.split()), default=1)
             if n == 0: ilk = max(ilk, w); w = max(w, len(s) if len(s) <= 15 else 9)
             ms += [1] * (n + 1 - len(ms)); ms[n] = max(ms[n], w)
-    if sum(x * 0.51 + 1 for x in ms) > 21: ms[0] = ilk   # telefona sığmıyorsa ilk sütun iki satıra iner
+    if sum(x * 0.53 + 1.3 for x in ms) > 21: ms[0] = ilk   # telefona sığmıyorsa ilk sütun iki satıra iner
     def satir(r):
         n = -1
         def h(x):
             nonlocal n; n += 1
-            return f'<{x[1]} style="min-width:{ms[n] * 0.51 + 1:.1f}em;text-align:left;vertical-align:top">'
+            return f'<{x[1]} style="min-width:{ms[n] * 0.53 + 1.3:.1f}em;text-align:left;vertical-align:top">'
         return re.sub(r"<(t[hd])\b[^>]*>", h, r[0])
     return re.sub(r"<tr\b.*?</tr>", satir, m[0], flags=re.S)
 # Başlıkta düz kesme/tırnak paylaşım bağlantılarında &#8217; gibi kod olarak görünüyordu; tipografik hâle çevrilir.
