@@ -55,6 +55,15 @@ ESKI-HABERLER.md'deki haberler artık güncellenebilir: sitedeki adresini (`slug
 
 Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, meydan) kullanma, haberle ilgisiz durur. Önce o ilin ambulans, itfaiye, AFAD aracı ya da hastane fotoğrafını ara; bulunmazsa `gorsel.sondakika: true` yaz, gazetenin kendi Son Dakika görseli kullanılır. Bu haberlerde `gorsel.pexels` KULLANMA. Başka bir olayın enkaz fotoğrafı kullanılmaz.
 
+## GÖRSEL SEÇİMİ, SON HALİ (Sercan'ın isteği, 22 Aralık 2026 akşamı; aşağıdaki ve yukarıdaki görsel kurallarıyla çelişirse BU geçerlidir)
+Sercan her görsel için ayrı ayrı uyarmak istemiyor. Haberi göndermeden önce kendine sor: "Bu fotoğrafı gören, haberin konusunu anlar mı?" Anlamıyorsa değiştir.
+1. Önce olayın yerinin, kurumun ya da kişinin mesleğinin gerçek ve güncel fotoğrafı (Commons).
+2. Yoksa OLAYI ANLATAN temsilî fotoğraf (`gorsel.pexels`), kaza ve afet haberleri dâhil: yangın "fire flames dark", çökme "cracked concrete wall", maden "black coal pieces", sel "flood water street", kar "heavy snow road", deprem "cracked wall", trafik kazası "broken car glass", mahkeme "judge gavel", elektrik kesintisi "power lines". Açıklamaya "(Temsilî fotoğraf)" yaz, başka söz gerekmez. Açıklamada fotoğrafı o olaydanmış gibi gösterme.
+3. Temsilî fotoğraf yakın çekim ve tarafsız olsun: yabancı polis, itfaiye, ambulans aracı, tabela, plaka, para, bayrak görünmesin. Ceset, yaralı, ağlayan insan, çocuk yok.
+4. Konuyla bağı zayıf genel fotoğraf (futbol yönetimi haberine top, siyaset haberine manzara, kurum haberine masa) kullanma.
+5. `gorsel.sondakika` yalnızca büyük olayın ilk dakikalarında ve uygun hiçbir fotoğraf bulunamazsa; günde en çok 1. İlk güncellemede fotoğrafla değiştir.
+6. Aynı ya da birbirine çok benzeyen görsel aynı gün iki haberde kullanılmaz.
+
 ## Yabancı ve yapay görsel yasağı
 - Türkiye'deki bir haberde yabancı ülkeye ait araç, üniforma, tabela, plaka, para, bina ya da bayrak görünen fotoğraf kullanılmaz.
 - `gorsel.pexels` yalnızca ülkesi belli olmayan yakın çekimler içindir (yemek, ilaç, telefon, kitap, doğa, hava). Ambulans, polis, itfaiye, hastane, okul, mahkeme, trafik, para gibi ülkeye göre değişen konularda kullanma; para gerekiyorsa aramayı "turkish lira" yap.
