@@ -189,3 +189,12 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Elektrik, enerji: Transmission Lines at Sunset.jpg
 - Kar, kış (İstanbul): Istanbul photos by J.Lubbock 2015 457.jpg, Istanbul photos by J.Lubbock 2015 469.jpg
 - Hastane, acil servis: ADÜ hastanesi ek bina.jpg, Taksim Eğitim Araştırma Hastanesi.jpg
+
+### Pexels'ten gözle seçilenler (numarayla: `"gorsel": {"pexels_id": [35790726], "alt": "...", "aciklama": "Temsilî fotoğraf."}`)
+`pexels` (arama) yerine bunu kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara bir hafta içinde ikinci kez kullanılmaz.
+- Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
+- Döviz kuru: 7763040 (döviz bürosu tabelası)
+- Pazar, gıda fiyatı, enflasyon, tüketici: 36856578, 36856580, 37310871, 30931742, 25033572, 35206309, 30931726, 24906755, 15818123
+- Yağmur, hava durumu (İstanbul): 7971274 (İstiklal ve tramvay), 40378030, 7635646, 33411997, 34267924, 19207646
+- Sel, su baskını: 28447757, 28447763, 14562092, 17682749
+- Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066

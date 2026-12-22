@@ -41,6 +41,10 @@ def denetle(i):
     if len(ic) > 4: h.append("site içi bağlantı en çok 4")
     if "tarih" in a and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", a["tarih"]): h.append("tarih biçimi yanlış")
     if not gorsel_ok(): h.append("görsel bilgisi eksik")
+    if g.get("pexels_id"):
+        izin = set(re.findall(r"\b\d{7,9}\b", (K / "KURALLAR.md").read_text("utf-8").split("### Pexels'ten gözle seçilenler")[1]))
+        kotu = [v for v in (g["pexels_id"] if isinstance(g["pexels_id"], list) else [g["pexels_id"]]) if str(v) not in izin]
+        if kotu: h.append(f"pexels_id listede yok (KURALLAR.md): {kotu}")
     if g.get("pexels") and re.search(r"yangın|kaza|can kaybı|hayatını kaybe|\bölü\b|öldü|deprem|çök(en|tü|me)|patlama|saldırı|cinayet|cenaze|sel felaketi", (a["baslik"] + " " + a["ozet"]).lower()) and a["kategori"] in ("gundem", "yerel", "dunya", "politika"):
         h.append("kaza/afet/ölüm haberinde pexels yasak: adı açık bir Commons dosyası ya da sondakika kullan")
     if g.get("sondakika") is True:
