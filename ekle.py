@@ -41,6 +41,8 @@ def denetle(i):
     if len(ic) > 4: h.append("site içi bağlantı en çok 4")
     if "tarih" in a and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", a["tarih"]): h.append("tarih biçimi yanlış")
     if not gorsel_ok(): h.append("görsel bilgisi eksik")
+    if g.get("pexels") and re.search(r"yangın|kaza|can kaybı|hayatını kaybe|\bölü\b|öldü|deprem|çök(en|tü|me)|patlama|saldırı|cinayet|cenaze|sel felaketi", (a["baslik"] + " " + a["ozet"]).lower()) and a["kategori"] in ("gundem", "yerel", "dunya", "politika"):
+        h.append("kaza/afet/ölüm haberinde pexels yasak: adı açık bir Commons dosyası ya da sondakika kullan")
     if g.get("sondakika") is True:
         for d in K.glob(f"haberler/{i[:10]}-*.json"):
             b = json.loads(d.read_text("utf-8"))
