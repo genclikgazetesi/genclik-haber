@@ -174,3 +174,13 @@ KAPALI iken `gorsel.logo` yazma. AÇIK iken: haber doğrudan bir kurum, marka ya
 - Eklenti yalnızca Commons'ta kamu malı ya da serbest lisanslı logoyu alır. Kulüp armaları, TFF ve serbest olmayan logolar için deneme; bina, tesis, stadyum fotoğrafı kullan.
 - Kaza, suç, dava, ölüm haberinde logo kullanma; kurumu haksız yere suçlar gibi durur. Logoyu değiştirme, üzerine yazı koyma.
 - Günde en çok 3-4 haber.
+
+## GÖZLE KONTROL EDİLMİŞ GÖRSELLER (22 Aralık 2026; önce buraya bak, `dosya` + `eski: true` ile kullan)
+Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp seçildi. Aynı gün aynı dosyayı iki haberde kullanma.
+- Yangın: Fire close up texture.jpg (yalnız alev), Fire trucks in Istanbul.jpg, FireEngineIstanbul (11).jpg, FireEngineIstanbul (9).jpg, FireEngineIstanbul (5).jpg
+- Kaza, yaralanma, sağlık ekibi: Emergency Ambulance (Sağlık Bakanlığı) (Türkiye).jpg
+- Arama kurtarma, afet: An AFAD vehicle.jpg
+- Deprem: Seismogram at Weston Observatory.JPG, Historischer Seismograph.jpg
+- Maden: Coal lumps.jpg, Lumps of coal.jpg, Coal miner hard hat with headlamp..jpg
+- Bilim, laboratuvar: Compound Microscope Image.jpg
+- TFF: TFFRivaFacility (1).jpg; Beşiktaş: Vodafone Park.jpg, Tüpraş Stadyumu 20231011 2.jpg
