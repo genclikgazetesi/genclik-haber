@@ -11,7 +11,7 @@ Fragman: `[gg_video id="YOUTUBE_ID" baslik="Başlık"]` (yalnızca yapımcının
 
 ## Yazım
 - Her olgu, sayfası açılmış en az iki kaynaktan ya da resmî açıklamadan doğrulanır. Çelişen bilgi kesinmiş gibi yazılmaz.
-- Metin tamamen özgün, 350-600 kelime, 3-6 ara başlıklı; okura iş gören bilgi (tablo, tarih, adım) içerir. Dolgu cümle yok.
+- Metin tamamen özgün, kısa haber 250-350, ayrıntılı haber 350-600 kelime, 2-6 ara başlıklı; okura iş gören bilgi (tablo, tarih, adım) içerir. Dolgu cümle yok.
 - Dış haber sitesine bağlantı verilmez; bilginin asıl sahibi metinde anılır ("AFAD'a göre").
 - Aynı konu ikinci kez yazılmaz; gelişme varsa mevcut haber güncellenir.
 - Görsel: konuyla ilgili yer, nesne, bina fotoğrafı. Tanınmış ya da özel kişilerin fotoğrafı kullanılmaz. Arşiv ya da temsilî ise açıklamada yazılır. Yazılı kart yapılmaz.
@@ -53,3 +53,10 @@ Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, m
 
 ## Onay kuralının güncel hali (22 Aralık 2026, Sercan'ın isteği)
 Dosya yazıları, tarafsız siyaset haberleri ve siyasetçi biyografileri doğrudan yayınlanır. `onay: true` yalnızca şunlarda kalır: adı belli bir kişi ya da kurumu suçlayan veya suçla ilişkilendiren haber, can kaybı sayısı kaynaklarda çelişen olay, mağdur çocukların yer aldığı olay, tek kaynaklı iddia.
+
+## Canlı akış (22 Aralık 2026, Sercan'ın isteği)
+Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 haber. Her saatte biri ayrıntılı, biri kısa haber (250-350 kelime) olabilir.
+- Sürekli okunan konular: hava ve uyarılar, zam ve akaryakıt, altın ve döviz, maaş-emekli-asgari ücret, memur alımı ve sınav takvimi, maç sonucu ve programı, transfer (yalnızca resmî açıklama), dizi ve film, telefon ve uygulama yenilikleri, sağlık önerisi (uzman ya da kurum), ulaşım, resmî karar, dünyadan ilginç haber.
+- Son saatlerin haberini seç; dünden kalan haberi yalnızca yeni bir bilgi varsa yaz.
+- Başlık merak uyandırabilir ama yanıltamaz: asıl bilgiyi saklama ("O isim açıkladı!" gibi), üç nokta ve ünlem kullanma, tık tuzağı kurma.
+- Sayıyı doldurmak için kalite düşürülmez. Doğrulanmış ikinci haber yoksa bir haber yeter.

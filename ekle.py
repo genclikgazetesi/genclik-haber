@@ -10,7 +10,9 @@ def denetle(i):
     g = a.get("gorsel") or {}
     def gorsel_ok(): return bool(g.get("sondakika") or (g.get("alt") and g.get("aciklama") and (g.get("dosya") or g.get("pexels"))))
     if a.get("yama"):
-        if not a.get("slug") or not gorsel_ok(): h.append("yama için slug ve görsel gerekli")
+        oz = a.get("ozet")
+        if not a.get("slug") or not (gorsel_ok() if g else oz): h.append("yama için slug ve görsel ya da özet gerekli")
+        if oz and not 90 <= len(oz) <= 160: h.append(f"özet {len(oz)} karakter (90-160)")
         return h
     for k in ("baslik", "slug", "ozet", "kategori", "icerik"):
         if not isinstance(a.get(k), str) or not a[k].strip(): return [f"eksik alan: {k}"]
