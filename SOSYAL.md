@@ -17,6 +17,8 @@ O saatin 25 dakika yakınında zaten paylaşım varsa o saati boş geç. İyi i�
 - Yalnızca X için olanlar: günün önemli açıklaması, resmî rakam, maç sonucu, bilim/teknoloji gelişmesi, "58 yıl önce bugün" gibi tarihte bugün, dikkat çeken yurt dışı haberi, sıralama listesi. Hepsi en az iki güvenilir kaynaktan doğrulanır.
 - Gündem için önce https://trends.google.com/trending/rss?geo=TR sayfasını WebFetch ile aç; o an yükselen ve doğrulanabilen konulara öncelik ver. Haber aramalarının yanında x.com aramasında öne çıkan konulara bakılabilir; oradaki hiçbir bilgi tek başına kaynak sayılmaz.
 
+- Her 10 paylaşımın 8-9'u Türkiye'den, en çok 1-2'si yurt dışından olsun (Sercan'ın isteği).
+
 ## Metin biçimi
 - İlk cümle haberin tamamı: kim, ne yaptı, sonuç. Nokta ile biten, düz, yüklemi olan tek cümle. En çok 150 karakter.
 - Ayrıntı varsa boş satırdan sonra 1-4 madde, her biri "— " ile başlar ve tek bilgi taşır.

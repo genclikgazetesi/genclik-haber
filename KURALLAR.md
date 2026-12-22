@@ -73,3 +73,8 @@ Her çalışmada konu seçmeden önce şu sayfayı WebFetch ile aç: https://tre
 - İlk iki cümle aramanın yanıtını doğrudan versin. Ara başlıklardan en az biri insanların gerçekten sorduğu soru olsun ("Saat kaçta?", "Ne zaman başlıyor?") ve hemen altında kısa, net yanıt bulunsun.
 - Tarih, saat, tutar, kanal gibi bilgileri tabloda ver. Gelişen konuda yeni haber açmak yerine aynı haberi güncelle.
 - Yalnızca aramadan pay almak için içi boş "saat kaçta, hangi kanalda" haberi yazma; okur aradığını bulmalı.
+
+## Türkiye ağırlığı ve portal gündemi (Sercan'ın isteği, 22 Aralık 2026; konu seçiminde bağlayıcı)
+- Her 10 haberin 8-9'u Türkiye'den ya da Türkiye'yi doğrudan ilgilendiren haber, en çok 1-2'si yurt dışından olsun. Google'da yükselen aramalardan seçerken de aynı oran geçerli. Seçmeden önce bugün yazılanları say; yurt dışı payı dolduysa yeni dış haber yazma (çok büyük dünya olayı hariç).
+- Google listesinin yanında https://www.mynet.com/ ve https://www.mynet.com/haber sayfalarına da bak: büyük portalların öne çıkardığı, bizde olmayan Türkiye haberlerini kaçırma. Bu sayfalar yalnızca KONU fikri içindir; başlık, cümle, görsel alınmaz, bilgi en az iki başka kaynaktan ya da resmî açıklamadan doğrulanır, metin baştan kendi cümlelerimizle yazılır.
+- Her çalışmadaki iki haberden biri Google'da yükselen aramadan, diğeri portalların öne çıkardığı Türkiye gündeminden seçilebilir.
