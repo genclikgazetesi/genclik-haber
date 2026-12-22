@@ -7,6 +7,11 @@ def denetle(i):
     h = []
     if not re.fullmatch(r"\d{4}-\d\d-\d\d-[a-z0-9-]{3,100}", i): h.append("ID biçimi yanlış")
     a = json.loads((K / "haberler" / f"{i}.json").read_text("utf-8"))
+    g = a.get("gorsel") or {}
+    def gorsel_ok(): return bool(g.get("alt") and g.get("aciklama") and (g.get("dosya") or g.get("pexels")))
+    if a.get("yama"):
+        if not a.get("slug") or not gorsel_ok(): h.append("yama için slug ve görsel gerekli")
+        return h
     for k in ("baslik", "slug", "ozet", "kategori", "icerik"):
         if not isinstance(a.get(k), str) or not a[k].strip(): return [f"eksik alan: {k}"]
     if len(a["baslik"]) > 70: h.append(f"başlık {len(a['baslik'])} karakter (en çok 70)")
@@ -17,10 +22,10 @@ def denetle(i):
     if n < 250: h.append(f"metin {n} kelime (en az 250)")
     if re.search(r"<(a|script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
     if "tarih" in a and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", a["tarih"]): h.append("tarih biçimi yanlış")
-    g = a.get("gorsel") or {}
-    if not all(g.get(k) for k in ("dosya", "alt", "aciklama")): h.append("görsel bilgisi eksik")
+    if not gorsel_ok(): h.append("görsel bilgisi eksik")
     for d in K.glob("haberler/*.json"):
-        if d.stem != i and json.loads(d.read_text("utf-8")).get("slug") == a["slug"]: h.append(f"slug kullanılmış: {d.stem}")
+        b = json.loads(d.read_text("utf-8"))
+        if d.stem != i and not b.get("yama") and b.get("slug") == a["slug"]: h.append(f"slug kullanılmış: {d.stem}")
     return h
 ids = sys.argv[1:] or sys.exit("Kullanım: python3 ekle.py ID")
 hata = {i: h for i in ids if (h := denetle(i))}
