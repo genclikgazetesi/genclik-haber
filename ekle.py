@@ -30,6 +30,11 @@ def denetle(i):
     if len(ic) > 4: h.append("site içi bağlantı en çok 4")
     if "tarih" in a and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", a["tarih"]): h.append("tarih biçimi yanlış")
     if not gorsel_ok(): h.append("görsel bilgisi eksik")
+    if g.get("sondakika") is True:
+        for d in K.glob(f"haberler/{i[:10]}-*.json"):
+            b = json.loads(d.read_text("utf-8"))
+            if d.stem != i and not b.get("onay") and (b.get("gorsel") or {}).get("sondakika") is True and "konya" not in d.stem:
+                h.append(f"Son Dakika görseli bugün şu haberde de var, önce onun görselini değiştir: {d.stem}")
     for d in K.glob("haberler/*.json"):
         b = json.loads(d.read_text("utf-8"))
         if d.stem != i and not b.get("yama") and b.get("slug") == a["slug"]: h.append(f"slug kullanılmış: {d.stem}")

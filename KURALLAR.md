@@ -60,7 +60,7 @@ Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, m
 - `gorsel.pexels` yalnızca ülkesi belli olmayan yakın çekimler içindir (yemek, ilaç, telefon, kitap, doğa, hava). Ambulans, polis, itfaiye, hastane, okul, mahkeme, trafik, para gibi ülkeye göre değişen konularda kullanma; para gerekiyorsa aramayı "turkish lira" yap.
 - Poz verilmiş, stüdyo havalı, simgesel (el sıkışma, ampul, grafik oku) stok fotoğraflardan kaçın.
 - Yurt dışındaki olayda o ülkenin fotoğrafı kullanılır.
-- Son dakika haberi (deprem, kaza, çökme, yangın, saldırı) ve elde o yerden gerçek, güncel fotoğraf yoksa: `gorsel.sondakika: true`. Yanına varsa `dosya` adaylarını da yaz. Günde en çok 2-3 haberde kullan; sıradan haberde kullanma.
+- Son dakika haberi (deprem, kaza, çökme, yangın, saldırı) ve elde o yerden gerçek, güncel fotoğraf yoksa: `gorsel.sondakika: true`. Yanına varsa `dosya` adaylarını da yaz. Günde en çok 2-3 haberde kullan; sıradan haberde kullanma. Ana sayfada iki kırmızı Son Dakika görseli YAN YANA DURMAZ (Sercan'ın isteği): yenisini koyarken bugün başka haberde kullanılmışsa önce o haberin görselini olayı anlatan tarafsız bir nesne fotoğrafıyla değiştir (`gorsel.pexels` + `yenile: true`; ör. maden için "black coal pieces"). ekle.py ikincisini reddeder; aynı anda iki büyük olay olursa ve değiştirecek görsel yoksa `"sondakika": "zorunlu"` yaz. "Son dakika" etiketi yalnızca son 12 saatin gelişmesi içindir, eskiyince kaldırılır.
 
 ## Onay kuralının güncel hali (22 Aralık 2026 akşamı, Sercan: "Böyle şeyleri sorma, yayınla")
 Haberler sorulmadan yayınlanır. Can kaybı, çocukların da hayatını kaybettiği kaza, yangın ve afet haberleri dâhil. Bu haberlerde şunlara uy:
