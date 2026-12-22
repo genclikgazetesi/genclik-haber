@@ -19,3 +19,6 @@ Fragman: `[gg_video id="YOUTUBE_ID" baslik="Başlık"]` (yalnızca yapımcının
 
 ## `onay: true` zorunlu olanlar
 Bir kişiyi ya da kurumu suçlayan veya suçla ilişkilendiren haber, siyasi tartışma, can kaybı sayısı çelişen olay, çocukların mağdur olduğu olay, tek kaynaklı iddia. İntihar haberi yazılmaz.
+
+## Gelişen olaylar (her çalışmada ilk iş)
+Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi eskidiyse önce onu güncelle: haber depodaysa aynı ID ile, ESKI-HABERLER.md'deyse yeni ID ile son durum haberi yaz. Yeni haber yazmak bundan sonra gelir.
