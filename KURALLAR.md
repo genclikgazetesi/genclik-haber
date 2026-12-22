@@ -32,4 +32,11 @@ Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi e
 ## Depo öncesi haberleri güncelleme
 ESKI-HABERLER.md'deki haberler artık güncellenebilir: sitedeki adresini (`slug`) aynen kullanarak tam haber dosyası yaz. Site aynı adresteki haberi bulup metnini değiştirir. Adresi sitede görmeden tahmin etme.
 
-Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, meydan) kullanma, haberle ilgisiz durur. Önce o ilin ambulans, itfaiye, AFAD aracı ya da hastane fotoğrafını ara; bulunmazsa `gorsel.pexels` ile kişisiz, genel bir acil durum fotoğrafı (siren, ambulans lambası, şerit) ver. Başka bir olayın enkaz fotoğrafı kullanılmaz.
+Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, meydan) kullanma, haberle ilgisiz durur. Önce o ilin ambulans, itfaiye, AFAD aracı ya da hastane fotoğrafını ara; bulunmazsa `gorsel.sondakika: true` yaz, gazetenin kendi Son Dakika görseli kullanılır. Bu haberlerde `gorsel.pexels` KULLANMA. Başka bir olayın enkaz fotoğrafı kullanılmaz.
+
+## Yabancı ve yapay görsel yasağı
+- Türkiye'deki bir haberde yabancı ülkeye ait araç, üniforma, tabela, plaka, para, bina ya da bayrak görünen fotoğraf kullanılmaz.
+- `gorsel.pexels` yalnızca ülkesi belli olmayan yakın çekimler içindir (yemek, ilaç, telefon, kitap, doğa, hava). Ambulans, polis, itfaiye, hastane, okul, mahkeme, trafik, para gibi ülkeye göre değişen konularda kullanma; para gerekiyorsa aramayı "turkish lira" yap.
+- Poz verilmiş, stüdyo havalı, simgesel (el sıkışma, ampul, grafik oku) stok fotoğraflardan kaçın.
+- Yurt dışındaki olayda o ülkenin fotoğrafı kullanılır.
+- Son dakika haberi (deprem, kaza, çökme, yangın, saldırı) ve elde o yerden gerçek, güncel fotoğraf yoksa: `gorsel.sondakika: true`. Yanına varsa `dosya` adaylarını da yaz. Günde en çok 2-3 haberde kullan; sıradan haberde kullanma.
