@@ -78,3 +78,21 @@ Her çalışmada konu seçmeden önce şu sayfayı WebFetch ile aç: https://tre
 - Her 10 haberin 8-9'u Türkiye'den ya da Türkiye'yi doğrudan ilgilendiren haber, en çok 1-2'si yurt dışından olsun. Google'da yükselen aramalardan seçerken de aynı oran geçerli. Seçmeden önce bugün yazılanları say; yurt dışı payı dolduysa yeni dış haber yazma (çok büyük dünya olayı hariç).
 - Google listesinin yanında https://www.mynet.com/ ve https://www.mynet.com/haber sayfalarına da bak: büyük portalların öne çıkardığı, bizde olmayan Türkiye haberlerini kaçırma. Bu sayfalar yalnızca KONU fikri içindir; başlık, cümle, görsel alınmaz, bilgi en az iki başka kaynaktan ya da resmî açıklamadan doğrulanır, metin baştan kendi cümlelerimizle yazılır.
 - Her çalışmadaki iki haberden biri Google'da yükselen aramadan, diğeri portalların öne çıkardığı Türkiye gündeminden seçilebilir.
+
+## Değer testi (her haber için, sayıdan önce gelir; Sercan: "mükemmel bir iş çıkar", 22 Aralık 2026)
+Google, okura değer katmadan çok sayıda sayfa üretmeyi spam sayar ve siteyi aramada geri atabilir. Bu yüzden her haberde aşağıdakilerden en az ikisi bulunsun, yoksa haberi YAZMA:
+1. Kendi hesabımız ya da karşılaştırmamız (bütçeye etkisi, geçen yılla fark, illere göre tablo).
+2. "Bu bana ne ifade ediyor?" sorusunun somut yanıtı (kim etkilenir, ne zaman, ne yapmalı).
+3. Diğer haberlerde dağınık olan bilginin tek yerde, doğrulanmış ve düzenli hali.
+4. Çelişen bilgiyi açıkça gösterme, neyin henüz bilinmediğini söyleme.
+Başka bir haberin yeniden yazılmış hali değer sayılmaz. İyi ikinci haber yoksa bir haber yeter; günde 15-20 güçlü haber, 30 sıradan haberden iyidir.
+
+## Son okuma (göndermeden önce)
+Metni baştan sona bir kez okur gibi oku: Başlık ile metin uyuşuyor mu, sayılar tabloyla aynı mı, tekrar eden cümle var mı, "bugün/yarın" ertesi gün yanlış anlaşılır mı (tarih yaz), Türkçe karakter ve ekler doğru mu? Kalıp cümle ("gözler ... çevrildi", "merak konusu oldu") kullanma.
+
+## Site içi bağlantı
+Metinde konuyla gerçekten ilgili 1-3 haberimize bağlantı ver: `<a href="https://www.genclikgazetesi.com/SLUG/">anlamlı ifade</a>`. SLUG yalnızca haberler/ klasöründeki yayınlanmış haberlerden ya da sitede açılan adresten alınır. "Tıklayın" yazma. Dış siteye bağlantı yasağı sürüyor.
+
+## Aynı olay, tek güncel haber
+Gelişen olayda eski sayılarla ikinci bir haber açık kalmasın. Güncel haber dışındaki eski haber varsa onu da güncelle ya da farklı bir açıya çevirip güncel habere bağlantı ver.
+Konya olayında güncel haber: 2026-12-22-konya-coken-bina-son-durum. 2026-12-22-konya-gecenin-akisi yalnızca gecenin kronolojisidir, sayıları güncellenmez.

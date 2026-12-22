@@ -22,7 +22,10 @@ def denetle(i):
     if not re.fullmatch(r"[a-z0-9-]{5,80}", a["slug"]): h.append("slug biçimi yanlış")
     n = len(re.sub(r"<[^>]+>|\[[^\]]+\]", " ", a["icerik"]).split())
     if n < 250: h.append(f"metin {n} kelime (en az 250)")
-    if re.search(r"<(a|script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
+    if re.search(r"<(script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
+    ic = re.findall(r'<a href="https://www\.genclikgazetesi\.com/[a-z0-9-]{5,90}/">', a["icerik"])
+    if len(ic) != len(re.findall(r"<a\b", a["icerik"], re.I)): h.append("yalnızca sitedeki haberlere bağlantı verilebilir")
+    if len(ic) > 4: h.append("site içi bağlantı en çok 4")
     if "tarih" in a and not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", a["tarih"]): h.append("tarih biçimi yanlış")
     if not gorsel_ok(): h.append("görsel bilgisi eksik")
     for d in K.glob("haberler/*.json"):
