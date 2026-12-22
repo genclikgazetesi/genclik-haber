@@ -30,7 +30,7 @@ Bu metin bilgi notu değil, yazının GİRİZGÂHIDIR: iyi bir gazetenin deneyim
 
 ## Dil, derinlik ve uzunluk (Sercan'ın isteği, 22 Aralık 2026; görev metnindeki eski kelime sayılarının yerine geçer)
 Okur eğitimli, seçici ve meraklıdır. Dil berrak, ölçülü, olgun; cümle uzunlukları değişken; kelime seçimi özenli. Basitleştiren, öğretmen edasıyla konuşan, madde madde sıralayan metin yazma.
-- Kısa haber 450-600, ayrıntılı haber 700-1.000, kişi yazısı ve dizi rehberi 900-1.400 kelime. Son dakika haberi ilk anda 250 kelimeyle girilebilir, bilgi geldikçe 450'nin üstüne çıkarılır.
+- Kısa haber 450-600, ayrıntılı haber 650-900, kişi yazısı ve dizi rehberi 600-1.100 kelime. Örnek kişi yazıları: 2026-12-22-ilber-ortayli-kimdir ve 2026-12-22-ngolo-kante-kimdir; bu düzeyin altına düşme. Kaynakta olmayan duygu, sahne ya da "ilk kez" iddiası ekleme. Son dakika haberi ilk anda 250 kelimeyle girilebilir, bilgi geldikçe 450'nin üstüne çıkarılır.
 - Uzunluk tekrardan değil derinlikten gelir. Şunlardan konuya uyanları ekle: olayın arka planı ve buraya nasıl gelindiği, geçmiş yıllarla ya da başka ülkelerle karşılaştırma, kimin nasıl etkileneceği, uzmanların ya da tarafların ayrıştığı nokta, henüz bilinmeyenler, bundan sonraki takvim.
 - Her paragraf yeni bir bilgi ya da düşünce taşısın. Aynı bilgi girişte, tabloda ve metinde üç kez söylenmez; tablo varsa metin tabloyu yorumlar.
 - Ana anlatım paragraftır. Liste ve tablo yalnızca karşılaştırma, takvim ya da adım için. İki cümlelik ara başlık altları bırakma.
