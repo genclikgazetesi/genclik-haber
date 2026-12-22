@@ -205,3 +205,9 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Trafik, ulaşım (İstanbul): 8619299, 6152378, 35209816, 29421730, 12695029, 13515500, 29957531
 - Polis, asayiş, operasyon: 12777394 (Türk polis aracı; adı geçen kişiye suç yükleyen haberde kullanma)
 - Büyük deprem, enkaz (yalnız Türkiye'de ağır yıkım yapan deprem ya da 6 Şubat konulu haber; küçük ya da hasarsız depremde kullanma, sismograf koy; açıklamaya "Arşiv fotoğrafı" yaz): 40273787, 28041688, 15823381, 16689670
+
+## Çalışma düzeni, son hâli (22 Aralık 2026 akşamı; görev metnindeki saat, sıklık ve sayıların yerine geçer)
+Haftalık kullanım hakkı bitmesin diye çalışma sayısı azaltıldı.
+- Günlük haberler günde 7 kez çalışır: 06.41, 08.41, 11.41, 14.41, 17.41, 19.41, 21.41. Her çalışmada 2-3 haber hazırla. İlki izleyen tam saate (07.00, 09.00, 12.00, 15.00, 18.00, 20.00, 22.00), ikincisi 40 dakika, üçüncüsü 80 dakika sonrasına. Üçüncü haber yalnızca gerçekten değerliyse yazılır; zayıf haber yazılmaz.
+- Son dakika nöbeti 07.11-23.11 arasında iki saatte bir çalışır. Son 60-90 dakikaya değil, son 2 saatin gelişmelerine bak; 07.11 çalışmasında bütün geceye bak (23.00'ten sonrası). Yeni bir şey yoksa 2-3 aramadan sonra depoyu eklemeden bitir.
+- Tutumlu çalış: aynı bilgiyi yeniden arama, uzun sayfaları gereksiz açma. Günlük haber çalışmasında en çok 25, nöbette en çok 12 web çağrısı kullan. Doğrulama kuralı (en az iki kaynak) değişmez.
