@@ -6,7 +6,7 @@
 3. `git pull --rebase` sonrası `main` dalına gönder. Site 10 dakikada bir bakar.
 
 ## Alanlar
-`baslik` (en çok 70 karakter), `slug`, `ozet` (100-155 karakter), `kategori` (gundem, politika, ekonomi, dunya, spor, magazin, teknoloji, saglik, yasam, egitim, kultur-sanat, otomotiv, yerel), `etiketler` (2-4; son dakika haberinde "Son dakika"), `icerik` (HTML: p, h2, ul, ol, table, strong), isteğe bağlı `tarih` ("YYYY-AA-GGTSS:DD", Türkiye saati, ileri saatte yayın), isteğe bağlı `onay: true` (sahibin onayını bekler), `gorsel` {`dosya`: Wikimedia Commons'taki tam dosya adlarından 3-6 aday (liste), `alt`, `aciklama`}. Site lisansı açık, yatay ve en az 1000 piksel olan ilk adayı kullanır; künye ve lisansı kendisi yazar. Hiçbiri uymazsa haber yayınlanmaz, onay bekler. Dosya adlarını yalnızca arama sonuçlarından (commons.wikimedia.org) aynen al, uydurma. Bütün adaylar aynı konuyu göstermeli.
+`baslik` (en çok 70 karakter), `slug`, `ozet` (110-155 karakter; aşağıdaki Özet kuralı), `kategori` (gundem, politika, ekonomi, dunya, spor, magazin, teknoloji, saglik, yasam, egitim, kultur-sanat, otomotiv, yerel), `etiketler` (2-4; son dakika haberinde "Son dakika"), `icerik` (HTML: p, h2, ul, ol, table, strong), isteğe bağlı `tarih` ("YYYY-AA-GGTSS:DD", Türkiye saati, ileri saatte yayın), isteğe bağlı `onay: true` (sahibin onayını bekler), `gorsel` {`dosya`: Wikimedia Commons'taki tam dosya adlarından 3-6 aday (liste), `alt`, `aciklama`}. Site lisansı açık, yatay ve en az 1000 piksel olan ilk adayı kullanır; künye ve lisansı kendisi yazar. Hiçbiri uymazsa haber yayınlanmaz, onay bekler. Dosya adlarını yalnızca arama sonuçlarından (commons.wikimedia.org) aynen al, uydurma. Bütün adaylar aynı konuyu göstermeli.
 Fragman: `[gg_video id="YOUTUBE_ID" baslik="Başlık"]` (yalnızca yapımcının resmî kanalı).
 
 ## Yazım
@@ -16,6 +16,16 @@ Fragman: `[gg_video id="YOUTUBE_ID" baslik="Başlık"]` (yalnızca yapımcının
 - Aynı konu ikinci kez yazılmaz; gelişme varsa mevcut haber güncellenir.
 - Görsel: konuyla ilgili yer, nesne, bina fotoğrafı. Tanınmış ya da özel kişilerin fotoğrafı kullanılmaz. Arşiv ya da temsilî ise açıklamada yazılır. Yazılı kart yapılmaz.
 - Görsel güncel görünmeli: son 5-6 yılda çekilmiş, net, renkli, yüksek çözünürlüklü fotoğraf seç. Aramaya yıl ekle (2022, 2023, 2024, 2025, 2026) ve adında yeni tarih geçen dosyaları adayların başına koy. Adından ya da açıklamasından eski olduğu anlaşılan (siyah beyaz, 2015 öncesi, taranmış, kartpostal) dosyaları kullanma; istisna yalnızca tarih konulu haberlerdir. Tarihi belirsiz dosyayı ancak daha iyisi yoksa en sona yaz.
+
+## Özet kuralı (başlığın altındaki metin, Sercan'ın isteği)
+Bir ya da iki tam, doğal cümle. Okur yalnızca bunu okusa da haberi anlasın: en önemli bilgiyi ve somut sonucu söyle. Başlığı tekrar etme, bir şey ekle. "Ne zaman, kaç gün, kimler, nasıl?" gibi arama sorusu dizme, "İşte detaylar" yazma. Aranan ana kelime cümlenin içinde doğal geçsin.
+- Kötü: "Hangi yaşa ne kadar verilecek, geri ödeme nasıl, kimler başvurabilir? 2027 tutarları ve şartlar."
+- İyi: "Faizsiz evlilik kredisi ocakta 50 bin lira artıyor. İkisi de 18-25 yaşında olan çiftler 300 bin, diğerleri 250 bin lira alabilecek."
+
+Etiket sayısı: 3-4. Yalnızca haberde gerçekten geçen kişi, kurum, yer ve konu adları; daha fazlası arama sıralamasına katkı vermez.
+
+## Konu fikri
+Reddit ve benzeri yerler yalnızca konu fikri için taranabilir; metin, görsel, video kopyalanmaz, özel kişilerin anlattıkları haber yapılmaz. Olgular her zamanki gibi iki kaynaktan doğrulanır.
 
 ## `onay: true` zorunlu olanlar
 Bir kişiyi ya da kurumu suçlayan veya suçla ilişkilendiren haber, siyasi tartışma, can kaybı sayısı çelişen olay, çocukların mağdur olduğu olay, tek kaynaklı iddia. İntihar haberi yazılmaz.
