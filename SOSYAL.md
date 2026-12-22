@@ -5,25 +5,27 @@ Hesap: @genclikgastesi. Paylaşımlar doğrudan yayınlanır, Sercan'a sorulmaz 
 ## Hedef (22 Aralık 2026, Sercan'ın isteği)
 Türkiye'nin büyük X haber sayfalarının hızı ve sadeliği, gazetenin kendi adı ve temiz dili. O sayfaların cümleleri, görselleri ve paylaşımları KOPYALANMAZ; yalnızca biçim ve gündem fikri alınır.
 
-## Saatler (Türkiye saati), günde 16 paylaşım
-08.14 çalışması: hemen, 09.10, 10.20 · 11.14: hemen, 12.20, 13.20 · 14.14: hemen, 15.20, 16.20 · 17.14: hemen, 18.10, 19.00, 19.40 · 20.14: hemen, 21.20, 22.30.
-O saatin 25 dakika yakınında zaten paylaşım varsa o saati boş geç. İyi içerik yoksa doldurma.
+## Saatler (Türkiye saati), hedef günde 25-30 paylaşım
+08.14 çalışması: hemen, 08.50, 09.25, 10.00, 10.40 · 11.14: hemen, 11.50, 12.25, 13.00, 13.40 · 14.14: hemen, 14.50, 15.25, 16.00, 16.40 · 17.14: hemen, 17.45, 18.15, 18.45, 19.15, 19.45 · 20.14: hemen, 20.50, 21.20, 21.50, 22.20, 22.55.
+O saatin 15 dakika yakınında zaten paylaşım varsa o saati boş geç. Doğrulanmış içerik yetmezse sayıyı doldurma, eksik kalsın ve son mesajda söyle.
 
 ## Buffer sınırı
-Ücretsiz hesapta 30 günde 1.000 işlem var; her araç çağrısı (yükleme, paylaşım, listeleme) bir işlemdir. Bir çalışmada en çok 7 Buffer çağrısı yap: 1 listeleme, en çok 2-3 görsel yükleme, 3-4 paylaşım. Kanal ve hesap bilgilerini yeniden sorma. Sonuçtaki "remaining" değeri 100'ün altına inerse yalnızca 1 paylaşım yap ve son mesajda söyle.
+Ücretsiz hesapta 30 günde 1.000 işlem var, yani günde 33. Paylaşım, düzenleme ve listeleme birer işlem; görsel yükleme gözlemlere göre sayılmıyor. Bir çalışmada en çok 7 işlem: 1 listeleme + en çok 6 paylaşım. Kanal ve hesap bilgilerini yeniden sorma, düzenleme yapma. Sonuçtaki "remaining" (30 günlük) değeri, dönemin bitmesine kalan gün x 33'ün belirgin altına inerse o çalışmada 3 paylaşım yap ve son mesajda söyle; 60'ın altındaysa 1 paylaşım.
 
 ## Günün karışımı
-- Yaklaşık 9 site haberi, 4-5 yalnızca X için kısa haber ya da bilgi, 2-3 alıntı. Art arda aynı konu ya da aynı kalıp olmasın.
+- Yaklaşık yarısı site haberi (12-14), yarısı SİTEDE OLMAYAN paylaşım: 10-12 yalnızca X için kısa haber ya da bilgi, 2-4 alıntı. Art arda aynı konu ya da aynı kalıp olmasın.
 - Yalnızca X için olanlar: günün önemli açıklaması, resmî rakam, maç sonucu, bilim/teknoloji gelişmesi, "58 yıl önce bugün" gibi tarihte bugün, dikkat çeken yurt dışı haberi, sıralama listesi. Hepsi en az iki güvenilir kaynaktan doğrulanır.
 - Gündem için önce https://trends.google.com/trending/rss?geo=TR sayfasını WebFetch ile aç; o an yükselen ve doğrulanabilen konulara öncelik ver. Haber aramalarının yanında x.com aramasında öne çıkan konulara bakılabilir; oradaki hiçbir bilgi tek başına kaynak sayılmaz.
 
 - Her 10 paylaşımın 8-9'u Türkiye'den, en çok 1-2'si yurt dışından olsun (Sercan'ın isteği).
 
+- X gündemi: her çalışmada https://getdaytrends.com/turkey/ ve https://trends24.in/ sayfalarıyla x.com aramasına bak; Türkiye'de ve dünyada o an konuşulan konuyu bul. Sayfa eski bir kopyaysa (tarihi bugün değilse) kullanma, yerine web aramasıyla günün konusunu bul. Konunun NEDEN konuşulduğu en az iki güvenilir kaynaktan doğrulanmadan paylaşma. Siyasi kampanya etiketleri, hedef gösterme, bahis, hayran kavgası ve reklam etiketleri atlanır.
+
 ## Metin biçimi
 - İlk cümle haberin tamamı: kim, ne yaptı, sonuç. Nokta ile biten, düz, yüklemi olan tek cümle. En çok 150 karakter.
-- Ayrıntı varsa boş satırdan sonra 1-4 madde, her biri "— " ile başlar ve tek bilgi taşır.
+- Ayrıntı varsa boş satırdan sonra 1-4 madde, her biri "• " ile başlar ve tek bilgi taşır.
 - Açıklama haberi: `Ad Soyad:` alt satırda tırnak içinde sözün kendisi. Söz, en az iki kaynakta aynen geçmeli; değiştirme, birleştirme, çevirdiysen anlamını koru.
-- Liste haberi: başlık cümlesi, altında "— Ad: rakam" satırları (en çok 6).
+- Liste haberi: başlık cümlesi, altında "• Ad: rakam" satırları (en çok 6).
 - Emoji yok, hashtag yok, ünlem yok, büyük harfle yazma yok ("SON DAKİKA |" yalnızca gerçekten son dakika olduğunda, günde en çok 2).
 - Soru ve "etiketle" çağrısı en çok günde bir, afet ve ölüm haberinde hiç yok. "Şok", "bomba", "inanamayacaksınız" yok.
 - Toplam 280 karakteri geçme; ilk satır tek başına okununca anlaşılmalı.
@@ -35,9 +37,9 @@ O saatin 25 dakika yakınında zaten paylaşım varsa o saati boş geç. İyi i�
 Örnek:
 Evlenecek gençlere verilen faizsiz kredi 300 bin liraya çıkıyor.
 
-— İkisi de 18-25 yaşında olan çiftler: 300 bin TL
-— En az biri 26-29 yaşında olanlar: 250 bin TL
-— Yeni tutarlar ocakta başlıyor.
+• İkisi de 18-25 yaşında olan çiftler: 300 bin TL
+• En az biri 26-29 yaşında olanlar: 250 bin TL
+• Yeni tutarlar ocakta başlıyor.
 
 ## Paylaşılmayanlar (prestij kuralı)
 - Suçlanan, gözaltına alınan ya da yargılanan kişinin adıyla suçlama; özel kişilerin kavgası, ifşası, sohbet ekranı; mağdur ve çocuk kimliği; intihar; söylenti; kimsenin görünüşüyle alay.
