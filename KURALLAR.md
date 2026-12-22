@@ -110,3 +110,7 @@ Görüntüsü önemli olan haberde (test, maç özeti, kurtarma, açıklama, fra
 - Yalnızca asıl sahibinin ya da resmî yayıncının YouTube kanalı: bakanlık, kurum, kulüp, lig yayıncısı, yapımcı, TRT Haber, AA. Kişisel, derleme ve yeniden yükleme kanalları kullanılmaz.
 - Kanalı doğrula: WebFetch ile `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ID&format=json` aç, `author_name` ve başlığa bak. Doğrulanamazsa video koyma. ID uydurma, yalnızca arama sonucundan al.
 - Ceset, yaralı, ölüm anı ya da çocuk yüzü içerebilecek video konmaz.
+
+## Hesaplama araçları ve geri sayım
+Oran ve tarihler `araclar.json` dosyasında; site saatte bir okur. Yalnızca "hesaplama araçları güncellemesi" görevi ya da resmî tarih değişikliği haberi yazan çalışma değiştirir. Değerler resmî kaynaktan doğrulanır, biçim bozulmaz (bozuk bölüm yok sayılır).
+Konusu uyan haberde şu sayfalara bağlantı verilebilir (önce sayfanın sitede açıldığını kontrol et): vize-final-hesaplama, yks-net-hesaplama, lgs-net-hesaplama, brutten-nete-maas-hesaplama, maas-zam-hesaplama, kidem-tazminati-hesaplama, yillik-izin-hesaplama, kac-gun-kaldi, yks-kac-gun-kaldi, lgs-kac-gun-kaldi, ramazana-kac-gun-kaldi, yariyil-tatiline-kac-gun-kaldi.

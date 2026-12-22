@@ -1,0 +1,122 @@
+{
+    "maas": {
+        "yil": 2026,
+        "brut": 33030,
+        "tavan": 297270,
+        "sgk": 0.14,
+        "issizlik": 0.01,
+        "damga": 0.00759,
+        "dilim": [
+            [
+                190000,
+                0.15
+            ],
+            [
+                400000,
+                0.2
+            ],
+            [
+                1500000,
+                0.27
+            ],
+            [
+                5300000,
+                0.35
+            ],
+            [
+                0,
+                0.4
+            ]
+        ]
+    },
+    "kidem": {
+        "tavan": 73729.87,
+        "donem": "1 Temmuz - 31 Aralık 2026"
+    },
+    "sayac": [
+        {
+            "id": "yilbasi",
+            "ad": "Yılbaşı",
+            "ek": "Yılbaşına",
+            "tarih": "2027-01-01",
+            "not": "1 Ocak 2027 Cuma, resmî tatil."
+        },
+        {
+            "id": "yariyil",
+            "ad": "Yarıyıl tatili",
+            "ek": "Karne gününe",
+            "tarih": "2027-01-22",
+            "not": "Karneler 22 Ocak 2027 Cuma günü verilecek. Tatil 25 Ocak - 5 Şubat arasında."
+        },
+        {
+            "id": "ramazan",
+            "ad": "Ramazan",
+            "ek": "Ramazana",
+            "tarih": "2027-02-08",
+            "not": "İlk oruç 8 Şubat 2027 Pazartesi günü tutulacak."
+        },
+        {
+            "id": "ramazan-bayrami",
+            "ad": "Ramazan Bayramı",
+            "ek": "Ramazan Bayramı'na",
+            "tarih": "2027-03-09",
+            "not": "Bayram 9-11 Mart 2027, arife 8 Mart Pazartesi."
+        },
+        {
+            "id": "msu",
+            "ad": "MSÜ sınavı",
+            "ek": "MSÜ sınavına",
+            "tarih": "2027-03-20",
+            "not": "Başvurular 13 Ocak - 10 Şubat 2027."
+        },
+        {
+            "id": "ales",
+            "ad": "ALES/1",
+            "ek": "ALES'e",
+            "tarih": "2027-04-18",
+            "not": "Yılın ilk ALES'i. Başvurular 24 Şubat - 4 Mart 2027."
+        },
+        {
+            "id": "kurban-bayrami",
+            "ad": "Kurban Bayramı",
+            "ek": "Kurban Bayramı'na",
+            "tarih": "2027-05-16",
+            "not": "Bayram 16-19 Mayıs 2027, arife 15 Mayıs Cumartesi."
+        },
+        {
+            "id": "lgs",
+            "ad": "LGS",
+            "ek": "LGS'ye",
+            "tarih": "2027-06-13",
+            "not": "Merkezî sınav 13 Haziran 2027 Pazar günü yapılacak."
+        },
+        {
+            "id": "yks",
+            "ad": "YKS",
+            "ek": "YKS'ye",
+            "tarih": "2027-06-19",
+            "not": "TYT 19 Haziran Cumartesi, AYT ve YDT 20 Haziran 2027 Pazar. Başvurular 4 Şubat - 2 Mart 2027."
+        },
+        {
+            "id": "yaz-tatili",
+            "ad": "Yaz tatili",
+            "ek": "Okulların kapanmasına",
+            "tarih": "2027-06-25",
+            "not": "Ders yılı 25 Haziran 2027 Cuma günü bitiyor."
+        },
+        {
+            "id": "dgs",
+            "ad": "DGS",
+            "ek": "DGS'ye",
+            "tarih": "2027-07-18",
+            "not": "Başvurular 26 Mayıs - 3 Haziran 2027."
+        },
+        {
+            "id": "kpss",
+            "ad": "KPSS",
+            "ek": "KPSS'ye",
+            "tarih": "2027-09-12",
+            "not": "Genel Yetenek-Genel Kültür 12 Eylül, alan bilgisi 18-19 Eylül 2027. Başvurular 8-19 Temmuz."
+        }
+    ]
+}
