@@ -21,6 +21,12 @@ Yapay zekâ işimizi elimizden alacak mı; Üniversite diploması hâlâ değerl
 - Hakkında dava, suçlama ya da soruşturma bulunan kişide bu konuya girilecekse `onay: true`. Siyasetçilerde övgü ve yergi yok; tarafsız biyografi doğrudan yayınlanır.
 - Kişinin fotoğrafı kullanılmaz. Hayatındaki yer ya da nesne seçilir: kulübünün stadyumu, sahne, görev yaptığı bina, doğduğu şehir.
 
-## Dosya kuralları
-- 600-900 kelime. Güncel ve resmî bir veriyle başla, kavramı sade anlat, iki tarafın en güçlü gerekçelerini eşit uzunlukta ver, hüküm verme, okura soru sorarak bitir.
-- Başlık "Dosya:" ile başlar, `Dosya` etiketi konur. Sercan bu yazıların onaysız, doğrudan yayınlanmasını istedi (22 Aralık 2026).
+## Dosya kuralları (22 Aralık 2026, Sercan'ın isteği: akademik düzey)
+Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin prestijini taşımalı, karşı yazı yazdıracak kadar iddialı olmalı. Örnek: 2026-12-22-dosya-kapitalizm-tartismasi. Ortaokul-lise düzeyinde tanım, madde madde "savunanlar/karşı çıkanlar" özeti yazma.
+- Uzunluk: kaynakça hariç 1.800-2.800 kelime. Dosya günü yalnızca dosya yazılır, ikinci yazı yazılmaz; web çağrısı sınırı 60'tır.
+- Açık ve tartışılabilir bir tez kur. Literatürü kronoloji olarak değil, birbirine verdiği yanıtlarla anlat. Karşıt görüşleri en güçlü biçimleriyle ver. Güncel Türkiye verisini kendin yorumla (basit hesap yap, hesabı kontrol et), ölçüm sorunlarını söyle. Sonda "Bu tez nasıl çürütülür?" bölümü ve karşı yazı çağrısı olsun.
+- Parti, siyasetçi ya da güncel siyasi kampanya lehine ya da aleyhine tez kurulmaz.
+- En az 8 akademik kaynak: sayfası açılıp doğrulanmış makale, rapor ya da herkesçe bilinen temel eser. Rakam, bulgu, yıl ve dergi yalnızca açılan sayfadan alınır. Hakemsiz çalışmanın hakemsiz olduğu, bulgunun nedensel olup olmadığı yazılır. Uydurma kaynak, sayfa numarası ya da alıntı kesinlikle yasak. Doğrudan alıntı yerine kendi cümlenle aktar.
+- Sonda bağlantısız `<h2>Kaynakça</h2>` listesi. Metin içinde (Yazar, yıl).
+- Dil: berrak ve ölçülü akademik Türkçe. Terim ilk geçtiği yerde tek cümleyle açıklanır.
+- Başlık "Dosya:" ile başlar, `Dosya` etiketi konur, onaysız yayınlanır.
