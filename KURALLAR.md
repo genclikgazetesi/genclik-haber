@@ -31,3 +31,5 @@ Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi e
 
 ## Depo öncesi haberleri güncelleme
 ESKI-HABERLER.md'deki haberler artık güncellenebilir: sitedeki adresini (`slug`) aynen kullanarak tam haber dosyası yaz. Site aynı adresteki haberi bulup metnini değiştirir. Adresi sitede görmeden tahmin etme.
+
+Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, meydan) kullanma, haberle ilgisiz durur. Önce o ilin ambulans, itfaiye, AFAD aracı ya da hastane fotoğrafını ara; bulunmazsa `gorsel.pexels` ile kişisiz, genel bir acil durum fotoğrafı (siren, ambulans lambası, şerit) ver. Başka bir olayın enkaz fotoğrafı kullanılmaz.
