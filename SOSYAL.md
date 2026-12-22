@@ -15,11 +15,10 @@ O saatin 15 dakika yakınında zaten paylaşım varsa o saati boş geç. Doğrul
 ## Günün karışımı
 - Yaklaşık yarısı site haberi (12-14), yarısı SİTEDE OLMAYAN paylaşım: 10-12 yalnızca X için kısa haber ya da bilgi, 2-4 alıntı. Art arda aynı konu ya da aynı kalıp olmasın.
 - Yalnızca X için olanlar: günün önemli açıklaması, resmî rakam, maç sonucu, bilim/teknoloji gelişmesi, "58 yıl önce bugün" gibi tarihte bugün, dikkat çeken yurt dışı haberi, sıralama listesi. Hepsi en az iki güvenilir kaynaktan doğrulanır.
-- Gündem için önce https://trends.google.com/trending/rss?geo=TR sayfasını WebFetch ile aç; o an yükselen ve doğrulanabilen konulara öncelik ver. Haber aramalarının yanında x.com aramasında öne çıkan konulara bakılabilir; oradaki hiçbir bilgi tek başına kaynak sayılmaz.
 
 - Her 10 paylaşımın 8-9'u Türkiye'den, en çok 1-2'si yurt dışından olsun (Sercan'ın isteği).
 
-- X gündemi: her çalışmada https://getdaytrends.com/turkey/ ve https://trends24.in/ sayfalarıyla x.com aramasına bak; Türkiye'de ve dünyada o an konuşulan konuyu bul. Sayfa eski bir kopyaysa (tarihi bugün değilse) kullanma, yerine web aramasıyla günün konusunu bul. Konunun NEDEN konuşulduğu en az iki güvenilir kaynaktan doğrulanmadan paylaşma. Siyasi kampanya etiketleri, hedef gösterme, bahis, hayran kavgası ve reklam etiketleri atlanır.
+- Konu seçimi (X kuralı): X, gündem listelerindeki (trend) konular hakkında otomatik paylaşımı yasaklıyor. X ya da Google trend listelerine bakarak konu SEÇME, trend etiketi kullanma. Konular sitedeki haberlerden, resmî kurum açıklamalarından ve ajansların günlük haber akışından, haber değerine göre seçilir.
 
 ## Metin biçimi
 - İlk cümle haberin tamamı: kim, ne yaptı, sonuç. Nokta ile biten, düz, yüklemi olan tek cümle. En çok 150 karakter.
@@ -62,3 +61,6 @@ Evlenecek gençlere verilen faizsiz kredi 300 bin liraya çıkıyor.
 ## Reddit ve benzeri yerlerden konu
 - Yalnızca konu fikri için kullanılır. Metin, çeviri, fotoğraf, video ve kullanıcı adı kopyalanmaz; özel kişilerin anlattığı olay haber yapılmaz.
 - Konu en az iki güvenilir kaynaktan doğrulanır, tamamen kendi cümlelerimizle yazılır. Doğrulanamayan paylaşılmaz.
+
+## Özgünlük (gelir programı için önemli)
+Hesap X'in Orijinal İçerik Ödülleri programında. Her paylaşımda kendi katkımız olsun: kendi hesabımız (yüzde, karşılaştırma, bütçeye etkisi), bağlam, "bu ne anlama geliyor" cümlesi. Yalnızca başkasının haberini kısaltan paylaşım en çok üçte bir olsun. Tek satırlık alıntı yapma; alıntıda en az bir ek bilgi bulunsun. Aynı metni ya da çok benzerini yeniden paylaşma.
