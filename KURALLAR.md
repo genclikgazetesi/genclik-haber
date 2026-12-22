@@ -60,3 +60,16 @@ Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 
 - Son saatlerin haberini seç; dünden kalan haberi yalnızca yeni bir bilgi varsa yaz.
 - Başlık merak uyandırabilir ama yanıltamaz: asıl bilgiyi saklama ("O isim açıkladı!" gibi), üç nokta ve ünlem kullanma, tık tuzağı kurma.
 - Sayıyı doldurmak için kalite düşürülmez. Doğrulanmış ikinci haber yoksa bir haber yeter.
+
+## Google'da anlık arananlar (konu seçiminde ilk ölçüt, Sercan'ın isteği, 22 Aralık 2026)
+Her çalışmada konu seçmeden önce şu sayfayı WebFetch ile aç: https://trends.google.com/trending/rss?geo=TR (o an Türkiye'de yükselen aramalar, yaklaşık hacim, ilgili haberler). Açılmazsa web aramasıyla o saatin en çok konuşulan konularını bul.
+- Haberlerin en az yarısı bu listeden çıksın. Hacmi yüksek, son 6 saatte yükselmiş ve sitede henüz olmayan konu önce gelir.
+- Önce insanların NEDEN aradığını bul (maç, transfer, karar, dizi, ölüm, zam). Sebebi doğrulanamayan aramayı yazma; hacmi yüksek olsa da söylenti, ifşa, suçlama, intihar ve bahis konularına girme. Transferde yalnızca kulüp ya da oyuncu açıklaması haberdir, iddia "iddia" olarak ve sahibiyle anılır.
+- Aranan kişi tanınmıyorsa haberle birlikte "kimdir" bilgisi ver; yalnız kamuya açık bilgi.
+- Listedeki tek kelimelik genel aramalarda ("fiyat", "hisse") ilgili haber başlıklarından asıl konuyu bul.
+
+## Arama uyumu (SEO)
+- Aranan ifade doğal biçimde başlığın ilk yarısında, slug'da, özette, ilk paragrafta ve bir ara başlıkta geçsin; aynı ifadeyi zorla tekrarlama.
+- İlk iki cümle aramanın yanıtını doğrudan versin. Ara başlıklardan en az biri insanların gerçekten sorduğu soru olsun ("Saat kaçta?", "Ne zaman başlıyor?") ve hemen altında kısa, net yanıt bulunsun.
+- Tarih, saat, tutar, kanal gibi bilgileri tabloda ver. Gelişen konuda yeni haber açmak yerine aynı haberi güncelle.
+- Yalnızca aramadan pay almak için içi boş "saat kaçta, hangi kanalda" haberi yazma; okur aradığını bulmalı.

@@ -15,7 +15,7 @@ O saatin 25 dakika yakınında zaten paylaşım varsa o saati boş geç. İyi i�
 ## Günün karışımı
 - Yaklaşık 9 site haberi, 4-5 yalnızca X için kısa haber ya da bilgi, 2-3 alıntı. Art arda aynı konu ya da aynı kalıp olmasın.
 - Yalnızca X için olanlar: günün önemli açıklaması, resmî rakam, maç sonucu, bilim/teknoloji gelişmesi, "58 yıl önce bugün" gibi tarihte bugün, dikkat çeken yurt dışı haberi, sıralama listesi. Hepsi en az iki güvenilir kaynaktan doğrulanır.
-- Gündemi bulmak için haber aramalarının yanında x.com aramasında öne çıkan konulara bakılabilir; oradaki hiçbir bilgi tek başına kaynak sayılmaz.
+- Gündem için önce https://trends.google.com/trending/rss?geo=TR sayfasını WebFetch ile aç; o an yükselen ve doğrulanabilen konulara öncelik ver. Haber aramalarının yanında x.com aramasında öne çıkan konulara bakılabilir; oradaki hiçbir bilgi tek başına kaynak sayılmaz.
 
 ## Metin biçimi
 - İlk cümle haberin tamamı: kim, ne yaptı, sonuç. Nokta ile biten, düz, yüklemi olan tek cümle. En çok 150 karakter.
