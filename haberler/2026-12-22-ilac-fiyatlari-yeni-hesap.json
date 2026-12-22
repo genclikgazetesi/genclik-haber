@@ -1,0 +1,23 @@
+{
+ "baslik": "İlaç fiyatları için yeni hesap: Hangi ilaçlar, zam var mı?",
+ "slug": "ilac-fiyatlari-yeni-hesaplama-yontemi-resmi-gazete",
+ "ozet": "Bazı ilaçların fiyatında artık en ucuz tek ülke değil, en ucuz beş ülkenin ortalaması esas alınacak. Tüm ilaçlar için genel bir zam açıklanmadı.",
+ "kategori": "saglik",
+ "etiketler": [
+  "İlaç fiyatları",
+  "Sağlık Bakanlığı",
+  "Resmî Gazete"
+ ],
+ "tarih": "2026-12-22T17:00",
+ "icerik": "<p>Sağlık Bakanlığı, bazı ilaç fiyatları için kullanılan hesaplama yöntemini değiştirdi. Bu ilaçlarda en düşük fiyatlı tek ülke yerine, en düşük fiyatlı beş ülkenin ortalaması alınacak. Tebliğ, 22 Aralık 2026 tarihli Resmî Gazete'de yayımlanarak yürürlüğe girdi.</p>\n<h2>İlaç fiyatlarına zam geldi mi?</h2>\n<p>Hayır, bu kararla bütün ilaçları kapsayan bir zam açıklanmadı. Değişiklik, fiyatın hangi ülkelere bakılarak belirleneceğini düzenliyor. Ancak ortalama, en düşük fiyatın altına inemeyeceği için kapsamdaki ilaçlarda hesaba esas alınan “kaynak fiyat” yükselebilir. Eczane etiketine yansıması ürün bazındaki hesaplardan sonra belli olacak.</p>\n<h2>Eski ve yeni yöntem arasındaki fark</h2>\n<figure class=\"wp-block-table\"><table><thead><tr><th>Konu</th><th>Eski yöntem</th><th>Yeni yöntem</th></tr></thead><tbody><tr><td>Esas alınan fiyat</td><td>En düşük fabrika çıkış fiyatı</td><td>En düşük beş fiyatın ortalaması</td></tr><tr><td>Bakılan ülke sayısı</td><td>Bir</td><td>Beş</td></tr><tr><td>Beşten az ülkede fiyat varsa</td><td>Yine en düşük fiyat</td><td>Fiyat bulunan ülkelerin ortalaması</td></tr></tbody></table></figure>\n<p>Farkı göstermek için kendi örneğimizi hesapladık. Rakamlar gerçek bir ilaca ait değil. Fabrika çıkış fiyatı beş ülkede 2,00, 2,20, 2,40, 2,60 ve 2,80 avro olsun. Eski yöntemde kaynak fiyat 2,00 avro olurdu. Yeni yöntemde ortalama alınır ve 2,40 avro çıkar. Bu örnekte kaynak fiyat yüzde 20 artar. Ülkeler arasındaki fark azsa artış da küçük kalır.</p>\n<h2>Hangi ilaçları kapsıyor?</h2>\n<p>Yeni yöntem, kaynak fiyatı önceki aşamalarda bulunamayan ilaçlar için geçerli. İlk aşamalarda Fransa, İspanya, İtalya, Portekiz ve Yunanistan'daki fiyatlara, ardından diğer Avrupa Birliği ülkelerine bakılıyor. Bu aşamalar değişmedi. Buralarda fiyat bulunamazsa Bakanlığın yayımladığı ülke listesine geçiliyor; beş ülke ortalaması burada devreye giriyor.</p>\n<h2>Henüz bilinmeyenler</h2>\n<ul><li>Kapsama giren ilaçların adlarını gösteren bir listeye ulaşamadık.</li><li>Firmaların yeniden başvuru takvimini Sağlık Bakanlığı ayrıca duyuracak.</li><li>Eczane fiyatlarının ne zaman ve ne kadar değişeceği belli değil.</li></ul>\n<h2>Hasta için ne değişiyor?</h2>\n<p>Bugün için yapmanız gereken bir işlem yok. Cebinizden çıkan tutar yalnızca etiket fiyatına değil, ilacın geri ödeme kapsamında olup olmadığına, katılım payına ve eş değer ilaç seçeneğine de bağlı. Eczacınıza eş değer ilaç olup olmadığını sorabilirsiniz. Fiyat kaygısıyla ilacınızı kesmeyin ya da dozunu değiştirmeyin.</p>\n<p><em>Bu haber bilgilendirme amaçlıdır, tıbbi tavsiye değildir. Tedavinizle ilgili kararlar için hekiminize başvurun.</em></p>",
+ "gorsel": {
+  "pexels": "medicine blister packs close up",
+  "dosya": [
+   "Pills in blister pack.jpg",
+   "Medication blister pack 2.jpg",
+   "Hydroxychloroquine.jpg"
+  ],
+  "alt": "Ambalajında ilaç tabletleri",
+  "aciklama": "Bazı ilaçların kaynak fiyatı artık beş ülkenin ortalamasıyla hesaplanacak. (Temsilî fotoğraf)"
+ }
+}
