@@ -96,3 +96,6 @@ Metinde konuyla gerçekten ilgili 1-3 haberimize bağlantı ver: `<a href="https
 ## Aynı olay, tek güncel haber
 Gelişen olayda eski sayılarla ikinci bir haber açık kalmasın. Güncel haber dışındaki eski haber varsa onu da güncelle ya da farklı bir açıya çevirip güncel habere bağlantı ver.
 Konya olayında güncel haber: 2026-12-22-konya-coken-bina-son-durum. 2026-12-22-konya-gecenin-akisi yalnızca gecenin kronolojisidir, sayıları güncellenmez.
+
+## Son dakika taraması
+Hızlı bakış için https://www.turkiyegazetesi.com.tr/son-dakika (saatli liste) ve "son dakika" web araması kullanılır. TRT ve AA'nın RSS adresleri bazen saatler, günler öncesinin kopyasını verir; saat bugünün son saatleri değilse kullanma. Listede görülen başlık kaynak değildir, haber en az iki güvenilir kaynağın sayfasından doğrulanır. Ölen ve yaralanan özel kişilerin adı yazılmaz.
