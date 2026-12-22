@@ -41,9 +41,6 @@ Etiket sayısı: 3-4. Yalnızca haberde gerçekten geçen kişi, kurum, yer ve k
 ## Konu fikri
 Reddit ve benzeri yerler yalnızca konu fikri için taranabilir; metin, görsel, video kopyalanmaz, özel kişilerin anlattıkları haber yapılmaz. Olgular her zamanki gibi iki kaynaktan doğrulanır.
 
-## `onay: true` zorunlu olanlar
-Bir kişiyi ya da kurumu suçlayan veya suçla ilişkilendiren haber, siyasi tartışma, can kaybı sayısı çelişen olay, çocukların mağdur olduğu olay, tek kaynaklı iddia. İntihar haberi yazılmaz.
-
 ## Gelişen olaylar (her çalışmada ilk iş)
 Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi eskidiyse önce onu güncelle: haber depodaysa aynı ID ile, ESKI-HABERLER.md'deyse sitedeki adresiyle (slug) güncelle. Yeni haber yazmak bundan sonra gelir.
 
@@ -65,8 +62,13 @@ Kaza, çökme, yangın haberinde şehrin turistik yeri (türbe, kale, manzara, m
 - Yurt dışındaki olayda o ülkenin fotoğrafı kullanılır.
 - Son dakika haberi (deprem, kaza, çökme, yangın, saldırı) ve elde o yerden gerçek, güncel fotoğraf yoksa: `gorsel.sondakika: true`. Yanına varsa `dosya` adaylarını da yaz. Günde en çok 2-3 haberde kullan; sıradan haberde kullanma.
 
-## Onay kuralının güncel hali (22 Aralık 2026, Sercan'ın isteği)
-Dosya yazıları, tarafsız siyaset haberleri ve siyasetçi biyografileri doğrudan yayınlanır. `onay: true` yalnızca şunlarda kalır: adı belli bir kişi ya da kurumu suçlayan veya suçla ilişkilendiren haber, can kaybı sayısı kaynaklarda çelişen olay, mağdur çocukların yer aldığı olay, tek kaynaklı iddia.
+## Onay kuralının güncel hali (22 Aralık 2026 akşamı, Sercan: "Böyle şeyleri sorma, yayınla")
+Haberler sorulmadan yayınlanır. Can kaybı, çocukların da hayatını kaybettiği kaza, yangın ve afet haberleri dâhil. Bu haberlerde şunlara uy:
+- Ölen, yaralanan ve mağdur kişilerin adı, fotoğrafı, adresi yazılmaz. İstismar ya da şiddet mağduru çocuğu tanıtacak hiçbir ayrıntı (okul, mahalle, akraba) verilmez.
+- Sayılar kaynaklarda çelişiyorsa beklemek yerine çelişki metinde açıkça yazılır, netleşince güncellenir.
+- Tek kaynaklı iddia yazılmaz; ikinci kaynak bulununca yazılır.
+- Dava ve soruşturma haberi masumiyet karinesine uygun, isimsiz ya da resmî açıklamadaki kadar yazılır.
+`onay: true` yalnızca, adı açıkça yazılması gereken bir kişi ya da kuruma ağır suçlama içeren ve resmî açıklamaya dayanmayan haber içindir; mümkünse böyle haber hiç yazılmaz. İntihar haberi yazılmaz.
 
 ## Canlı akış (22 Aralık 2026, Sercan'ın isteği)
 Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 haber. Her saatte biri ayrıntılı, biri kısa haber olabilir.
@@ -136,3 +138,6 @@ Zamanlanmış çalışmada ekranda kimse yoktur. Web araması sonucunda çıkmam
 - Video kanalı arama sonucunda (kanal adı ve başlık birlikte) açıkça görünmüyorsa video koyma, haberi videosuz yayınla.
 - Bir araç izin isterse ya da zaman aşımına uğrarsa aynı şeyi ikinci kez deneme, başka kaynakla devam et.
 - Depo: add_repo'yu her zaman `access: "push"` ile ve İLK iş olarak çağır. Gönderim reddedilirse add_repo'yu `push` ile bir kez daha çağırıp yeniden gönder. Yine olmazsa haberi ve hata metnini aynen son mesaja yaz.
+
+## liste.json çakışırsa
+İki çalışma aynı anda gönderirse `git pull --rebase` liste.json'da çakışma verir. Çözüm: `git checkout --ours liste.json` (rebase sırasında "ours" depodaki güncel listedir), kendi ID'lerin için `python3 ekle.py ID` komutunu yeniden çalıştır, `git add -A`, `GIT_EDITOR=true git rebase --continue`, gönder. Zorla gönderme (`--force`) yok.
