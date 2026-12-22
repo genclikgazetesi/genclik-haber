@@ -202,6 +202,6 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
 - Sınav, YKS, LGS, ÖSYM (yüzsüz): 6683391, 6683393, 6683394, 6684222, 6684268, 6684209
 - İlaç, eczane: 37330388, 5452239, 3873149, 3873146, 7034131, 3873143
-- Trafik, ulaşım (İstanbul): 10277548, 8619299, 6152378, 35209816, 29421730, 12695029, 13515500, 29957531
+- Trafik, ulaşım (İstanbul): 8619299, 6152378, 35209816, 29421730, 12695029, 13515500, 29957531
 - Polis, asayiş, operasyon: 12777394 (Türk polis aracı; adı geçen kişiye suç yükleyen haberde kullanma)
 - Büyük deprem, enkaz (yalnız Türkiye'de ağır yıkım yapan deprem ya da 6 Şubat konulu haber; küçük ya da hasarsız depremde kullanma, sismograf koy; açıklamaya "Arşiv fotoğrafı" yaz): 40273787, 28041688, 15823381, 16689670
