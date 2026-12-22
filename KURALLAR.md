@@ -108,7 +108,7 @@ Her çalışmada bugün yayınlananları say, sayısı dolan kategoriden (son da
 ## Haberde video
 Görüntüsü önemli olan haberde (test, maç özeti, kurtarma, açıklama, fragman) video aranır ve metnin üst bölümüne, ilk iki paragraftan sonra konur: `[gg_video id="YOUTUBE_ID" baslik="Kısa ad (Kanal)"]`. Haber başına en çok 1.
 - Yalnızca asıl sahibinin ya da resmî yayıncının YouTube kanalı: bakanlık, kurum, kulüp, lig yayıncısı, yapımcı, TRT Haber, AA. Kişisel, derleme ve yeniden yükleme kanalları kullanılmaz.
-- Kanalı doğrula: WebFetch ile `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ID&format=json` aç, `author_name` ve başlığa bak. Doğrulanamazsa video koyma. ID uydurma, yalnızca arama sonucundan al.
+- Kanalı doğrula: WebFetch ile `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ID&format=json` aç, `author_name` ve başlığa bak. YouTube sayfası açılmazsa `https://noembed.com/embed?url=https://www.youtube.com/watch?v=ID` aynı bilgiyi verir. Doğrulanamazsa video koyma. ID uydurma, yalnızca arama sonucundan al.
 - Ceset, yaralı, ölüm anı ya da çocuk yüzü içerebilecek video konmaz.
 
 ## Hesaplama araçları ve geri sayım

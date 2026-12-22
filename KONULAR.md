@@ -8,6 +8,7 @@ Haluk Levent; Mohamed Salah; Romelu Lukaku; Rafael Leão; Noa Lang; Mason Greenw
 ## 2026'da kaybettiklerimiz
 Mircea Lucescu; Fatih Ürek; Erol Köse; Ece İrtem; Serhat Kılıç; Rıza Tamer; Kanbolat Görkem Arslan; Eren Kaşıkçı
 (İlber Ortaylı ve Kadir İnanır yazıldı.)
+ÖNCELİKLİ İŞ, bir kez: Kadir İnanır yazısını sitedeki adresiyle (slug: kadir-inanir-kimdir-hayati-filmleri) baştan, daha dolu yaz; ilk paragraftan sonra `[gg_video id="X7gtXR1cpQk" baslik="Kadir İnanır (TRT Arşiv)"]` koy (kanal doğrulandı). Haberler klasöründe bu slug ile tam yazı varsa bu iş bitmiştir.
 
 ## Dizi rehberi (konusu, oyuncuları, hangi kanalda, kaçıncı bölüm)
 Yeraltı; Masumiyet Müzesi; Tuzlu Kahve; Daha 17; Sevdiğim Sensin; Taşacak Bu Deniz; Eşref Rüya; Altı Üstü İstanbul
@@ -19,7 +20,8 @@ Yapay zekâ işimizi elimizden alacak mı; Üniversite diploması hâlâ değerl
 - Doğrulanmış kamusal bilgi: doğum, eğitim, kariyer, eserler, ödüller, güncel durum. Kısa bilgi tablosu ve kariyer çizelgesi olsun.
 - Söylenti, aşk hayatı dedikodusu, servet tahmini, sağlık bilgisi, ev adresi, çocukların adı yazılmaz. Ölüm nedeni yalnızca aile ya da resmî açıklama varsa bir cümleyle; intihar ya da şüpheli ölümde neden yazılmaz.
 - Hakkında dava, suçlama ya da soruşturma bulunan kişide bu konuya girilecekse `onay: true`. Siyasetçilerde övgü ve yergi yok; tarafsız biyografi doğrudan yayınlanır.
-- Kişinin fotoğrafı kullanılmaz. Hayatındaki yer ya da nesne seçilir: kulübünün stadyumu, sahne, görev yaptığı bina, doğduğu şehir.
+- Kişinin fotoğrafı kullanılmaz. Bunun yerine okur kişiyi VİDEODA görür: her kişi yazısında ilk paragraftan sonra resmî kanaldan bir video zorunlu olarak aranır (KURALLAR.md, Haberde video). Öncelik: kulübü, plak şirketi, dizi ya da film yapımcısı, TRT Arşiv, TRT 2, 32.Gün, AA. Başlığı kişinin adıyla başlasın.
+- Kapak görseli ilk bakışta mesleğini anlatmalı: tarihçi için eski kitaplar, futbolcu için kulübünün stadyumu ya da sahası, müzisyen için sahne ve enstrüman, oyuncu için film seti ya da kamera, siyasetçi için görev yaptığı bina. Açıklaması uzun uzun anlatılmadan bağı anlaşılmayan yer fotoğrafı (saray, şehir manzarası) seçme.
 
 ## Dosya kuralları (22 Aralık 2026, Sercan'ın isteği: akademik düzey)
 Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin prestijini taşımalı, karşı yazı yazdıracak kadar iddialı olmalı. Örnek: 2026-12-22-dosya-kapitalizm-tartismasi. Ortaokul-lise düzeyinde tanım, madde madde "savunanlar/karşı çıkanlar" özeti yazma.
