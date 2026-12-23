@@ -223,3 +223,6 @@ Yazmadan önce sor: "Okur bunu telefonda görse dokunur mu, bir arkadaşına yol
 
 ## Yayın listesi
 `YAYIN.md` dosyasını GitHub kendisi üretir (takvim.py). Görevler bu dosyayı yazmaz, elle değiştirmez.
+
+## Başlık kalıcılığı (Sercan, 23 Aralık 2026)
+Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehber yazılarında başlık kalıcı olsun ("Cristiano Ronaldo için 1000 gol neden bu kadar önemli?"); değişen sayı başlığa, özete ve slug alanına konmaz, metinde tarihiyle verilir. Günlük fiyat, maç sonucu ve son dakika haberleri bunun dışındadır.
