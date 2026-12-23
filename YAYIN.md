@@ -2,7 +2,7 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 23 Aralık Çarşamba (33 haber)
+## 23 Aralık Çarşamba (31 haber)
 
 | Saat | Haber |
 |---|---|
@@ -12,7 +12,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 20.04 | [Uzman öğretmenlik başvurusu 2027: Tarihler, şartlar, son gün](https://www.genclikgazetesi.com/uzman-ogretmenlik-basvurusu-2027-tarihleri-sartlari/) |
 | 19.00 | [Taşacak Bu Deniz: Konusu, oyuncuları ve 44. bölüm tarihi](https://www.genclikgazetesi.com/tasacak-bu-deniz-konusu-oyunculari-ve-44-bolum-tarihi/) |
 | 18.00 | [Yılbaşında kar yağacak mı? İl il ihtimaller ve son tahmin](https://www.genclikgazetesi.com/yilbasinda-kar-yagacak-mi-2027-il-il-kar-ihtimali/) |
-| 17.00 | [Romelu Lukaku kimdir? Fenerbahçe’ye uzanan kariyeri ve golleri](https://www.genclikgazetesi.com/romelu-lukaku-kimdir-kariyeri-golleri-fenerbahce/) |
 | 16.43 | [Dosya: Akran zorbalığı artıyor mu, okullarda neyi kaçırıyoruz?](https://www.genclikgazetesi.com/dosya-akran-zorbaligi-okul-siddeti-aileler-ne-yapmali/) |
 | 16.16 | [CIA’nın yusufçuk dronu: 1970’lerin 1 gramlık casusu](https://www.genclikgazetesi.com/cia-yusufcuk-casus-drone-insectothopter/) |
 | 16.01 | [Bursa’da okula bıçak ve baltayla girmek isteyen çocuk tutuklandı](https://www.genclikgazetesi.com/bursa-okula-saldiri-girisimi-14-yasindaki-supheli-tutuklandi/) |
@@ -32,7 +31,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
 | 11.25 | [Casusluk davasında Yanardağ’a ev hapsi, İmamoğlu’na tutukluluk](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
 | 11.18 | [Kaslı göğüs için ameliyat oldu, “kadın protezi takıldı” dedi](https://www.genclikgazetesi.com/reciel-xarson-turkiye-gogus-ameliyati-kadin-protezi-iddiasi/) |
-| 11.00 | [Mohamed Salah kimdir? Liverpool’dan Trabzonspor’a kariyeri](https://www.genclikgazetesi.com/mohamed-salah-kimdir-kariyeri-trabzonspor/) |
 | 09.53 | [Yeni asgari ücretle ne alınır? Ekmekten Togg’a 25 ürün](https://www.genclikgazetesi.com/yeni-asgari-ucretle-ne-alinir-25-urun/) |
 | 09.40 | [2027 çevre cezaları belli oldu: Egzoz ölçümü, gürültü ve çöp](https://www.genclikgazetesi.com/2027-cevre-cezalari-egzoz-olcumu-gurultu-cop/) |
 | 09.00 | [Clint Eastwood 96 yaşında hayatını kaybetti: Kovboydan yönetmene](https://www.genclikgazetesi.com/clint-eastwood-hayatini-kaybetti-kimdir-filmleri/) |
@@ -40,7 +38,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 07.40 | [Özel eğitimde ders süresi değişti: 50 dakika kuralı ne getiriyor?](https://www.genclikgazetesi.com/ozel-egitim-ders-suresi-50-dakika-erken-telafi/) |
 | 07.00 | [2027 noter ücretleri belli oldu: Hangi işlem ne kadar olacak?](https://www.genclikgazetesi.com/2027-noter-ucretleri-islem-tarifesi/) |
 
-## 22 Aralık Salı (35 haber)
+## 22 Aralık Salı (34 haber)
 
 | Saat | Haber |
 |---|---|
@@ -58,7 +56,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 19.00 | [Yeraltı dizisi: Konusu, oyuncuları ve bölüm rehberi](https://www.genclikgazetesi.com/yeralti-dizisi-konusu-oyunculari-bolum-rehberi/) |
 | 18.54 | [Final yapan diziler: Bu sezon 9 dizi ekrana veda etti](https://www.genclikgazetesi.com/final-yapan-diziler-2026-2027-sezonu/) |
 | 18.26 | [Asgari ücret nasıl belirlendi? Üç toplantıda adım adım süreç](https://www.genclikgazetesi.com/asgari-ucret-2027-22-aralik-toplantisi-rakam/) |
-| 17.10 | [N’Golo Kanté kimdir? Fenerbahçe’ye uzanan kariyeri](https://www.genclikgazetesi.com/ngolo-kante-kimdir-kariyeri-fenerbahce/) |
 | 17.00 | [İlaç fiyatları için yeni hesap: Hangi ilaçlar, zam var mı?](https://www.genclikgazetesi.com/ilac-fiyatlari-yeni-hesaplama-yontemi-resmi-gazete/) |
 | 16.40 | [Gaziantep’te fizyoterapi merkezinde yangın: Biri çocuk 3 can kaybı](https://www.genclikgazetesi.com/gaziantep-fizyoterapi-merkezi-yangin-3-can-kaybi/) |
 | 16.40 | [Amasra’daki maden kazasında can kaybı 4’e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-oldu/) |
