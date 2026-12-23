@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 23 Aralık Çarşamba (31 haber)
+## 23 Aralık Çarşamba (32 haber)
 
 | Saat | Haber |
 |---|---|
+| 23.08 | ⏳ Engelli aylığı ve evde bakım yardımı nasıl alınır? Adım adım |
 | 22.00 | [Bedelli askerlik ücreti 2027’de ne kadar olacak, kaç maaş edecek?](https://www.genclikgazetesi.com/bedelli-askerlik-ucreti-2027-kac-maas/) |
 | 21.05 | [Cristiano Ronaldo için 1000 gol neden bu kadar önemli?](https://www.genclikgazetesi.com/cristiano-ronaldo-992-gol-1000-gole-kac-gol-kaldi/) |
 | 20.40 | [Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap](https://www.genclikgazetesi.com/ehliyet-almak-2027-kac-lira-b-sinifi-harc/) |
