@@ -11,6 +11,7 @@ def denetle(i):
     def gorsel_ok(): return bool(g.get("sondakika") or (g.get("alt") and g.get("aciklama") and (g.get("dosya") or g.get("pexels") or g.get("pexels_id") or (K / "gorseller" / str(g.get("yerel"))).is_file())))
     if a.get("yama"):
         oz = a.get("ozet")
+        if a.get("slug") and bool(a.get("gizle")) != bool(a.get("goster")): return h
         if not a.get("slug") or not (gorsel_ok() if g else oz): h.append("yama için slug ve görsel ya da özet gerekli")
         if oz and not 170 <= len(oz) <= 330: h.append(f"giriş metni {len(oz)} karakter (170-330)")
         return h

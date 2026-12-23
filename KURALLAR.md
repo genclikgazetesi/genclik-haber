@@ -61,6 +61,7 @@ Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi e
 - Site Commons fotoğraflarında çekim yılına bakar: 2019 ve sonrası önceliklidir, 2016 öncesi kullanılmaz. Tarih konulu haberde `gorsel.eski: true` yaz.
 - Yayındaki haberin görselini de değiştirmek için `gorsel.yenile: true` ekleyip ekle.py'yi yeniden çalıştır.
 - `yerel` (`"gorsel": {"yerel": "ad.jpg", ...}`): yalnızca Sercan'ın sohbette gönderdiği fotoğraf içindir, `gorseller/` klasöründeki JPEG'i alır. Zamanlanmış görevler yalnızca şu arşivdekileri kullanabilir (yanına yedek olarak `dosya` da yazılır): `ceyrek-altin.jpg` (çeyrek altınlar; altın, düğün, takı haberleri); `ronaldo-al-nassr.jpg` (Ronaldo haberleri; açıklamaya mutlaka "Fotoğraf: Mehrdad Esfahani / SNN, Wikimedia Commons, CC BY 4.0 (kırpıldı)." yazılır). İnternetten bulunan fotoğraf bu yolla ASLA konmaz. Sitede eklenti 1.16.0 kurulu olmadan çalışmaz.
+- Yazıyı yayından çekmek: `{"yama": true, "slug": "...", "gizle": true}`; geri getirmek için `"goster": true`. Yazı silinmez, panelde Taslak olur. YALNIZCA Sercan isteyince; zamanlanmış görevler kullanmaz. Eklenti 1.20.0 gerekir.
 - Yalnızca görsel değiştirmek: `{"yama": true, "slug": "haberin-adresi", "gorsel": {...}}`.
 
 ## Depo öncesi haberleri güncelleme

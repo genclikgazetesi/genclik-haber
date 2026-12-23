@@ -9,13 +9,19 @@ ilk, t = {}, None
 for s in subprocess.run(["git", "log", "--reverse", "--diff-filter=A", "--name-only", "--format=@%ct", "--", "haberler"], cwd=K, capture_output=True, text=True).stdout.splitlines():
     if s.startswith("@"): t = d.datetime.fromtimestamp(int(s[1:]), Z)
     elif s: ilk.setdefault(s, t)
+gizli = {}
+for y in ilk:
+    p = K / y
+    if p.is_file():
+        b = json.loads(p.read_text())
+        if b.get('yama') and (b.get('gizle') or b.get('goster')): gizli[b['slug']] = bool(b.get('gizle'))
 gunler = {}
 for y, eklendi in ilk.items():
     p = K / y
     if not p.is_file(): continue
     try: a = json.loads(p.read_text())
     except ValueError: continue
-    if a.get("yama") or not a.get("baslik"): continue
+    if a.get("yama") or not a.get("baslik") or gizli.get(a.get("slug")): continue
     saat = eklendi + d.timedelta(minutes=10)
     try: saat = max(saat, d.datetime.fromisoformat(a["tarih"]).replace(tzinfo=Z))
     except (KeyError, ValueError, TypeError): pass
