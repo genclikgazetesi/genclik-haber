@@ -95,7 +95,7 @@ Bu bölüm görev metnindeki onay listesinin YERİNE GEÇER. Haberler sorulmadan
 
 ## Canlı akış (22 Aralık 2026, Sercan'ın isteği)
 Site canlı görünmeli, ama haber sayısı hedef DEĞİLDİR; "Tık süzgeci" bölümü önce gelir.
-- Sürekli okunan konular: hava ve uyarılar, zam ve akaryakıt, altın ve döviz, maaş-emekli-asgari ücret, memur alımı ve sınav takvimi, maç sonucu ve programı, transfer (yalnızca resmî açıklama), dizi ve film, telefon ve uygulama yenilikleri, sağlık önerisi (uzman ya da kurum), ulaşım, resmî karar, dünyadan ilginç haber.
+- Sürekli okunan konular: hava ve uyarılar, zam ve akaryakıt, altın ve döviz, maaş-emekli-asgari ücret, memur alımı ve sınav takvimi, maç sonucu ve programı, transfer (yalnızca resmî açıklama), kült sinema (KONULAR.md; dizi haberi ve rehberi yazılmaz), telefon ve uygulama yenilikleri, sağlık önerisi (uzman ya da kurum), ulaşım, resmî karar, dünyadan ilginç haber.
 - Son saatlerin haberini seç; dünden kalan haberi yalnızca yeni bir bilgi varsa yaz.
 - Başlık merak uyandırabilir ama yanıltamaz: asıl bilgiyi saklama ("O isim açıkladı!" gibi), üç nokta ve ünlem kullanma, tık tuzağı kurma.
 - Sayıyı doldurmak için kalite düşürülmez. Doğrulanmış ikinci haber yoksa bir haber yeter.
@@ -141,7 +141,7 @@ Hızlı bakış için https://www.turkiyegazetesi.com.tr/son-dakika (saatli list
 
 ## Günlük kategori planı (hedef, kota değil; değer testi önce gelir)
 Günlük haberler toplam 16-21: Gündem 4-5, Ekonomi 2-3, Spor 2-3, Dünya 1-2, Politika 1, Yaşam 1, Sağlık 1, Eğitim 1, Teknoloji 1, Magazin 1, Kültür-Sanat 0-1, Otomotiv ya da Yerel 1.
-Bunun dışında: kim kimdir ve dizi yazıları günde 4 (dosya günlerinde 2 + 1 dosya), son dakika haberleri gerektiği kadar.
+Bunun dışında: 10.18 çalışmasında kim kimdir, 16.18 çalışmasında 1 kült film (dosya günlerinde filmin yerine dosya); dizi rehberi YAZILMAZ, son dakika haberleri gerektiği kadar.
 Her çalışmada bugün yayınlananları say, sayısı dolan kategoriden (son dakika hariç) yeni haber seçme, hiç girilmemiş kategoriye öncelik ver.
 
 ## Haberde video

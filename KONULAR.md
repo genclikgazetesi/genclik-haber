@@ -10,8 +10,14 @@ Mircea Lucescu; Fatih Ürek; Erol Köse; Ece İrtem; Serhat Kılıç; Rıza Tame
 (İlber Ortaylı ve Kadir İnanır yazıldı.)
 ÖNCELİKLİ İŞ, bir kez: Kadir İnanır yazısını sitedeki adresiyle (slug: kadir-inanir-kimdir-hayati-filmleri) baştan, daha dolu yaz; ilk paragraftan sonra `[gg_video id="X7gtXR1cpQk" baslik="Kadir İnanır (TRT Arşiv)"]` koy (kanal doğrulandı). Haberler klasöründe bu slug ile tam yazı varsa bu iş bitmiştir.
 
-## Dizi rehberi (konusu, oyuncuları, hangi kanalda, kaçıncı bölüm)
-Yeraltı; Masumiyet Müzesi; Tuzlu Kahve; Daha 17; Sevdiğim Sensin; Taşacak Bu Deniz; Eşref Rüya; Altı Üstü İstanbul
+## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
+Dizi rehberi, bölüm özeti, fragman ve yeni bölüm haberi YAZILMAZ. Sırayla her ülkeden bir film; aynı ülke üst üste gelmez:
+- İran: Kirazın Tadı; Yakın Plan; Cennetin Çocukları; Arkadaşımın Evi Nerede; Bir Ayrılık
+- Japonya: Tokyo Hikâyesi; Yedi Samuray; Raşomon; Harakiri; Yaşamak (1952)
+- Türkiye: Susuz Yaz; Sevmek Zamanı; Umut; Selvi Boylum Al Yazmalım; Yol; Anayurt Oteli; Muhsin Bey; Masumiyet (1997)
+- Güney Kore: Cinayet Günlüğü; İlkbahar, Yaz, Sonbahar, Kış... ve İlkbahar; Hizmetçi (1960); İhtiyar Delikanlı; Parazit
+- Afganistan: Osama (2003); Sabır Taşı (2012)
+- Hollywood: Yurttaş Kane; 12 Kızgın Adam; Taksi Şoförü; Baba; Bıçak Sırtı (1982)
 
 ## Dosya (düşündüren, tartışma açan, iki tarafı da anlatan yazılar)
 Yapay zekâ işimizi elimizden alacak mı; Üniversite diploması hâlâ değerli mi; Gençler neden evlenmiyor; Sosyal medya yaş sınırı doğru mu; Ev almak neden hayal oldu; Beyin göçü: gidenler ve kalanlar; Dört günlük çalışma haftası; Nükleer enerji: gerekli mi, riskli mi; Vatandaşlık maaşı işe yarar mı; Tüketim çılgınlığı: ihtiyaç mı, alışkanlık mı
@@ -26,6 +32,14 @@ Bir depo benzin asgari ücretin kaçta kaçıydı, 2002'den bugüne; Düğün 20
 - Hakkında dava, suçlama ya da soruşturma bulunan kişide bu konuya girilecekse `onay: true`. Siyasetçilerde övgü ve yergi yok; tarafsız biyografi doğrudan yayınlanır.
 - Kişinin fotoğrafı kullanılmaz. Bunun yerine okur kişiyi VİDEODA görür: her kişi yazısında ilk paragraftan sonra resmî kanaldan bir video zorunlu olarak aranır (KURALLAR.md, Haberde video). Öncelik: kulübü, plak şirketi, dizi ya da film yapımcısı, TRT Arşiv, TRT 2, 32.Gün, AA. Başlığı kişinin adıyla başlasın.
 - Kapak görseli ilk bakışta mesleğini anlatmalı: tarihçi için eski kitaplar, futbolcu için kulübünün stadyumu ya da sahası, müzisyen için sahne ve enstrüman, oyuncu için film seti ya da kamera, siyasetçi için görev yaptığı bina. Açıklaması uzun uzun anlatılmadan bağı anlaşılmayan yer fotoğrafı (saray, şehir manzarası) seçme.
+
+## Kült sinema kuralları
+- Günde en çok 1 film, 16.18 çalışmasında; o çalışmada başka yazı yazılmaz. 900-1.300 kelime, web çağrısı 15. Dosya günü film yazılmaz.
+- Tanıtım değil, deneme: film neyi anlatıyor, neden kült oldu, çekildiği ülke ve dönem filme nasıl sızdı, yönetmen neyi farklı yaptı, bugün neden izlenmeli. Tek bir sahne ya da tercih üzerinden derine in; "başyapıt", "mutlaka izleyin" gibi boş övgü yok.
+- Künye tablosu: yönetmen, yıl, ülke, süre, oyuncular, ödüller. Yıl, ödül ve süre en az iki kaynaktan doğrulanır. Yapım öyküsü ve sansür bilgisi kaynakta yoksa yazılmaz.
+- Finali açık eden bölümün önünde uyarı olur. Diyalogdan alıntı yapılmaz, kendi cümlenle anlatılır. Yasa dışı izleme sitesi anılmaz; hangi platformda olduğu yalnızca doğrulanırsa yazılır.
+- Afiş, film karesi ve oyuncu fotoğrafı KONMAZ (telif). Kapak: filmin geçtiği yer, eski sinema salonu, film makinesi ya da kamera (Commons, lisansı uygun). Video yalnızca yapımcının, dağıtımcının, festivalin ya da TRT 2'nin resmî kanalından.
+- Etiket: `Kült sinema` + film + yönetmen + ülke. Kategori `kultur-sanat`. Başlık filmin adıyla başlar ("Kirazın Tadı: Kiyarüstemi'nin yolda kurduğu soru" gibi).
 
 ## Dosya kuralları (22 Aralık 2026, Sercan'ın isteği: akademik düzey)
 Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin prestijini taşımalı, karşı yazı yazdıracak kadar iddialı olmalı. Örnek: 2026-12-22-dosya-kapitalizm-tartismasi. Ortaokul-lise düzeyinde tanım, madde madde "savunanlar/karşı çıkanlar" özeti yazma.
