@@ -29,7 +29,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 11.35 | [Benzine bu gece 2,11 lira zam bekleniyor](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
 | 11.32 | [İBB’ye yeni operasyon dalgası: 26 gözaltı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
 | 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
-| 11.25 | [Casusluk davasında savcı İmamoğlu ve Yanardağ için ne istedi?](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
+| 11.25 | [Casusluk davasında Yanardağ’a ev hapsi, İmamoğlu’na tutukluluk](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
 | 11.18 | [Kaslı göğüs için ameliyat oldu, “kadın protezi takıldı” dedi](https://www.genclikgazetesi.com/reciel-xarson-turkiye-gogus-ameliyati-kadin-protezi-iddiasi/) |
 | 11.00 | [Mohamed Salah kimdir? Liverpool’dan Trabzonspor’a kariyeri](https://www.genclikgazetesi.com/mohamed-salah-kimdir-kariyeri-trabzonspor/) |
 | 09.53 | [Yeni asgari ücretle ne alınır? Ekmekten Togg’a 25 ürün](https://www.genclikgazetesi.com/yeni-asgari-ucretle-ne-alinir-25-urun/) |
