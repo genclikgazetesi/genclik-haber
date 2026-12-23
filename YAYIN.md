@@ -1,0 +1,88 @@
+# Gençlik Gazetesi yayın listesi
+
+Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
+
+## 23 Aralık Çarşamba (29 haber)
+
+| Saat | Haber |
+|---|---|
+| 19.00 | [Taşacak Bu Deniz: Konusu, oyuncuları ve 44. bölüm tarihi](https://www.genclikgazetesi.com/tasacak-bu-deniz-konusu-oyunculari-kac-bolum-44-bolum/) |
+| 18.00 | [Yılbaşında kar yağacak mı? İl il ihtimaller ve son tahmin](https://www.genclikgazetesi.com/yilbasinda-kar-yagacak-mi-2027-il-il-kar-ihtimali/) |
+| 17.00 | [Romelu Lukaku kimdir? Fenerbahçe’ye uzanan kariyeri ve golleri](https://www.genclikgazetesi.com/romelu-lukaku-kimdir-kariyeri-golleri-fenerbahce/) |
+| 16.43 | [Dosya: Akran zorbalığı artıyor mu, okullarda neyi kaçırıyoruz?](https://www.genclikgazetesi.com/dosya-akran-zorbaligi-okul-siddeti-aileler-ne-yapmali/) |
+| 16.16 | [CIA’nın yusufçuk dronu: 1970’lerin 1 gramlık casusu](https://www.genclikgazetesi.com/cia-yusufcuk-casus-drone-insectothopter/) |
+| 16.01 | [Bursa’da okula bıçak ve baltayla girmek isteyen çocuk tutuklandı](https://www.genclikgazetesi.com/bursa-okula-saldiri-girisimi-14-yasindaki-supheli-tutuklandi/) |
+| 15.40 | [Yılbaşı otobüs biletlerinin yarısı tükendi: İade kuralı ne diyor?](https://www.genclikgazetesi.com/yilbasi-otobus-bileti-2027-yarisi-tukendi-iade-kurali/) |
+| 15.01 | [Emekli zammı Ocak 2027: Oluşan oran ve maaş maaş hesap](https://www.genclikgazetesi.com/emekli-zammi-ocak-2027-memur-maas-hesabi/) |
+| 14.05 | [Müge Anlı’da yapay zekâ doktora âşık kadına yapay zekâlı ikna](https://www.genclikgazetesi.com/muge-anli-yapay-zeka-doktora-asik-kadin-video/) |
+| 13.20 | [5G abone sayısı 48 milyona ulaştı: Bu rakam neyi anlatıyor?](https://www.genclikgazetesi.com/5g-abone-sayisi-48-milyon-btk-verileri/) |
+| 13.00 | [Masumiyet Müzesi dizisi: Konusu, oyuncuları, kaç bölüm?](https://www.genclikgazetesi.com/masumiyet-muzesi-dizisi-konusu-oyunculari-kac-bolum/) |
+| 12.40 | [KYK bursu 2027’de ne kadar olacak? Resmî durum ve hesaplar](https://www.genclikgazetesi.com/kyk-bursu-2027-ne-kadar-olacak-zam-odeme-gunleri/) |
+| 12.24 | [Asgari ücretle kaç çeyrek altın alınıyordu? 1974’ten bugüne](https://www.genclikgazetesi.com/asgari-ucretle-kac-ceyrek-altin-1974-bugun/) |
+| 12.00 | [Grip ve Covid-19 vakaları artıyor: Ne zaman hastaneye gitmeli?](https://www.genclikgazetesi.com/grip-covid-19-vakalari-artiyor-ne-zaman-hastaneye-gitmeli/) |
+| 11.51 | [Gümüş ve platin fiyatı bugün: Gram kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/gumus-platin-paladyum-gram-fiyati-bugun/) |
+| 11.51 | [Dolar ve euro bugün kaç TL? Sterlin ve frank ne kadar? (23 Aralık)](https://www.genclikgazetesi.com/dolar-euro-bugun-kac-tl-doviz-kurlari/) |
+| 11.51 | [Altın fiyatları bugün: Gram ve çeyrek altın kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/altin-fiyatlari-bugun-gram-ceyrek-altin-kac-tl/) |
+| 11.35 | [Benzine bu gece 2,11 lira zam bekleniyor](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
+| 11.32 | [İBB’ye yeni operasyon dalgası: 26 gözaltı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
+| 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
+| 11.25 | [Casusluk davasında savcı İmamoğlu ve Yanardağ için ne istedi?](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
+| 11.18 | [Kaslı göğüs için ameliyat oldu, “kadın protezi takıldı” dedi](https://www.genclikgazetesi.com/reciel-xarson-turkiye-gogus-ameliyati-kadin-protezi-iddiasi/) |
+| 11.00 | [Mohamed Salah kimdir? Liverpool’dan Trabzonspor’a kariyeri](https://www.genclikgazetesi.com/mohamed-salah-kimdir-kariyeri-trabzonspor/) |
+| 09.53 | [Yeni asgari ücretle ne alınır? Ekmekten Togg’a 25 ürün](https://www.genclikgazetesi.com/yeni-asgari-ucretle-ne-alinir-25-urun/) |
+| 09.40 | [2027 çevre cezaları belli oldu: Egzoz ölçümü, gürültü ve çöp](https://www.genclikgazetesi.com/2027-cevre-cezalari-egzoz-olcumu-gurultu-cop/) |
+| 09.00 | [Clint Eastwood 96 yaşında hayatını kaybetti: Kovboydan yönetmene](https://www.genclikgazetesi.com/clint-eastwood-hayatini-kaybetti-kimdir-filmleri/) |
+| 08.25 | [Trump: Erdoğan benim tarafımda, dolayısıyla İsrail’in tarafında](https://www.genclikgazetesi.com/trump-erdogan-benim-tarafimda-israilin-tarafinda/) |
+| 07.40 | [Özel eğitimde ders süresi değişti: 50 dakika kuralı ne getiriyor?](https://www.genclikgazetesi.com/ozel-egitim-ders-suresi-50-dakika-erken-telafi/) |
+| 07.00 | [2027 noter ücretleri belli oldu: Hangi işlem ne kadar olacak?](https://www.genclikgazetesi.com/2027-noter-ucretleri-islem-tarifesi/) |
+
+## 22 Aralık Salı (35 haber)
+
+| Saat | Haber |
+|---|---|
+| 20.59 | [Dosya: Avrupa’da sağ popülizm neden yükseliyor, gençler nerede?](https://www.genclikgazetesi.com/avrupada-sag-populizm-asiri-sag-ve-gencler/) |
+| 20.56 | [Asgari ücret 36.521 lira: Erdoğan’dan ilk değerlendirme](https://www.genclikgazetesi.com/2027-asgari-ucret-net-36521-lira-oldu/) |
+| 20.30 | [Made in EU kararı 2027’ye kaldı: Türkiye neden kapsam dışında?](https://www.genclikgazetesi.com/made-in-eu-nedir-turkiye-neden-kapsam-disinda/) |
+| 20.29 | [Yarıyıl tatili 2027 ne zaman? Karne günü ve ara tatil tarihleri](https://www.genclikgazetesi.com/yariyil-tatili-2027-ne-zaman-karne-tarihi/) |
+| 20.29 | [Tüketicinin güveni yılı düşüşle kapattı](https://www.genclikgazetesi.com/tuketici-guven-endeksi-aralik-2026/) |
+| 20.29 | [Süper Lig’de devre arası: Puan durumu ve 17. hafta maçları](https://www.genclikgazetesi.com/super-lig-puan-durumu-16-hafta-devre-arasi/) |
+| 20.29 | [Sağlık Bakanlığı 8.939 işçi alıyor: Başvuru, şartlar ve iller](https://www.genclikgazetesi.com/saglik-bakanligi-8939-isci-alimi-basvuru-sartlari/) |
+| 20.29 | [En çok satan otomobil markaları: Togg kasımda üçüncü oldu](https://www.genclikgazetesi.com/en-cok-satan-otomobil-markalari-kasim-2026/) |
+| 20.29 | [2027 YKS ne zaman? İşte kaçırılmaması gereken tarihler](https://www.genclikgazetesi.com/2027-yks-ne-zaman-basvuru-sinav-takvimi/) |
+| 20.14 | [2027 MTV ne kadar olacak? Dolaşan listelerdeki hata ve doğru hesap](https://www.genclikgazetesi.com/2027-mtv-ne-kadar-olacak-tutarlar-hesaplama/) |
+| 19.30 | [TÜBİTAK bursları 2027’de ne kadar? Yeni tutarlar ve şartlar](https://www.genclikgazetesi.com/tubitak-burslari-2027-ne-kadar-sartlar/) |
+| 19.00 | [Yeraltı dizisi: Konusu, oyuncuları ve bölüm rehberi](https://www.genclikgazetesi.com/yeralti-dizisi-konusu-oyunculari-bolum-rehberi/) |
+| 18.54 | [Final yapan diziler: Bu sezon 9 dizi ekrana veda etti](https://www.genclikgazetesi.com/final-yapan-diziler-2026-2027-sezonu/) |
+| 18.26 | [Asgari ücret nasıl belirlendi? Üç toplantıda adım adım süreç](https://www.genclikgazetesi.com/asgari-ucret-2027-22-aralik-toplantisi-rakam/) |
+| 17.10 | [N’Golo Kanté kimdir? Fenerbahçe’ye uzanan kariyeri](https://www.genclikgazetesi.com/ngolo-kante-kimdir-kariyeri-fenerbahce/) |
+| 17.00 | [İlaç fiyatları için yeni hesap: Hangi ilaçlar, zam var mı?](https://www.genclikgazetesi.com/ilac-fiyatlari-yeni-hesaplama-yontemi-resmi-gazete/) |
+| 16.40 | [Gaziantep’te fizyoterapi merkezinde yangın: Biri çocuk 3 can kaybı](https://www.genclikgazetesi.com/gaziantep-fizyoterapi-merkezi-yangin-3-can-kaybi/) |
+| 16.40 | [Amasra’daki maden kazasında can kaybı 4’e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-oldu/) |
+| 16.40 | [Kadir İnanır kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/kadir-inanir-kimdir-hayati-filmleri/) |
+| 16.36 | [Hacıosmanoğlu istifa etmiyor: TFF genel kurulu 19 Haziran’da](https://www.genclikgazetesi.com/tff-haciosmanoglu-istifa-etmiyor-genel-kurul-19-haziran-2027/) |
+| 16.00 | [Hava durumu: 23 Aralık’ta üç ile sarı kodlu yağış uyarısı](https://www.genclikgazetesi.com/hava-durumu-23-aralik-sari-kod-canakkale-edirne-kirklareli/) |
+| 15.40 | [İlber Ortaylı kimdir? Hayatı, eserleri ve mirası](https://www.genclikgazetesi.com/ilber-ortayli-kimdir-hayati-eserleri/) |
+| 15.00 | [GÖKSUR gece dikey atış testini geçti: Sistem ne işe yarıyor?](https://www.genclikgazetesi.com/goksur-gece-dikey-atis-testi-sinop/) |
+| 14.19 | [Konya’da bina çöktü: O gece adım adım neler yaşandı?](https://www.genclikgazetesi.com/konya-karatay-bina-coktu-son-durum/) |
+| 14.00 | [Motorine zam geldi: 22 Aralık benzin, motorin ve LPG fiyatları](https://www.genclikgazetesi.com/motorine-zam-geldi-22-aralik-2026-akaryakit-fiyatlari/) |
+| 13.15 | [Google 2026’yı açıkladı: Türkiye en çok kimleri aradı?](https://www.genclikgazetesi.com/google-2026-en-cok-arananlar-turkiye/) |
+| 12.00 | [Diri fay haritası yenilendi: Fay sayısı 485’ten 700’e çıktı](https://www.genclikgazetesi.com/turkiye-diri-fay-haritasi-2026-fay-sayisi-700/) |
+| 12.00 | [ABD’de kış fırtınası: Yüz binlerce abone elektriksiz, uçuşlar iptal](https://www.genclikgazetesi.com/abd-kis-firtinasi-elektrik-kesintisi-ucus-iptalleri-aralik-2026/) |
+| 10.29 | [Evlilik kredisi 300 bin liraya çıkıyor: 2027 tutarları ve şartlar](https://www.genclikgazetesi.com/evlilik-kredisi-2027-tutar-basvuru-sartlari/) |
+| 10.00 | [ChatGPT Apple Watch’a geldi: Kimler kullanabilir, nasıl kurulur?](https://www.genclikgazetesi.com/chatgpt-apple-watch-nasil-kurulur-kimler-kullanabilir/) |
+| 08.30 | [YÖK yönetmeliği değişti: Engelli adaylar için sınavda yeni kurallar](https://www.genclikgazetesi.com/engelli-adaylar-sinav-yonetmeligi-degisti-2026/) |
+| 07.37 | [Konya’da çöken binada can kaybı 3’e yükseldi](https://www.genclikgazetesi.com/konya-karatay-coken-bina-son-durum/) |
+| 07.10 | [Türkiye Kupası 5. tur programı: Hangi maç ne zaman, hangi kanalda?](https://www.genclikgazetesi.com/turkiye-kupasi-5-tur-mac-programi-22-24-aralik/) |
+| 07.10 | [Amasra'daki maden kazasında can kaybı 4'e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-yukseldi/) |
+| 01.48 | [2027 resmî tatiller belli: Bayramlar hangi günlere geliyor?](https://www.genclikgazetesi.com/2027-resmi-tatiller-bayram-gunleri/) |
+
+## Her gün yeni haber ne zaman gelir?
+
+| Saat | Ne gelir? |
+|---|---|
+| 07, 09, 12, 15, 18, 20, 22 dolayı | Günlük haberler, her seferinde en çok 2 |
+| 10.30 dolayı | Kim kimdir |
+| 16.30 dolayı | Kült film ya da dosya |
+| 07-23 arası, iki saatte bir | Son dakika kontrolü, önemli gelişme varsa |
+
+Uygun konu yoksa o saatte haber girilmez.
