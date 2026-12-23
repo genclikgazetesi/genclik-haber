@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.05 | [Ronaldo 992. golünü attı: 1000 gole 8 kaldı, peşinde kim var?](https://www.genclikgazetesi.com/cristiano-ronaldo-992-gol-1000-gole-kac-gol-kaldi/) |
+| 21.05 | [Cristiano Ronaldo için 1000 gol neden bu kadar önemli?](https://www.genclikgazetesi.com/cristiano-ronaldo-992-gol-1000-gole-kac-gol-kaldi/) |
 | 20.40 | [Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap](https://www.genclikgazetesi.com/ehliyet-almak-2027-kac-lira-b-sinifi-harc/) |
 | 20.04 | [Uzman öğretmenlik başvurusu 2027: Tarihler, şartlar, son gün](https://www.genclikgazetesi.com/uzman-ogretmenlik-basvurusu-2027-tarihleri-sartlari/) |
 | 19.00 | [Taşacak Bu Deniz: Konusu, oyuncuları ve 44. bölüm tarihi](https://www.genclikgazetesi.com/tasacak-bu-deniz-konusu-oyunculari-ve-44-bolum-tarihi/) |
