@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 23.08 | ⏳ Engelli aylığı ve evde bakım yardımı nasıl alınır? Adım adım |
+| 23.08 | [Engelli aylığı ve evde bakım yardımı nasıl alınır? Adım adım](https://www.genclikgazetesi.com/engelli-ayligi-evde-bakim-yardimi-nasil-alinir/) |
 | 22.00 | [Bedelli askerlik ücreti 2027’de ne kadar olacak, kaç maaş edecek?](https://www.genclikgazetesi.com/bedelli-askerlik-ucreti-2027-kac-maas/) |
 | 21.05 | [Cristiano Ronaldo için 1000 gol neden bu kadar önemli?](https://www.genclikgazetesi.com/cristiano-ronaldo-992-gol-1000-gole-kac-gol-kaldi/) |
 | 20.40 | [Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap](https://www.genclikgazetesi.com/ehliyet-almak-2027-kac-lira-b-sinifi-harc/) |
@@ -30,7 +30,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 11.35 | [Benzine bu gece 2,11 lira zam bekleniyor](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
 | 11.32 | [İBB’ye yeni operasyon dalgası: 26 gözaltı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
 | 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
-| 11.25 | [Casusluk davasında Yanardağ’a ev hapsi, İmamoğlu’na tutukluluk](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
+| 11.25 | [Yanardağ Silivri’den çıktı, İmamoğlu’nun tutukluluğu sürüyor](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
 | 11.18 | [Kaslı göğüs için ameliyat oldu, “kadın protezi takıldı” dedi](https://www.genclikgazetesi.com/reciel-xarson-turkiye-gogus-ameliyati-kadin-protezi-iddiasi/) |
 | 09.53 | [Yeni asgari ücretle ne alınır? Ekmekten Togg’a 25 ürün](https://www.genclikgazetesi.com/yeni-asgari-ucretle-ne-alinir-25-urun/) |
 | 09.40 | [2027 çevre cezaları belli oldu: Egzoz ölçümü, gürültü ve çöp](https://www.genclikgazetesi.com/2027-cevre-cezalari-egzoz-olcumu-gurultu-cop/) |
