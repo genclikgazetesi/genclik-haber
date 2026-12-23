@@ -16,6 +16,10 @@ Yeraltı; Masumiyet Müzesi; Tuzlu Kahve; Daha 17; Sevdiğim Sensin; Taşacak Bu
 ## Dosya (düşündüren, tartışma açan, iki tarafı da anlatan yazılar)
 Yapay zekâ işimizi elimizden alacak mı; Üniversite diploması hâlâ değerli mi; Gençler neden evlenmiyor; Sosyal medya yaş sınırı doğru mu; Ev almak neden hayal oldu; Beyin göçü: gidenler ve kalanlar; Dört günlük çalışma haftası; Nükleer enerji: gerekli mi, riskli mi; Vatandaşlık maaşı işe yarar mı; Tüketim çılgınlığı: ihtiyaç mı, alışkanlık mı
 
+## Niş işler (hesap ve karşılaştırma; günlük haber çalışmaları yazar, yazılanı bu listeden siler)
+Her birinde rakamlar en az iki kaynaktan doğrulanır, hesap kodla yapılır, yöntem yazının sonunda açıklanır, telefona sığan tablo konur. Siyasi dönem karşılaştırmasında taraf tutulmaz. Güvenilir veri yoksa konu atlanır.
+Bir depo benzin asgari ücretin kaçta kaçıydı, 2002'den bugüne; Düğün 2027'de kaça mal olur, kalem kalem; Üniversiteyi başka şehirde okumanın aylık maliyeti; Kaç asgari ücretle sıfır otomobil alınıyordu; Asgari ücretle kaç simit, kaç ekmek alınıyordu; KYK bursuyla bir ay geçer mi; İlk eve çıkmanın maliyeti: depozito, eşya, abonelik; Ehliyet almak 2027'de toplam kaç lira; Askerliği bedelli yapmak kaç maaş; Bir bebeğin ilk yılı kaça mal olur; Hangi meslek kaç asgari ücret kazanıyor; Yılbaşı sofrası geçen yıla göre ne kadar zamlandı
+
 ## Kim kimdir kuralları
 - Doğrulanmış kamusal bilgi: doğum, eğitim, kariyer, eserler, ödüller, güncel durum. Kısa bilgi tablosu ve kariyer çizelgesi olsun.
 - Söylenti, aşk hayatı dedikodusu, servet tahmini, sağlık bilgisi, ev adresi, çocukların adı yazılmaz. Ölüm nedeni yalnızca aile ya da resmî açıklama varsa bir cümleyle; intihar ya da şüpheli ölümde neden yazılmaz.

@@ -94,7 +94,7 @@ Bu bölüm görev metnindeki onay listesinin YERİNE GEÇER. Haberler sorulmadan
 `onay: true` yalnızca, adı açıkça yazılması gereken bir kişi ya da kuruma ağır suçlama içeren ve resmî açıklamaya dayanmayan haber içindir; mümkünse böyle haber hiç yazılmaz. İntihar haberi yazılmaz.
 
 ## Canlı akış (22 Aralık 2026, Sercan'ın isteği)
-Site büyük haber portalları gibi canlı görünmeli: günde yaklaşık 26-30 haber. Her saatte biri ayrıntılı, biri kısa haber olabilir.
+Site canlı görünmeli, ama haber sayısı hedef DEĞİLDİR; "Tık süzgeci" bölümü önce gelir.
 - Sürekli okunan konular: hava ve uyarılar, zam ve akaryakıt, altın ve döviz, maaş-emekli-asgari ücret, memur alımı ve sınav takvimi, maç sonucu ve programı, transfer (yalnızca resmî açıklama), dizi ve film, telefon ve uygulama yenilikleri, sağlık önerisi (uzman ya da kurum), ulaşım, resmî karar, dünyadan ilginç haber.
 - Son saatlerin haberini seç; dünden kalan haberi yalnızca yeni bir bilgi varsa yaz.
 - Başlık merak uyandırabilir ama yanıltamaz: asıl bilgiyi saklama ("O isim açıkladı!" gibi), üç nokta ve ünlem kullanma, tık tuzağı kurma.
@@ -209,6 +209,14 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 
 ## Çalışma düzeni, son hâli (22 Aralık 2026 akşamı; görev metnindeki saat, sıklık ve sayıların yerine geçer)
 Haftalık kullanım hakkı bitmesin diye çalışma sayısı azaltıldı.
-- Günlük haberler günde 7 kez çalışır: 06.41, 08.41, 11.41, 14.41, 17.41, 19.41, 21.41. Her çalışmada 2-3 haber hazırla. İlki izleyen tam saate (07.00, 09.00, 12.00, 15.00, 18.00, 20.00, 22.00), ikincisi 40 dakika, üçüncüsü 80 dakika sonrasına. Üçüncü haber yalnızca gerçekten değerliyse yazılır; zayıf haber yazılmaz.
+- Günlük haberler günde 7 kez çalışır: 06.41, 08.41, 11.41, 14.41, 17.41, 19.41, 21.41. Her çalışmada 1-2 haber hazırla (Tık süzgeci). İlki izleyen tam saate (07.00, 09.00, 12.00, 15.00, 18.00, 20.00, 22.00), ikincisi 40 dakika sonrasına. Süzgeçten geçen konu yoksa hiç haber yazmadan bitir; bu başarısızlık sayılmaz.
 - Son dakika nöbeti 07.11-23.11 arasında iki saatte bir çalışır. Son 60-90 dakikaya değil, son 2 saatin gelişmelerine bak; 07.11 çalışmasında bütün geceye bak (23.00'ten sonrası). Yeni bir şey yoksa 2-3 aramadan sonra depoyu eklemeden bitir.
 - Tutumlu çalış: aynı bilgiyi yeniden arama, uzun sayfaları gereksiz açma. Günlük haber çalışmasında en çok 25, nöbette en çok 12 web çağrısı kullan. Doğrulama kuralı (en az iki kaynak) değişmez.
+
+## Tık süzgeci (Sercan, 23 Aralık 2026: "Olsun diye haber koymayalım. Daha niş işler paylaşılabilir."; sayı ve kota veren bütün maddelerin yerine geçer)
+Yazmadan önce sor: "Okur bunu telefonda görse dokunur mu, bir arkadaşına yollar mı?" Aşağıdakilerden en az BİRİ yoksa haberi yazma:
+1. Okurun cebine, işine, okuluna ya da gününe doğrudan dokunuyor ve ne yapacağını söylüyor (zam, maaş, başvuru, son gün, ceza).
+2. Şu anda gerçekten çok aranıyor ya da konuşuluyor (Google listesinde bugünün tarihiyle görüldü ya da büyük portalların hepsinde öne çıkmış).
+3. NİŞ İŞ: başka sitede hazır bulunmayan, bizim hesabımız, karşılaştırmamız ya da derlememiz.
+- YAZILMAZ: kurum bülteni ve istatistik açıklaması (örnek: "5G abone sayısı 48 milyona ulaştı"), sektör raporu, atama, protokol, ziyaret, açılış; kimsenin aramadığı yönetmelik ayrıntısı; başlığı "ne anlatıyor" diye biten yorumlar. Veri ilginçse okurun sorusuna çevrilir ("Telefonum 5G çekiyor mu, tarifem değişir mi?"); çevrilemiyorsa bırakılır.
+- Günde en az bir niş iş hedefle. Örnek alınacaklar: "Yeni asgari ücretle ne alınır? 25 ürün" ve "Asgari ücretle kaç çeyrek altın alınıyordu? 1974'ten bugüne". Sıradaki konular KONULAR.md içinde "Niş işler" başlığında.
