@@ -79,7 +79,6 @@
 {"id": "2026-12-23-tasacak-bu-deniz-kapak", "surum": 1},
 {"id": "2026-12-23-uzman-ogretmenlik-basvurusu", "surum": 1},
 {"id": "2026-12-23-ehliyet-almak-2027", "surum": 2},
-{"id": "2026-12-23-casusluk-davasi-savci-talebi", "surum": 2},
 {"id": "2026-12-23-ronaldo-992-gol", "surum": 4},
 {"id": "2026-12-23-bedelli-askerlik-2027", "surum": 3},
 {"id": "2026-12-23-gizle-kante", "surum": 2},
@@ -93,5 +92,6 @@
 {"id": "2026-12-23-muge-anli-yapay-zeka-doktor", "surum": 3},
 {"id": "2026-12-22-goksur-gece-dikey-atis", "surum": 7},
 {"id": "2026-12-22-engelli-adaylar-sinav-yonetmeligi", "surum": 9},
-{"id": "2026-12-23-ozel-egitim-ders-suresi", "surum": 2}
+{"id": "2026-12-23-ozel-egitim-ders-suresi", "surum": 2},
+{"id": "2026-12-23-casusluk-davasi-savci-talebi", "surum": 3}
 ]
