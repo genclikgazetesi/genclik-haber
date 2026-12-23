@@ -2,13 +2,11 @@
 
 Google Türkiye 2026 listesinden. Yazılmış olanı (haberler/ klasöründe) atla, yukarıdan aşağı ilerle.
 
-## Kim kimdir (yaşayanlar)
-Haluk Levent; Mohamed Salah; Romelu Lukaku; Rafael Leão; Noa Lang; Mason Greenwood; Emre Belözoğlu; Aziz Yıldırım; Kemal Kılıçdaroğlu
-
-## 2026'da kaybettiklerimiz
-Mircea Lucescu; Fatih Ürek; Erol Köse; Ece İrtem; Serhat Kılıç; Rıza Tamer; Kanbolat Görkem Arslan; Eren Kaşıkçı
-(İlber Ortaylı ve Kadir İnanır yazıldı.)
-ÖNCELİKLİ İŞ, bir kez: Kadir İnanır yazısını sitedeki adresiyle (slug: kadir-inanir-kimdir-hayati-filmleri) baştan, daha dolu yaz; ilk paragraftan sonra `[gg_video id="X7gtXR1cpQk" baslik="Kadir İnanır (TRT Arşiv)"]` koy (kanal doğrulandı). Haberler klasöründe bu slug ile tam yazı varsa bu iş bitmiştir.
+## Kim kimdir: yalnızca SERCAN'IN SEÇTİĞİ İSİMLER (23 Aralık 2026: "Futbolculardan yapmayalım, amatör ve alakasız duruyor; ünlülerde isimlere ben karar vereyim")
+Onaylı isimler: (şu an yok)
+- Bu satırda isim yoksa kim kimdir yazısı YAZILMAZ; 10.18 çalışması araştırma yapmadan hemen biter, yerine başka yazı yazmaz.
+- Hiçbir çalışma listeye kendiliğinden isim eklemez, aramalarda çok çıksa bile. Futbolcu, teknik direktör ve kulüp yöneticisi için kim kimdir yazılmaz.
+- Yazılan isim satırdan silinir. Ölüm, ödül ya da büyük bir gelişme olduğunda kişiyi tanıtan bölüm içeren HABER yazılabilir; başlığı "kimdir" kalıbıyla kurulmaz.
 
 ## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
 Dizi rehberi, bölüm özeti, fragman ve yeni bölüm haberi YAZILMAZ. Sırayla her ülkeden bir film; aynı ülke üst üste gelmez:

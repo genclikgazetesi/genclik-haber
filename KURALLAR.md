@@ -141,7 +141,7 @@ Hızlı bakış için https://www.turkiyegazetesi.com.tr/son-dakika (saatli list
 
 ## Günlük kategori planı (hedef, kota değil; değer testi önce gelir)
 Günlük haberler toplam 16-21: Gündem 4-5, Ekonomi 2-3, Spor 2-3, Dünya 1-2, Politika 1, Yaşam 1, Sağlık 1, Eğitim 1, Teknoloji 1, Magazin 1, Kültür-Sanat 0-1, Otomotiv ya da Yerel 1.
-Bunun dışında: 10.18 çalışmasında kim kimdir, 16.18 çalışmasında 1 kült film (dosya günlerinde filmin yerine dosya); dizi rehberi YAZILMAZ, son dakika haberleri gerektiği kadar.
+Bunun dışında: 10.18 çalışmasında YALNIZCA Sercan'ın KONULAR.md'ye yazdırdığı isim varsa kim kimdir (isim yoksa hiçbir şey yazılmaz; futbolcu yazılmaz), 16.18 çalışmasında 1 kült film (dosya günlerinde filmin yerine dosya); dizi rehberi YAZILMAZ, son dakika haberleri gerektiği kadar.
 Her çalışmada bugün yayınlananları say, sayısı dolan kategoriden (son dakika hariç) yeni haber seçme, hiç girilmemiş kategoriye öncelik ver.
 
 ## Haberde video

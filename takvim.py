@@ -26,7 +26,7 @@ for g in sorted((g for g in gunler if g > simdi.date() - d.timedelta(days=7)), r
     o += [f"## {g.day} {AY[g.month-1]} {GUN[g.weekday()]} ({len(L)} haber)", "", "| Saat | Haber |", "|---|---|"]
     o += [f"| {s:%H.%M} | " + (f"⏳ {b}" if s > simdi else f"[{b}](https://www.genclikgazetesi.com/{u}/)") + " |" for s, b, u in L] + [""]
 o += ["## Her gün yeni haber ne zaman gelir?", "", "| Saat | Ne gelir? |", "|---|---|",
-      "| 07, 09, 12, 15, 18, 20, 22 dolayı | Günlük haberler, her seferinde en çok 2 |", "| 10.30 dolayı | Kim kimdir |",
+      "| 07, 09, 12, 15, 18, 20, 22 dolayı | Günlük haberler, her seferinde en çok 2 |", "| 10.30 dolayı | Kim kimdir, yalnızca senin seçtiğin isim varsa |",
       "| 16.30 dolayı | Kült film ya da dosya |", "| 07-23 arası, iki saatte bir | Son dakika kontrolü, önemli gelişme varsa |", "",
       "Uygun konu yoksa o saatte haber girilmez.", ""]
 (K / "YAYIN.md").write_text("\n".join(o))
