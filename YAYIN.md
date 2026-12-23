@@ -84,7 +84,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Ne gelir? |
 |---|---|
 | 07, 09, 12, 15, 18, 20, 22 dolayı | Günlük haberler, her seferinde en çok 2 |
-| 10.30 dolayı | Kim kimdir |
+| 10.30 dolayı | Kim kimdir, yalnızca senin seçtiğin isim varsa |
 | 16.30 dolayı | Kült film ya da dosya |
 | 07-23 arası, iki saatte bir | Son dakika kontrolü, önemli gelişme varsa |
 
