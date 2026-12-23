@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 23 Aralık Çarşamba (32 haber)
+## 23 Aralık Çarşamba (33 haber)
 
 | Saat | Haber |
 |---|---|
+| 22.00 | ⏳ Bedelli askerlik ücreti 2027’de ne kadar olacak, kaç maaş edecek? |
 | 21.05 | [Cristiano Ronaldo için 1000 gol neden bu kadar önemli?](https://www.genclikgazetesi.com/cristiano-ronaldo-992-gol-1000-gole-kac-gol-kaldi/) |
 | 20.40 | [Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap](https://www.genclikgazetesi.com/ehliyet-almak-2027-kac-lira-b-sinifi-harc/) |
 | 20.04 | [Uzman öğretmenlik başvurusu 2027: Tarihler, şartlar, son gün](https://www.genclikgazetesi.com/uzman-ogretmenlik-basvurusu-2027-tarihleri-sartlari/) |
