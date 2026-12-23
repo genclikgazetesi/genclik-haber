@@ -8,7 +8,7 @@ def denetle(i):
     if not re.fullmatch(r"\d{4}-\d\d-\d\d-[a-z0-9-]{3,100}", i): h.append("ID biçimi yanlış")
     a = json.loads((K / "haberler" / f"{i}.json").read_text("utf-8"))
     g = a.get("gorsel") or {}
-    def gorsel_ok(): return bool(g.get("sondakika") or (g.get("alt") and g.get("aciklama") and (g.get("dosya") or g.get("pexels") or g.get("pexels_id"))))
+    def gorsel_ok(): return bool(g.get("sondakika") or (g.get("alt") and g.get("aciklama") and (g.get("dosya") or g.get("pexels") or g.get("pexels_id") or (K / "gorseller" / str(g.get("yerel"))).is_file())))
     if a.get("yama"):
         oz = a.get("ozet")
         if not a.get("slug") or not (gorsel_ok() if g else oz): h.append("yama için slug ve görsel ya da özet gerekli")

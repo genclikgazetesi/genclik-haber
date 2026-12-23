@@ -60,6 +60,7 @@ Son 48 saatin "Son dakika" haberlerini yeniden ara. Sitedeki sayı ya da bilgi e
 - `gorsel.pexels` (Pexels ya da Pixabay'de aranır): İngilizce kısa arama ("stethoscope on desk"). Yalnızca genel konularda (sağlık, yaşam, eğitim, ekonomi, teknoloji, yemek, hava) kullan; kişi değil nesne ya da mekân ara. Gerçek olay (deprem, kaza, yangın), belirli yer, kurum ve kulüp haberinde kullanma, orada Commons adayı ver. Yanına her zaman `dosya` adaylarını da yaz: Pexels ya da Pixabay anahtarı yoksa onlar kullanılır.
 - Site Commons fotoğraflarında çekim yılına bakar: 2019 ve sonrası önceliklidir, 2016 öncesi kullanılmaz. Tarih konulu haberde `gorsel.eski: true` yaz.
 - Yayındaki haberin görselini de değiştirmek için `gorsel.yenile: true` ekleyip ekle.py'yi yeniden çalıştır.
+- `yerel` (`"gorsel": {"yerel": "ad.jpg", ...}`): yalnızca Sercan'ın sohbette gönderdiği fotoğraf içindir, `gorseller/` klasöründeki JPEG'i alır. Zamanlanmış görevler KULLANMAZ; internetten bulunan fotoğraf bu yolla ASLA konmaz. Sitede eklenti 1.16.0 kurulu olmadan çalışmaz.
 - Yalnızca görsel değiştirmek: `{"yama": true, "slug": "haberin-adresi", "gorsel": {...}}`.
 
 ## Depo öncesi haberleri güncelleme
