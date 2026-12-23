@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 20.40 | ⏳ Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap |
-| 20.04 | ⏳ Uzman öğretmenlik başvurusu 2027: Tarihler, şartlar, son gün |
+| 20.40 | [Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap](https://www.genclikgazetesi.com/ehliyet-almak-2027-kac-lira-b-sinifi-harc/) |
+| 20.04 | [Uzman öğretmenlik başvurusu 2027: Tarihler, şartlar, son gün](https://www.genclikgazetesi.com/uzman-ogretmenlik-basvurusu-2027-tarihleri-sartlari/) |
 | 19.00 | [Taşacak Bu Deniz: Konusu, oyuncuları ve 44. bölüm tarihi](https://www.genclikgazetesi.com/tasacak-bu-deniz-konusu-oyunculari-ve-44-bolum-tarihi/) |
 | 18.00 | [Yılbaşında kar yağacak mı? İl il ihtimaller ve son tahmin](https://www.genclikgazetesi.com/yilbasinda-kar-yagacak-mi-2027-il-il-kar-ihtimali/) |
 | 17.00 | [Romelu Lukaku kimdir? Fenerbahçe’ye uzanan kariyeri ve golleri](https://www.genclikgazetesi.com/romelu-lukaku-kimdir-kariyeri-golleri-fenerbahce/) |
