@@ -63,7 +63,6 @@
 {"id": "2026-12-23-casusluk-davasi-savci-talebi", "surum": 1},
 {"id": "2026-12-22-konya-coken-bina-son-durum", "surum": 15},
 {"id": "2026-12-22-gaziantep-is-yeri-yangini", "surum": 7},
-{"id": "2026-12-23-paribu-guvenlik-olayi", "surum": 1},
 {"id": "2026-12-23-ibb-operasyon-26-gozalti", "surum": 1},
 {"id": "2026-12-23-benzin-zammi", "surum": 1},
 {"id": "2026-12-22-konya-gecenin-akisi", "surum": 11},
@@ -78,5 +77,6 @@
 {"id": "2026-12-23-muge-anli-yapay-zeka-doktor", "surum": 2},
 {"id": "2026-12-23-emekli-memur-zammi-ocak-2027", "surum": 1},
 {"id": "2026-12-23-yilbasi-otobus-biletleri", "surum": 2},
-{"id": "2026-12-22-asgari-ucret-2027-aciklandi", "surum": 4}
+{"id": "2026-12-22-asgari-ucret-2027-aciklandi", "surum": 4},
+{"id": "2026-12-23-paribu-guvenlik-olayi", "surum": 2}
 ]
