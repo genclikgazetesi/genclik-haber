@@ -220,3 +220,6 @@ Yazmadan önce sor: "Okur bunu telefonda görse dokunur mu, bir arkadaşına yol
 3. NİŞ İŞ: başka sitede hazır bulunmayan, bizim hesabımız, karşılaştırmamız ya da derlememiz.
 - YAZILMAZ: kurum bülteni ve istatistik açıklaması (örnek: "5G abone sayısı 48 milyona ulaştı"), sektör raporu, atama, protokol, ziyaret, açılış; kimsenin aramadığı yönetmelik ayrıntısı; başlığı "ne anlatıyor" diye biten yorumlar. Veri ilginçse okurun sorusuna çevrilir ("Telefonum 5G çekiyor mu, tarifem değişir mi?"); çevrilemiyorsa bırakılır.
 - Günde en az bir niş iş hedefle. Örnek alınacaklar: "Yeni asgari ücretle ne alınır? 25 ürün" ve "Asgari ücretle kaç çeyrek altın alınıyordu? 1974'ten bugüne". Sıradaki konular KONULAR.md içinde "Niş işler" başlığında.
+
+## Yayın listesi
+`YAYIN.md` dosyasını GitHub kendisi üretir (takvim.py). Görevler bu dosyayı yazmaz, elle değiştirmez.

@@ -1,0 +1,30 @@
+name: Yayin listesi
+on:
+  push:
+    branches: [main]
+    paths: ['haberler/**', 'takvim.py', '.github/workflows/yayin.yml']
+  schedule:
+    - cron: '7 3-20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yayin
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 takvim.py
+            git add YAYIN.md
+            git diff --cached --quiet && exit 0
+            git -c user.name="Yayin listesi" -c user.email="bilgi@genclikgazetesi.com" commit -qm "Yayın listesi güncellendi"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
