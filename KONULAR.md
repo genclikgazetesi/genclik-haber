@@ -50,3 +50,7 @@ Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin 
 - Başlık "Dosya:" ile başlar, `Dosya` etiketi konur, onaysız yayınlanır.
 
 - Dinçer Azaphan haberi Sercan’ın isteğiyle 22 Aralık’ta kaldırıldı; yeniden yazılmasın.
+
+## Engelsiz köşesi (etiket: Engelsiz; kurallar KURALLAR.md sonunda)
+- YAYINDA: engelli aylığı ve evde bakım yardımı (2026-12-23-engelli-ayligi-evde-bakim). OCAK BAŞINDA yeni memur katsayısı açıklanınca tutarları AYNI dosyada güncelle.
+- Sırada: EKPSS 2027 takvimi ve başvuru; engelliler için ÖTV'siz araç ve 2027 üst sınırı; ücretsiz ve indirimli ulaşım (şehir içi, TCDD, uçak); engelli sağlık kurulu raporu ve ÇÖZGER nasıl alınır, itiraz; engelliler için erken emeklilik ve gelir vergisi indirimi; engelli öğrenciye taşıma, burs ve sınav hakları.

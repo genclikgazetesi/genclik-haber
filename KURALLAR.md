@@ -227,3 +227,9 @@ Yazmadan önce sor: "Okur bunu telefonda görse dokunur mu, bir arkadaşına yol
 
 ## Başlık kalıcılığı (Sercan, 23 Aralık 2026)
 Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehber yazılarında başlık kalıcı olsun ("Cristiano Ronaldo için 1000 gol neden bu kadar önemli?"); değişen sayı başlığa, özete ve slug alanına konmaz, metinde tarihiyle verilir. Günlük fiyat, maç sonucu ve son dakika haberleri bunun dışındadır.
+
+## Kısaca kutusu, video özeti ve Engelsiz köşesi (Sercan, 23 Aralık 2026)
+- KISACA: 700 kelimeyi aşan her yazı `<h2>Kısaca</h2><ul>...</ul>` ile BAŞLAR (metnin ilk öğesi; tema bunu kutuya çevirir). 3-4 madde, madde başına en çok 2 kısa cümle. Gündelik sözcükler, etken çatı; terim, benzetme ve iç içe cümle yok. Amaç zihinsel engelli, yaşlı ya da Türkçeyi yeni öğrenen birinin de konuyu anlaması. Akademik üslup kuralı bu kutuda GEÇMEZ, metnin geri kalanında geçer. Son dakika haberinde kutu yok.
+- VİDEO ÖZETİ: Videonun hemen altına `<p><strong>Videonun yazılı özeti:</strong> ...</p>`: kim konuşuyor, ne söylüyor, ekranda ne görünüyor; 1-3 cümle, işitme engelli okur için. Yalnızca haber kaynaklarında yazan içerik; içeriği doğrulanamayan videoya özet UYDURMA, paragrafı koyma.
+- ENGELSİZ: Engelli, yaşlı ve bakım veren okura gerçekten iş gördüren rehberler. Etiketlerin ilki `Engelsiz`. Haftada en çok 1-2 yazı. Kaynak Bakanlık, SGK, ÖSYM, GİB ya da Resmî Gazete; her tutarın geçerli olduğu dönem yazılır, tarih konur, tutar değişince aynı yazı güncellenir. Saygılı dil: "engelli kişi"; "özürlü", "sakat", "hasta", "engeline rağmen", acıma ve kahramanlık dili yok.
+- Bakanlığın sosyal yardım hattı ALO 144'tür; ALO 183 artık Şiddetle Mücadele Hattı.

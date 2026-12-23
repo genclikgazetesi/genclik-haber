@@ -25,6 +25,7 @@ def denetle(i):
     # 22 Aralık 2026 öncesi/ilk gün haberleri eski uzunlukta güncellenebilir.
     alt = 220 if i < "2026-12-23" or "Son dakika" in (a.get("etiketler") or []) else 430
     if n < alt: h.append(f"metin {n} kelime (en az {alt})")
+    if i >= "2026-12-24" and n > 700 and "Son dakika" not in (a.get("etiketler") or []) and not re.match(r"\s*<h2>Kısaca</h2>\s*<ul>", a["icerik"]): h.append("700 kelimeyi aşan yazı Kısaca kutusuyla başlamalı (KURALLAR.md son bölüm)")
     # Üslup ölçümü: kopuk kısa cümleler reddedilir (KURALLAR.md, "Dil, derinlik ve uzunluk").
     x = re.sub(r"<(table|h2|ul|ol)\b.*?</\1>|\[gg_video[^\]]*\]", " ", a["icerik"], flags=re.S); c = []
     for q in re.findall(r"<p>(.*?)</p>", x, re.S):
