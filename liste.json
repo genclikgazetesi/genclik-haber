@@ -73,7 +73,6 @@
 {"id": "2026-12-23-asgari-ucret-ceyrek-altin-tarihi", "surum": 2},
 {"id": "2026-12-23-trump-erdogan-israil", "surum": 2},
 {"id": "2026-12-23-muge-anli-yapay-zeka-doktor", "surum": 2},
-{"id": "2026-12-23-emekli-memur-zammi-ocak-2027", "surum": 1},
 {"id": "2026-12-23-yilbasi-otobus-biletleri", "surum": 2},
 {"id": "2026-12-22-asgari-ucret-2027-aciklandi", "surum": 4},
 {"id": "2026-12-23-paribu-guvenlik-olayi", "surum": 2},
@@ -83,5 +82,7 @@
 {"id": "2026-12-23-tasacak-bu-deniz-dizisi-rehberi", "surum": 1},
 {"id": "2026-12-23-dosya-akran-zorbaligi", "surum": 1},
 {"id": "2026-12-23-bursa-okula-saldiri-girisimi", "surum": 4},
-{"id": "2026-12-23-benzin-zammi", "surum": 2}
+{"id": "2026-12-23-benzin-zammi", "surum": 2},
+{"id": "2026-12-23-yilbasinda-kar-yagacak-mi", "surum": 1},
+{"id": "2026-12-23-emekli-memur-zammi-ocak-2027", "surum": 2}
 ]
