@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 15.40 | ⏳ Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor? |
-| 15.37 | ⏳ Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları |
+| 15.40 | [Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor?](https://www.genclikgazetesi.com/ucakta-powerbank-kurali-2027-100-wh-kac-mah/) |
+| 15.37 | [Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları](https://www.genclikgazetesi.com/richarlison-trabzonspor-kimdir-kariyeri-sozlesmesi/) |
 | 15.25 | [Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti](https://www.genclikgazetesi.com/hopa-otel-insaati-iskele-coktu/) |
 | 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
 | 13.25 | [MSB: S-400’lerin sahipliğinden çıkma sürecini başlattık](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
