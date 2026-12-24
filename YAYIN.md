@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 22.40 | ⏳ Gıda takviyelerine barkod ve prospektüs geliyor: Neler değişecek? |
-| 22.00 | ⏳ Parsel Sorgu’ya e-Devlet şartı geldi: Giriş nasıl yapılıyor? |
+| 22.40 | [Gıda takviyelerine barkod ve prospektüs geliyor: Neler değişecek?](https://www.genclikgazetesi.com/gida-takviyesi-barkod-prospektus-duzenlemesi-2027/) |
+| 22.00 | [Parsel Sorgu’ya e-Devlet şartı geldi: Giriş nasıl yapılıyor?](https://www.genclikgazetesi.com/parsel-sorgu-e-devlet-girisi-nasil-yapilir/) |
 | 21.00 | [Motokuryelere yüzde 30 zam: 158 bin liranın ne kadarı kalıyor?](https://www.genclikgazetesi.com/motokurye-paket-basi-ucret-zam-esnaf-kurye-kazanci/) |
 | 20.30 | [Prekarya nedir? Genç güvencesizler ve geleceğe bakışları](https://www.genclikgazetesi.com/prekarya-nedir-genc-guvencesizler-dosyasi/) |
 | 20.00 | [KPSS 2026/2 tercihleri bu gece bitiyor: 3.778 kadro için son saatler](https://www.genclikgazetesi.com/kpss-2026-2-tercihleri-ne-zaman-bitiyor-sonuclar/) |
