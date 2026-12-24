@@ -188,7 +188,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Galatasaray: Galatasaray Nef Stadium entrance 2022.jpg, Galatasaray Arena North-West Corner.jpg, Galatasaray Nef Stadium 2022 (2).jpg
 - TFF: TFFRivaFacility (1).jpg; Beşiktaş: Vodafone Park.jpg, Tüpraş Stadyumu 20231011 2.jpg
 - Mahkeme, dava: Legal Gavel (27571702173).jpg, Don’t let the gavel scare you (5442878).jpg
-- Altın: Gold bullion bars.jpg, Gold-295938.jpg
+- Altın: HER altın haberinde yalnız `"dosya": ["Gold bullion bars.jpg"], "eski": true` (ilk altın haberinin görseli; Sercan'ın kesin isteği, 24 Aralık 2026). Başka altın görseli arama, yedek yazma; aynı görselin tekrarlanması burada sorun değil. Tek istisna: Sercan'ın kendi gönderdiği çeyrek altın fotoğrafının durduğu asgari ücret-çeyrek altın yazısı.
 - Elektrik, enerji: Transmission Lines at Sunset.jpg
 - Kar, kış (İstanbul): Istanbul photos by J.Lubbock 2015 457.jpg, Istanbul photos by J.Lubbock 2015 469.jpg
 - Hastane, acil servis: ADÜ hastanesi ek bina.jpg, Taksim Eğitim Araştırma Hastanesi.jpg
