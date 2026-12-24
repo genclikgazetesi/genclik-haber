@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (20 haber)
+## 24 Aralık Perşembe (21 haber)
 
 | Saat | Haber |
 |---|---|
+| 20.00 | ⏳ KPSS 2026/2 tercihleri bu gece bitiyor: 3.778 kadro için son saatler |
 | 19.21 | [Project Hail Mary neden bu kadar çok okundu? Sürprizbozansız dosya](https://www.genclikgazetesi.com/project-hail-mary-kurtulus-projesi-kitap-dosyasi/) |
 | 18.40 | [Araç kiralama 2027’de değişiyor: Depozito, iptal ve kilometre](https://www.genclikgazetesi.com/arac-kiralama-2027-depozito-iptal-kilometre-siniri/) |
 | 18.00 | [KAAN P1 ilk uçuşunu yaptı: İkinci prototip neyi değiştiriyor?](https://www.genclikgazetesi.com/kaan-p1-ilk-ucus-ikinci-prototip/) |
