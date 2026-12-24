@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (13 haber)
+## 24 Aralık Perşembe (15 haber)
 
 | Saat | Haber |
 |---|---|
+| 15.40 | ⏳ Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor? |
+| 15.02 | ⏳ Araçta ilk yardım çantası cezası: 1 Ocak kuralı hangi ülkede? |
 | 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
 | 13.25 | [MSB: S-400’lerin sahipliğinden çıkma sürecini başlattık](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
 | 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
