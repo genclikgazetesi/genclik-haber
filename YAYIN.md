@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 09.40 | ⏳ Süper Ay bu akşam saat kaçta? 24 Aralık için il il doğuş saatleri |
-| 09.00 | ⏳ Askerlik ve doğum borçlanması zamlanıyor: Son gün 31 Aralık |
+| 09.00 | [Askerlik ve doğum borçlanması zamlanıyor: Son gün 31 Aralık](https://www.genclikgazetesi.com/askerlik-dogum-borclanmasi-2027-ne-kadar-son-gun-31-aralik/) |
 | 07.40 | [Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası](https://www.genclikgazetesi.com/altin-aliminda-5-gram-siniri-var-mi-30-bin-lira/) |
 | 07.23 | [GSS ve Bağ-Kur borcu olana hastane hakkı 2027 sonuna uzadı](https://www.genclikgazetesi.com/gss-bagkur-prim-borcu-olanlar-hastane-2027/) |
 | 07.00 | [2027 doğum yardımı belli oldu: İkinci çocuğa ayda 2.000 lira](https://www.genclikgazetesi.com/2027-dogum-yardimi-ne-kadar-ikinci-cocuk-2000-lira/) |
