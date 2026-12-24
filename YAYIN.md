@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (10 haber)
+## 24 Aralık Perşembe (11 haber)
 
 | Saat | Haber |
 |---|---|
 | 12.40 | ⏳ 31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı |
-| 12.00 | ⏳ Cam balkon yaptıracaklara 4 yeni şart: Ruhsat ve komşu onayı |
+| 12.20 | ⏳ Türkiye’de doğum oranı neden düşüyor? 100 yılın nüfus dosyası |
+| 12.00 | [Cam balkon yaptıracaklara 4 yeni şart: Ruhsat ve komşu onayı](https://www.genclikgazetesi.com/cam-balkon-yeni-sartlar-ruhsat-komsu-onayi/) |
 | 10.37 | [Elon Musk kimdir? “2027 çok tuhaf geçecek” derken neyi kastetti?](https://www.genclikgazetesi.com/elon-musk-kimdir-2027-cok-tuhaf-gececek-ne-demek-istedi/) |
 | 09.40 | [Michael Jordan neden NBA efsanesi? Hayatı, rekorları, filmleri](https://www.genclikgazetesi.com/michael-jordan-neden-nba-efsanesi-hayati-rekorlari-filmleri/) |
 | 09.40 | [Süper Ay bu akşam saat kaçta? 24 Aralık için il il doğuş saatleri](https://www.genclikgazetesi.com/super-ay-24-aralik-2026-saat-kacta-soguk-ay/) |
