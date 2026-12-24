@@ -258,3 +258,7 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 
 ## Büyük transfer haberi (Sercan, 24 Aralık 2026)
 - "Basit bir transfer haberi gibi değil, dolu dolu, prestijimize yakışır": girizgâh, kronolojik kariyer, anlaşmanın resmî (KAP) ayrıntıları, takımın neden ihtiyaç duyduğu, kimlerle nasıl oynayabileceği, beklenti ve risk, ne zaman oynayabileceği, kariyer tablosu. Yorum objektif olsun, "bizim değerlendirmemiz" diye açıkça belirtilsin, söylenti ile resmî bilgi ayrılsın. Yalnız büyük isimler ve Sercan'ın seçtikleri için. Örnek: 2026-12-24-richarlison-trabzonspor.
+
+## Gömülü video uyarısı (24 Aralık 2026)
+- FIFA'nın YouTube videoları başka sitede OYNAMIYOR ("Video kullanılamıyor"); yazıya konmaz. Dünya Kupası görüntüsü taşıyan başka kanal videoları da aynı engele takılabilir, konmaz. oEmbed'in yanıt vermesi videonun sitede oynayacağını göstermez.
+- Futbolda kulübün kendi kanalındaki derleme seçilir (örnek: Tottenham Hotspur STKrmBq7MTs). Taraftar kanallarının "skills" derlemeleri telifli görüntü içerdiği için konmaz.
