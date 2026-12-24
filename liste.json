@@ -121,5 +121,7 @@
 {"id": "2026-12-24-elektrik-3000-kwh-siniri", "surum": 1},
 {"id": "2026-12-24-gizle-elektrik-siniri", "surum": 1},
 {"id": "2026-12-24-motokurye-zam", "surum": 1},
-{"id": "2026-12-24-dosya-prekarya", "surum": 2}
+{"id": "2026-12-24-dosya-prekarya", "surum": 2},
+{"id": "2026-12-24-parsel-sorgu-e-devlet", "surum": 1},
+{"id": "2026-12-24-gida-takviyesi-duzenleme", "surum": 1}
 ]
