@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (23 haber)
+## 24 Aralık Perşembe (25 haber)
 
 | Saat | Haber |
 |---|---|
+| 22.40 | ⏳ Gıda takviyelerine barkod ve prospektüs geliyor: Neler değişecek? |
+| 22.00 | ⏳ Parsel Sorgu’ya e-Devlet şartı geldi: Giriş nasıl yapılıyor? |
 | 21.00 | [Motokuryelere yüzde 30 zam: 158 bin liranın ne kadarı kalıyor?](https://www.genclikgazetesi.com/motokurye-paket-basi-ucret-zam-esnaf-kurye-kazanci/) |
 | 20.30 | [Prekarya nedir? Genç güvencesizler ve geleceğe bakışları](https://www.genclikgazetesi.com/prekarya-nedir-genc-guvencesizler-dosyasi/) |
 | 20.00 | [KPSS 2026/2 tercihleri bu gece bitiyor: 3.778 kadro için son saatler](https://www.genclikgazetesi.com/kpss-2026-2-tercihleri-ne-zaman-bitiyor-sonuclar/) |
