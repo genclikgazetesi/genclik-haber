@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 09.40 | ⏳ Michael Jordan neden NBA efsanesi? Hayatı, rekorları, filmleri |
-| 09.40 | ⏳ Süper Ay bu akşam saat kaçta? 24 Aralık için il il doğuş saatleri |
+| 09.40 | [Michael Jordan neden NBA efsanesi? Hayatı, rekorları, filmleri](https://www.genclikgazetesi.com/michael-jordan-neden-nba-efsanesi-hayati-rekorlari-filmleri/) |
+| 09.40 | [Süper Ay bu akşam saat kaçta? 24 Aralık için il il doğuş saatleri](https://www.genclikgazetesi.com/super-ay-24-aralik-2026-saat-kacta-soguk-ay/) |
 | 09.24 | [Peru’da toprak kayması: 54 ölü, 60 kayıp](https://www.genclikgazetesi.com/peru-toprak-kaymasi-puno-san-gaban/) |
 | 09.00 | [Askerlik ve doğum borçlanması zamlanıyor: Son gün 31 Aralık](https://www.genclikgazetesi.com/askerlik-dogum-borclanmasi-2027-ne-kadar-son-gun-31-aralik/) |
 | 07.40 | [Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası](https://www.genclikgazetesi.com/altin-aliminda-5-gram-siniri-var-mi-30-bin-lira/) |
