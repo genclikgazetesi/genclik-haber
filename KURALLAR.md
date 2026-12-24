@@ -203,6 +203,8 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066
 - Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
 - Sınav, YKS, LGS, ÖSYM (yüzsüz): 6683391, 6683393, 6683394, 6684222, 6684268, 6684209
+- Fizik, matematik, bilim (kara tahtada formül): 6256258, 22690751
+- Engellilik, bakım (tekerlekli sandalyeyi tutan el, yüz yok): 7446613
 - Nüfus, doğum oranı, çocuk parkı (boş salıncak, insan yok; sayfa açıklamasından seçildi): 34164757, 2928186 (yakın çekim salıncak 20140927 kullanma: telefonda ne olduğu seçilmiyor)
 - Doğum, bebek, aile yardımı (yalnız örgü patik, insan yok; sayfa açıklamasından seçildi): 12426614, 39462002
 - İlaç, eczane: 37330388, 5452239, 3873149, 3873146, 7034131, 3873143
@@ -235,3 +237,12 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 - VİDEO ÖZETİ: Videonun hemen altına `<p><strong>Videonun yazılı özeti:</strong> ...</p>`: kim konuşuyor, ne söylüyor, ekranda ne görünüyor; 1-3 cümle, işitme engelli okur için. Yalnızca haber kaynaklarında yazan içerik; içeriği doğrulanamayan videoya özet UYDURMA, paragrafı koyma.
 - ENGELSİZ: Engelli, yaşlı ve bakım veren okura gerçekten iş gördüren rehberler. Etiketlerin ilki `Engelsiz`. Haftada en çok 1-2 yazı. Kaynak Bakanlık, SGK, ÖSYM, GİB ya da Resmî Gazete; her tutarın geçerli olduğu dönem yazılır, tarih konur, tutar değişince aynı yazı güncellenir. Saygılı dil: "engelli kişi"; "özürlü", "sakat", "hasta", "engeline rağmen", acıma ve kahramanlık dili yok.
 - Bakanlığın sosyal yardım hattı ALO 144'tür; ALO 183 artık Şiddetle Mücadele Hattı.
+
+## Yurt dışındaki afet ve kazalar (Sercan, 24 Aralık 2026; KESİN)
+- Türkiye'yi ilgilendirmeyen dış olay (Peru'daki toprak kayması gibi yerel sel, kaza, heyelan, yangın, küçük çatışma) GİRİLMEZ; can kaybı 50-100 olsa da girilmez.
+- Yalnızca bütün dünyanın konuştuğu çok büyük afet (yüzlerce-binlerce can kaybı, büyük deprem, tsunami) ya da Türk vatandaşlarını, Türkiye'nin sınırını, yardım ekiplerini ilgilendiren olay girilir.
+- Girilen dış haber SON DAKİKA OLARAK VERİLMEZ: "Son dakika" etiketi ve `sondakika` görseli yok, sıradan "dunya" haberi olarak yazılır. Son dakika yalnız Türkiye içindir.
+
+## Görsel zevki (Sercan, 24 Aralık 2026)
+- "Klas" fotoğraf: yatay, yüksek çözünürlüklü, sade kompozisyon, konusu bir bakışta seçilen, ışığı güzel. Belge gibi çekilmiş sıradan bina, rampa, tabela, köşe fotoğrafı kapağa konmaz.
+- Aşırı yakın çekim de olmaz: telefonda ana sayfa kapağı kare kesiliyor, konu ortada ve bütün görünmeli.

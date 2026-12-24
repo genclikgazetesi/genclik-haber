@@ -28,6 +28,7 @@ def denetle(i):
     if i >= "2026-12-24" and n > 700 and "Son dakika" not in (a.get("etiketler") or []) and not re.match(r"\s*<h2>Kısaca</h2>\s*<ul>", a["icerik"]): h.append("700 kelimeyi aşan yazı Kısaca kutusuyla başlamalı (KURALLAR.md son bölüm)")
     if i >= "2026-12-24" and re.search(r"(^|-)altin(-|da-|i-|$)", a.get("slug") or "") and (a.get("gorsel") or {}).get("dosya") != ["Gold bullion bars.jpg"] and not (a.get("gorsel") or {}).get("yerel"): h.append('altın haberinin görseli yalnız "dosya": ["Gold bullion bars.jpg"], "eski": true olmalı')
     if i >= "2026-12-24" and (a.get("gorsel") or {}).get("pexels"): h.append("pexels aramasıyla görsel seçilmez; KURALLAR.md listesinden pexels_id ya da dosya kullan")
+    if i >= "2026-12-24" and a.get("kategori") == "dunya" and ("Son dakika" in (a.get("etiketler") or []) or (a.get("gorsel") or {}).get("sondakika")): h.append("dış haber son dakika olarak verilmez (KURALLAR.md: Yurt dışındaki afet ve kazalar)")
     # Üslup ölçümü: kopuk kısa cümleler reddedilir (KURALLAR.md, "Dil, derinlik ve uzunluk").
     x = re.sub(r"<(table|h2|ul|ol)\b.*?</\1>|\[gg_video[^\]]*\]", " ", a["icerik"], flags=re.S); c = []
     for q in re.findall(r"<p>(.*?)</p>", x, re.S):
