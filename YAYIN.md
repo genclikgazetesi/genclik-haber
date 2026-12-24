@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 13.36 | ⏳ Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası |
+| 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
 | 13.25 | [MSB: S-400’lerin sahipliğinden çıkma sürecini başlattık](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
 | 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
 | 12.20 | [Türkiye’de doğum oranı neden düşüyor? 100 yılın nüfus dosyası](https://www.genclikgazetesi.com/turkiyede-dogum-orani-neden-dusuyor-nufus-dosyasi/) |
