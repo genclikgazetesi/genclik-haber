@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (11 haber)
+## 24 Aralık Perşembe (12 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.25 | ⏳ MSB: S-400’lerin sahipliğinden çıkma sürecini başlattık |
 | 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
 | 12.20 | [Türkiye’de doğum oranı neden düşüyor? 100 yılın nüfus dosyası](https://www.genclikgazetesi.com/turkiyede-dogum-orani-neden-dusuyor-nufus-dosyasi/) |
 | 12.00 | [Cam balkon yaptıracaklara 4 yeni şart: Ruhsat ve komşu onayı](https://www.genclikgazetesi.com/cam-balkon-yeni-sartlar-ruhsat-komsu-onayi/) |
