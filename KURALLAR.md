@@ -246,3 +246,9 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 ## Görsel zevki (Sercan, 24 Aralık 2026)
 - "Klas" fotoğraf: yatay, yüksek çözünürlüklü, sade kompozisyon, konusu bir bakışta seçilen, ışığı güzel. Belge gibi çekilmiş sıradan bina, rampa, tabela, köşe fotoğrafı kapağa konmaz.
 - Aşırı yakın çekim de olmaz: telefonda ana sayfa kapağı kare kesiliyor, konu ortada ve bütün görünmeli.
+
+## Girizgâh ve anlatım akışı (Sercan, 24 Aralık 2026; KESİN, bütün haberlere)
+- Konuya "pat diye" girilmez. Dosya ve rehberlerde ana metin 2-3 paragraflık girizgâhla açılır: önce okurun tanıdığı bir durum ya da genel çerçeve, sonra konunun neden önemli olduğu, en son konuya geçiş ve yazının ne anlatacağı. Kısa haberde bir paragraf bağlam yeter. "Kısaca" kutusu girizgâhın yerine geçmez.
+- Metin içinde soru-cevap ağzı YASAK: "Deli miydi? Hayır, değildi.", "Kusursuz muydu? Değildi.", "Evet, ama…" gibi. Bölüm, başlıktaki soruyu yanıtlayan tek sözcükle değil, konuyu kuran bir cümleyle başlar; yanıt anlatının içinde verilir.
+- Ara başlık soru olabilir, ama art arda soru başlığı konmaz; bir yazıda çoğu ara başlık anlatım biçiminde olsun. Sıkça sorulan sorular bölümü bu kuralın dışındadır.
+- Her bölüm bir öncekine bağlanır; paragraflar kopuk bilgi notu gibi durmaz.
