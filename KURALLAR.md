@@ -254,3 +254,4 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 - Her bölüm bir öncekine bağlanır; paragraflar kopuk bilgi notu gibi durmaz.
 - KRONOLOJİ: Kişi, tarih, olay dosyalarında anlatım zaman sırasını izler (doğum/başlangıç → gelişme → sonuç → bugün); ara başlıklara dönem yılları yazılabilir. Efsane, tartışma ve değerlendirme bölümleri hayat öyküsünden SONRA gelir. Haberlerde de olayın önü, kendisi ve sonrası karışmadan verilir.
 - ÖLÇÜT: "Üniversitede bir akademisyen okurken 'Bu ne biçim cümle, bu ne biçim anlatım?' dememeli." Günlük konuşma ağzı, okura takılma ("Telefonunuzla anlatalım"), slogan gibi bitiş, eksiltili cümle yok; iddialar ölçülü ve dayanaklı yazılır. Terimler ilk geçtiği yerde sade bir cümleyle açıklanır. Örnek yazı: 2026-12-24-dosya-einstein.
+- Sercan 24 Aralık 2026'da Yunanistan ilk yardım çantası haberini kaldırttı: yeniden yazılmaz, geri getirilmez. Başka ülkenin yerel kuralı ya da cezası haber yapılmaz.
