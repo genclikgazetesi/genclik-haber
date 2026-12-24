@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (15 haber)
+## 24 Aralık Perşembe (16 haber)
 
 | Saat | Haber |
 |---|---|
 | 15.40 | ⏳ Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor? |
-| 15.25 | ⏳ Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti |
+| 15.37 | ⏳ Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları |
+| 15.25 | [Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti](https://www.genclikgazetesi.com/hopa-otel-insaati-iskele-coktu/) |
 | 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
 | 13.25 | [MSB: S-400’lerin sahipliğinden çıkma sürecini başlattık](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
 | 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
