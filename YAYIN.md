@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.40 | ⏳ Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası |
-| 07.23 | ⏳ GSS ve Bağ-Kur borcu olana hastane hakkı 2027 sonuna uzadı |
+| 07.40 | [Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası](https://www.genclikgazetesi.com/altin-aliminda-5-gram-siniri-var-mi-30-bin-lira/) |
+| 07.23 | [GSS ve Bağ-Kur borcu olana hastane hakkı 2027 sonuna uzadı](https://www.genclikgazetesi.com/gss-bagkur-prim-borcu-olanlar-hastane-2027/) |
 | 07.00 | [2027 doğum yardımı belli oldu: İkinci çocuğa ayda 2.000 lira](https://www.genclikgazetesi.com/2027-dogum-yardimi-ne-kadar-ikinci-cocuk-2000-lira/) |
 
 ## 23 Aralık Çarşamba (32 haber)
