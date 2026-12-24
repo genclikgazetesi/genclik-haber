@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 18.40 | ⏳ Araç kiralama 2027’de değişiyor: Depozito, iptal ve kilometre |
-| 18.00 | ⏳ KAAN P1 ilk uçuşunu yaptı: İkinci prototip neyi değiştiriyor? |
+| 18.40 | [Araç kiralama 2027’de değişiyor: Depozito, iptal ve kilometre](https://www.genclikgazetesi.com/arac-kiralama-2027-depozito-iptal-kilometre-siniri/) |
+| 18.00 | [KAAN P1 ilk uçuşunu yaptı: İkinci prototip neyi değiştiriyor?](https://www.genclikgazetesi.com/kaan-p1-ilk-ucus-ikinci-prototip/) |
 | 17.00 | [Kirazın Tadı: Kiyarüstemi’nin yolda kurduğu soru](https://www.genclikgazetesi.com/kirazin-tadi-kiyarustemi-film-incelemesi/) |
 | 15.40 | [Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor?](https://www.genclikgazetesi.com/ucakta-powerbank-kurali-2027-100-wh-kac-mah/) |
 | 15.37 | [Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları](https://www.genclikgazetesi.com/richarlison-trabzonspor-kimdir-kariyeri-sozlesmesi/) |
