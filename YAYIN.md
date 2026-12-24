@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.00 | ⏳ Motokuryelere yüzde 30 zam: 158 bin liranın ne kadarı kalıyor? |
+| 21.00 | [Motokuryelere yüzde 30 zam: 158 bin liranın ne kadarı kalıyor?](https://www.genclikgazetesi.com/motokurye-paket-basi-ucret-zam-esnaf-kurye-kazanci/) |
 | 20.30 | [Prekarya nedir? Genç güvencesizler ve geleceğe bakışları](https://www.genclikgazetesi.com/prekarya-nedir-genc-guvencesizler-dosyasi/) |
 | 20.00 | [KPSS 2026/2 tercihleri bu gece bitiyor: 3.778 kadro için son saatler](https://www.genclikgazetesi.com/kpss-2026-2-tercihleri-ne-zaman-bitiyor-sonuclar/) |
 | 19.21 | [Project Hail Mary neden bu kadar çok okundu? Sürprizbozansız dosya](https://www.genclikgazetesi.com/project-hail-mary-kurtulus-projesi-kitap-dosyasi/) |
