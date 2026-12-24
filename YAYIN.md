@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 17.00 | ⏳ Kirazın Tadı: Kiyarüstemi’nin yolda kurduğu soru |
+| 17.00 | [Kirazın Tadı: Kiyarüstemi’nin yolda kurduğu soru](https://www.genclikgazetesi.com/kirazin-tadi-kiyarustemi-film-incelemesi/) |
 | 15.40 | [Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor?](https://www.genclikgazetesi.com/ucakta-powerbank-kurali-2027-100-wh-kac-mah/) |
 | 15.37 | [Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları](https://www.genclikgazetesi.com/richarlison-trabzonspor-kimdir-kariyeri-sozlesmesi/) |
 | 15.25 | [Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti](https://www.genclikgazetesi.com/hopa-otel-insaati-iskele-coktu/) |
@@ -45,7 +45,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 13.00 | [Masumiyet Müzesi dizisi: Konusu, oyuncuları, kaç bölüm?](https://www.genclikgazetesi.com/masumiyet-muzesi-dizisi-konusu-oyunculari-kac-bolum/) |
 | 12.40 | [KYK bursu 2027’de ne kadar olacak? Resmî durum ve hesaplar](https://www.genclikgazetesi.com/kyk-bursu-2027-ne-kadar-olacak-zam-odeme-gunleri/) |
 | 12.24 | [Asgari ücretle kaç çeyrek altın alınıyordu? 1974’ten bugüne](https://www.genclikgazetesi.com/asgari-ucretle-kac-ceyrek-altin-1974-bugun/) |
-| 12.00 | [Grip ve Covid-19 vakaları artıyor: Ne zaman hastaneye gitmeli?](https://www.genclikgazetesi.com/grip-covid-19-vakalari-artiyor-ne-zaman-hastaneye-gitmeli/) |
+| 12.00 | [Grip vakaları artıyor: Bakanlıktan “salgın yok” açıklaması](https://www.genclikgazetesi.com/grip-covid-19-vakalari-artiyor-ne-zaman-hastaneye-gitmeli/) |
 | 11.51 | [Gümüş ve platin fiyatı bugün: Gram kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/gumus-platin-paladyum-gram-fiyati-bugun/) |
 | 11.51 | [Dolar ve euro bugün kaç TL? Sterlin ve frank ne kadar? (23 Aralık)](https://www.genclikgazetesi.com/dolar-euro-bugun-kac-tl-doviz-kurlari/) |
 | 11.51 | [Altın fiyatları bugün: Gram ve çeyrek altın kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/altin-fiyatlari-bugun-gram-ceyrek-altin-kac-tl/) |
