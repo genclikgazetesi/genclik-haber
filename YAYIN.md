@@ -2,6 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 24 Aralık Perşembe (2 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.40 | ⏳ Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası |
+| 07.00 | ⏳ 2027 doğum yardımı belli oldu: İkinci çocuğa ayda 2.000 lira |
+
 ## 23 Aralık Çarşamba (32 haber)
 
 | Saat | Haber |
@@ -27,7 +34,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 11.51 | [Gümüş ve platin fiyatı bugün: Gram kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/gumus-platin-paladyum-gram-fiyati-bugun/) |
 | 11.51 | [Dolar ve euro bugün kaç TL? Sterlin ve frank ne kadar? (23 Aralık)](https://www.genclikgazetesi.com/dolar-euro-bugun-kac-tl-doviz-kurlari/) |
 | 11.51 | [Altın fiyatları bugün: Gram ve çeyrek altın kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/altin-fiyatlari-bugun-gram-ceyrek-altin-kac-tl/) |
-| 11.35 | [Benzine bu gece 2,11 lira zam bekleniyor](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
+| 11.35 | [Benzine 2,30 lira zam geldi: 24 Aralık akaryakıt fiyatları](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
 | 11.32 | [İBB’ye yeni operasyon dalgası: 26 gözaltı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
 | 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
 | 11.25 | [Yanardağ Silivri’den çıktı, İmamoğlu’nun tutukluluğu sürüyor](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
