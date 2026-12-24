@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (19 haber)
+## 24 Aralık Perşembe (20 haber)
 
 | Saat | Haber |
 |---|---|
+| 19.21 | ⏳ Project Hail Mary neden bu kadar çok okundu? Sürprizbozansız dosya |
 | 18.40 | [Araç kiralama 2027’de değişiyor: Depozito, iptal ve kilometre](https://www.genclikgazetesi.com/arac-kiralama-2027-depozito-iptal-kilometre-siniri/) |
 | 18.00 | [KAAN P1 ilk uçuşunu yaptı: İkinci prototip neyi değiştiriyor?](https://www.genclikgazetesi.com/kaan-p1-ilk-ucus-ikinci-prototip/) |
 | 17.00 | [Kirazın Tadı: Kiyarüstemi’nin yolda kurduğu soru](https://www.genclikgazetesi.com/kirazin-tadi-kiyarustemi-film-incelemesi/) |
