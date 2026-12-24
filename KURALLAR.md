@@ -194,7 +194,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Hastane, acil servis: ADÜ hastanesi ek bina.jpg, Taksim Eğitim Araştırma Hastanesi.jpg
 
 ### Pexels'ten gözle seçilenler (numarayla: `"gorsel": {"pexels_id": [35790726], "alt": "...", "aciklama": "Temsilî fotoğraf."}`)
-`pexels` (arama) yerine bunu kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara bir hafta içinde ikinci kez kullanılmaz.
+`pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara bir hafta içinde ikinci kez kullanılmaz.
 - Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
 - Döviz kuru: 7763040 (döviz bürosu tabelası)
 - Pazar, gıda fiyatı, enflasyon, tüketici: 36856578, 36856580, 37310871, 30931742, 25033572, 35206309, 30931726, 24906755, 15818123
@@ -203,6 +203,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066
 - Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
 - Sınav, YKS, LGS, ÖSYM (yüzsüz): 6683391, 6683393, 6683394, 6684222, 6684268, 6684209
+- Doğum, bebek, aile yardımı (yalnız örgü patik, insan yok; sayfa açıklamasından seçildi): 12426614, 39462002
 - İlaç, eczane: 37330388, 5452239, 3873149, 3873146, 7034131, 3873143
 - Trafik, ulaşım (İstanbul): 8619299, 6152378, 35209816, 29421730, 12695029, 13515500, 29957531
 - Polis, asayiş, operasyon: 12777394 (Türk polis aracı; adı geçen kişiye suç yükleyen haberde kullanma)
