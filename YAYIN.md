@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 24 Aralık Perşembe (7 haber)
+## 24 Aralık Perşembe (8 haber)
 
 | Saat | Haber |
 |---|---|
+| 10.37 | ⏳ Elon Musk kimdir? “2027 çok tuhaf geçecek” derken neyi kastetti? |
 | 09.40 | [Michael Jordan neden NBA efsanesi? Hayatı, rekorları, filmleri](https://www.genclikgazetesi.com/michael-jordan-neden-nba-efsanesi-hayati-rekorlari-filmleri/) |
 | 09.40 | [Süper Ay bu akşam saat kaçta? 24 Aralık için il il doğuş saatleri](https://www.genclikgazetesi.com/super-ay-24-aralik-2026-saat-kacta-soguk-ay/) |
 | 09.24 | [Peru’da toprak kayması: 54 ölü, 60 kayıp](https://www.genclikgazetesi.com/peru-toprak-kaymasi-puno-san-gaban/) |
