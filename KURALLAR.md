@@ -203,6 +203,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066
 - Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
 - Sınav, YKS, LGS, ÖSYM (yüzsüz): 6683391, 6683393, 6683394, 6684222, 6684268, 6684209
+- Genç işçi, kurye, güvencesizlik (gece kurye, yüz yok): 29934237, 30573891 (pencerede insan silüeti)
 - Uzay, bilimkurgu, gökyüzü (Samanyolu altında insan silüeti): 37682339, 20619855
 - Fizik, matematik, bilim (kara tahtada formül): 6256258, 22690751
 - Engellilik, bakım (tekerlekli sandalyeyi tutan el, yüz yok): 7446613
@@ -266,3 +267,6 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 
 ## Kitap dosyası (Sercan, 24 Aralık 2026)
 - Kitap ve film yazılarında arka kapak tanıtımının ötesinde olay açıklanmaz, son ima edilmez; fragman sürprizi bozuyorsa konmaz. Yapı: girizgâh, yazarın hayatı (kronolojik), kitabın doğuşu, tanıtımda yazan kadar konu, satış ve okur rakamları, ödüller, neden sattığı, türün insanda neye seslendiği (araştırmayla), eleştiriler, kime uygun olduğu. Örnek: 2026-12-24-dosya-project-hail-mary.
+
+- Sercan 24 Aralık 2026'da elektrik haberini (sayaç, 3.000 kWh sınırı) istemedi: yeniden yazılmaz, geri getirilmez; o sormadıkça elektrik sayacı/tarifesi haberi girilmez.
+- Kavram dosyası örneği (akademik, dünya ve Türkiye verisi, eleştiriler, çözüm): 2026-12-24-dosya-prekarya.
