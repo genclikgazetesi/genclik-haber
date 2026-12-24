@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 23.25 | ⏳ Kredi kartı limit indirimi kaldırıldı: BDDK’dan yeni karar |
+| 23.25 | [Kredi kartı limit indirimi kaldırıldı: BDDK’dan yeni karar](https://www.genclikgazetesi.com/bddk-kredi-karti-limit-indirimi-kaldirildi/) |
 | 22.40 | [Gıda takviyelerine barkod ve prospektüs geliyor: Neler değişecek?](https://www.genclikgazetesi.com/gida-takviyesi-barkod-prospektus-duzenlemesi-2027/) |
 | 22.00 | [Parsel Sorgu’ya e-Devlet şartı geldi: Giriş nasıl yapılıyor?](https://www.genclikgazetesi.com/parsel-sorgu-e-devlet-girisi-nasil-yapilir/) |
 | 21.00 | [Motokuryelere yüzde 30 zam: 158 bin liranın ne kadarı kalıyor?](https://www.genclikgazetesi.com/motokurye-paket-basi-ucret-zam-esnaf-kurye-kazanci/) |
