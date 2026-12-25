@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (17 haber)
+## 25 Aralık Cuma (19 haber)
 
 | Saat | Haber |
 |---|---|
+| 18.40 | ⏳ Dövize vergi gelecek mi? Şimşek’in yanıtı ve bugünkü kesintiler |
+| 18.00 | ⏳ Takside kartla ödemede komisyon yasak mı? Mali cihaz süresi uzadı |
 | 15.56 | [Herkes engelli adayı: Dünyada ve Türkiye’de engellilik dosyası](https://www.genclikgazetesi.com/herkes-engelli-adayi-dunyada-turkiyede-engellilik-dosyasi/) |
 | 15.40 | [İkinci el araçta gizli ayıp: Yargıtay’dan iki yıl sınırı kararı](https://www.genclikgazetesi.com/ikinci-el-aracta-gizli-ayip-yargitay-karari-iki-yil/) |
 | 15.39 | [Harry Potter dizisi yayınlandı: Bölüm takvimi ve ilk eleştiriler](https://www.genclikgazetesi.com/harry-potter-dizisi-yayinlandi-bolum-takvimi-hbo-max/) |
@@ -17,7 +19,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.00 | [Fon ödemeleri ne zaman bitecek? 46 bin yatırımcı bekliyor](https://www.genclikgazetesi.com/fon-odemeleri-ne-zaman-46-bin-yatirimci-simsek/) |
 | 10.29 | [Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli](https://www.genclikgazetesi.com/genclik-ahlak-mahremiyet-kolay-para-dosyasi/) |
 | 09.47 | [Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya](https://www.genclikgazetesi.com/yapay-zeka-dosyasi-isler-riskler-tarihi-gelecegi/) |
-| 09.40 | [Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler](https://www.genclikgazetesi.com/turkiye-kupasi-son-16-kura-cekimi-torbalar-rakipler/) |
+| 09.40 | [Türkiye Kupası son 16 eşleşmeleri belli oldu: Kim kiminle oynayacak?](https://www.genclikgazetesi.com/turkiye-kupasi-son-16-kura-cekimi-torbalar-rakipler/) |
 | 09.00 | [Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
 | 09.00 | [Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor?](https://www.genclikgazetesi.com/dogru-cv-hazirlama-rehberi-ozgecmis-nasil-yazilir/) |
 | 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
