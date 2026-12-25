@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.40 | ⏳ Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur? |
-| 07.23 | ⏳ AFAD’da deprem ve müdahale genel müdürleri görevden alındı |
+| 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
+| 07.23 | [AFAD’da deprem ve müdahale genel müdürleri görevden alındı](https://www.genclikgazetesi.com/afad-gorevden-alma-orhan-tatar/) |
 | 07.00 | [İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok](https://www.genclikgazetesi.com/ikinci-el-arac-6-ay-6-bin-km-kurali-4-aya-indi/) |
 
 ## 24 Aralık Perşembe (26 haber)
