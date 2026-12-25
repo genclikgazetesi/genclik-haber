@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (6 haber)
+## 25 Aralık Cuma (7 haber)
 
 | Saat | Haber |
 |---|---|
+| 09.47 | ⏳ Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya |
 | 09.40 | ⏳ Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler |
 | 09.00 | [Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
 | 09.00 | [Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor?](https://www.genclikgazetesi.com/dogru-cv-hazirlama-rehberi-ozgecmis-nasil-yazilir/) |
