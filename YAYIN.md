@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (20 haber)
+## 25 Aralık Cuma (21 haber)
 
 | Saat | Haber |
 |---|---|
+| 20.02 | ⏳ Dosya: Büyük servetler paylaşılsaydı açlık biter miydi? |
 | 18.51 | [Kemençe sanatçısı Gündüz, hakaretler üzerine konserini iptal etti](https://www.genclikgazetesi.com/elif-canfeza-gunduz-konser-iptali/) |
 | 18.40 | [Dövize vergi gelecek mi? Şimşek’in yanıtı ve bugünkü kesintiler](https://www.genclikgazetesi.com/dovize-vergi-gelecek-mi-simsek-doviz-hesabi-stopaj/) |
 | 18.00 | [Takside kartla ödemede komisyon yasak mı? Mali cihaz süresi uzadı](https://www.genclikgazetesi.com/takside-kartla-odeme-komisyon-taksi-mali-cihaz-31-aralik/) |
