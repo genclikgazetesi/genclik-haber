@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.30 | ⏳ WhatsApp 1 Ocak’ta hangi telefonlarda çalışmayacak? Güncel sınır |
-| 21.03 | ⏳ Hafta sonu hava nasıl olacak? Üç ile sarı kod, batıda sağanak |
+| 21.30 | [WhatsApp 1 Ocak’ta hangi telefonlarda çalışmayacak? Güncel sınır](https://www.genclikgazetesi.com/whatsapp-1-ocak-2027-hangi-telefonlarda-calismayacak/) |
+| 21.03 | [Hafta sonu hava nasıl olacak? Üç ile sarı kod, batıda sağanak](https://www.genclikgazetesi.com/hafta-sonu-hava-nasil-olacak-26-27-aralik-sari-kod/) |
 | 20.54 | [Covid-19 yeniden yükselişte: DSÖ’den PJ.2.1 ve aşı açıklaması](https://www.genclikgazetesi.com/dunyada-covid-19-vakalari-yukseliste-pj-2-1-varyanti/) |
 | 20.02 | [Dosya: Büyük servetler paylaşılsaydı açlık biter miydi?](https://www.genclikgazetesi.com/dosya-servet-paylasilsaydi-aclik-biter-miydi/) |
 | 18.51 | [Kemençe sanatçısı Gündüz, hakaretler üzerine konserini iptal etti](https://www.genclikgazetesi.com/elif-canfeza-gunduz-konser-iptali/) |
