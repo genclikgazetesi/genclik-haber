@@ -88,7 +88,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 11.51 | [Dolar ve euro bugün kaç TL? Sterlin ve frank ne kadar? (23 Aralık)](https://www.genclikgazetesi.com/dolar-euro-bugun-kac-tl-doviz-kurlari/) |
 | 11.51 | [Altın fiyatları bugün: Gram ve çeyrek altın kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/altin-fiyatlari-bugun-gram-ceyrek-altin-kac-tl/) |
 | 11.35 | [Benzine 2,30 lira zam geldi: 24 Aralık akaryakıt fiyatları](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
-| 11.32 | [İBB’ye yeni operasyon dalgası: 26 gözaltı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
+| 11.32 | [İBB kripto soruşturmasında 14 kişi tutuklandı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
 | 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
 | 11.25 | [Yanardağ Silivri’den çıktı, İmamoğlu’nun tutukluluğu sürüyor](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
 | 11.18 | [Kaslı göğüs için ameliyat oldu, “kadın protezi takıldı” dedi](https://www.genclikgazetesi.com/reciel-xarson-turkiye-gogus-ameliyati-kadin-protezi-iddiasi/) |
