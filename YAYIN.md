@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (12 haber)
+## 25 Aralık Cuma (13 haber)
 
 | Saat | Haber |
 |---|---|
+| 14.56 | ⏳ Saraybosna’da restoran yangını: 2 Türk vatandaşı hayatını kaybetti |
 | 14.47 | ⏳ Uğultulu Tepeler: Emily Brontë’nin tek romanı neden eskimiyor? |
 | 13.12 | [Bisiklet Hırsızları: Bir babanın onuru ve savaş sonrası Roma](https://www.genclikgazetesi.com/bisiklet-hirsizlari-de-sica-film-incelemesi/) |
 | 12.40 | [SGK 66 ilacı daha ödeyecek: Kanser ve diyabet ilaçları listede](https://www.genclikgazetesi.com/sgk-66-ilac-geri-odeme-listesi-kanser-diyabet/) |
