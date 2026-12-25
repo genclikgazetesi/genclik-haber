@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (1 haber)
+## 25 Aralık Cuma (2 haber)
 
 | Saat | Haber |
 |---|---|
+| 07.40 | ⏳ Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur? |
 | 07.00 | ⏳ İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok |
 
 ## 24 Aralık Perşembe (26 haber)
