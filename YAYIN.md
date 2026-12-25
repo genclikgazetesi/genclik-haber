@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (10 haber)
+## 25 Aralık Cuma (11 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.12 | ⏳ Bisiklet Hırsızları: Bir babanın onuru ve savaş sonrası Roma |
 | 12.40 | [SGK 66 ilacı daha ödeyecek: Kanser ve diyabet ilaçları listede](https://www.genclikgazetesi.com/sgk-66-ilac-geri-odeme-listesi-kanser-diyabet/) |
 | 12.00 | [Fon ödemeleri ne zaman bitecek? 46 bin yatırımcı bekliyor](https://www.genclikgazetesi.com/fon-odemeleri-ne-zaman-46-bin-yatirimci-simsek/) |
 | 10.29 | [Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli](https://www.genclikgazetesi.com/genclik-ahlak-mahremiyet-kolay-para-dosyasi/) |
