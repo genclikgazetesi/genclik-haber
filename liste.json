@@ -99,7 +99,6 @@
 {"id": "2026-12-24-cam-balkon-yeni-sartlar", "surum": 1},
 {"id": "2026-12-24-31-aralik-yarim-gun-mu", "surum": 1},
 {"id": "2026-12-24-dosya-dogum-orani", "surum": 2},
-{"id": "2026-12-24-msb-s400-devir-sureci", "surum": 1},
 {"id": "2026-12-23-engelli-ayligi-evde-bakim", "surum": 2},
 {"id": "2026-12-24-peru-toprak-kaymasi", "surum": 4},
 {"id": "2026-12-24-dosya-einstein", "surum": 6},
@@ -135,5 +134,6 @@
 {"id": "2026-12-25-dosya-ahlak-mahremiyet", "surum": 1},
 {"id": "2026-12-25-fon-odemeleri-46-bin-yatirimci", "surum": 1},
 {"id": "2026-12-25-sgk-66-ilac-geri-odeme", "surum": 1},
-{"id": "2026-12-25-kult-bisiklet-hirsizlari", "surum": 1}
+{"id": "2026-12-25-kult-bisiklet-hirsizlari", "surum": 1},
+{"id": "2026-12-24-msb-s400-devir-sureci", "surum": 2}
 ]
