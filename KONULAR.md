@@ -10,12 +10,14 @@ Onaylı isimler: (şu an yok)
 
 ## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
 Dizi rehberi, bölüm özeti, fragman ve yeni bölüm haberi YAZILMAZ. Sırayla her ülkeden bir film; aynı ülke üst üste gelmez:
-- İran: Kirazın Tadı; Yakın Plan; Cennetin Çocukları; Arkadaşımın Evi Nerede; Bir Ayrılık
+- YAZILANLAR (yazılan film buraya taşınır, ikinci kez yazılmaz): Kirazın Tadı (İran, 24 Aralık), Bisiklet Hırsızları (İtalya, 25 Aralık)
+- İran: Yakın Plan; Cennetin Çocukları; Arkadaşımın Evi Nerede; Bir Ayrılık
 - Japonya: Tokyo Hikâyesi; Yedi Samuray; Raşomon; Harakiri; Yaşamak (1952)
 - Türkiye: Susuz Yaz; Sevmek Zamanı; Umut; Selvi Boylum Al Yazmalım; Yol; Anayurt Oteli; Muhsin Bey; Masumiyet (1997)
 - Güney Kore: Cinayet Günlüğü; İlkbahar, Yaz, Sonbahar, Kış... ve İlkbahar; Hizmetçi (1960); İhtiyar Delikanlı; Parazit
 - Afganistan: Osama (2003); Sabır Taşı (2012)
 - Hollywood: Yurttaş Kane; 12 Kızgın Adam; Taksi Şoförü; Baba; Bıçak Sırtı (1982)
+- Sercan 25 Aralık 2026'da her gün bir film isteyince eklenen ülkeler: İtalya: Sonsuz Sokaklar; Cinema Paradiso. Fransa: 400 Darbe; Bir İdam Mahkûmu Kaçtı. İsveç: Yedinci Mühür; Yaban Çilekleri. Rusya/SSCB: Leylekler Uçarken; Ayna. Hindistan: Pather Panchali. Almanya: M (1931); Metropolis. İspanya: Arı Kovanının Ruhu. Polonya: Küller ve Elmaslar. Brezilya: Merkez İstasyonu. Senegal: Touki Bouki. Liste biterse aynı ölçüde yenisi seçilir.
 
 ## Dosya (düşündüren, tartışma açan, iki tarafı da anlatan yazılar)
 Yapay zekâ işimizi elimizden alacak mı; Üniversite diploması hâlâ değerli mi; Gençler neden evlenmiyor; Sosyal medya yaş sınırı doğru mu; Ev almak neden hayal oldu; Beyin göçü: gidenler ve kalanlar; Dört günlük çalışma haftası; Nükleer enerji: gerekli mi, riskli mi; Vatandaşlık maaşı işe yarar mı; Tüketim çılgınlığı: ihtiyaç mı, alışkanlık mı
@@ -32,7 +34,7 @@ Bir depo benzin asgari ücretin kaçta kaçıydı, 2002'den bugüne; Düğün 20
 - Kapak görseli ilk bakışta mesleğini anlatmalı: tarihçi için eski kitaplar, futbolcu için kulübünün stadyumu ya da sahası, müzisyen için sahne ve enstrüman, oyuncu için film seti ya da kamera, siyasetçi için görev yaptığı bina. Açıklaması uzun uzun anlatılmadan bağı anlaşılmayan yer fotoğrafı (saray, şehir manzarası) seçme.
 
 ## Kült sinema kuralları
-- Günde en çok 1 film, 16.18 çalışmasında; o çalışmada başka yazı yazılmaz. 900-1.300 kelime, web çağrısı 15. Dosya günü film yazılmaz.
+- HER GÜN 1 film, saat 13.00'te yayında (Sercan, 25 Aralık 2026: "O format çok iyi, her gün saat 13.00'te bir tane gir"). 10.18 çalışması hazırlar, `tarih` alanına o günün 13.00'ünü yazar. Dosya günleri de dahil, atlanmaz. 900-1.300 kelime, web çağrısı 15. Biçim örneği: 2026-12-24-kirazin-tadi-kult-sinema.
 - Tanıtım değil, deneme: film neyi anlatıyor, neden kült oldu, çekildiği ülke ve dönem filme nasıl sızdı, yönetmen neyi farklı yaptı, bugün neden izlenmeli. Tek bir sahne ya da tercih üzerinden derine in; "başyapıt", "mutlaka izleyin" gibi boş övgü yok.
 - Künye tablosu: yönetmen, yıl, ülke, süre, oyuncular, ödüller. Yıl, ödül ve süre en az iki kaynaktan doğrulanır. Yapım öyküsü ve sansür bilgisi kaynakta yoksa yazılmaz.
 - Finali açık eden bölümün önünde uyarı olur. Diyalogdan alıntı yapılmaz, kendi cümlenle anlatılır. Yasa dışı izleme sitesi anılmaz; hangi platformda olduğu yalnızca doğrulanırsa yazılır.
