@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (14 haber)
+## 25 Aralık Cuma (15 haber)
 
 | Saat | Haber |
 |---|---|
 | 15.40 | ⏳ İkinci el araçta gizli ayıp: Yargıtay’dan iki yıl sınırı kararı |
-| 14.56 | ⏳ Saraybosna’da restoran yangını: 2 Türk vatandaşı hayatını kaybetti |
+| 15.22 | ⏳ Somalı madenciler Ankara’da: 1 milyar liralık alacak bekleniyor |
+| 14.56 | [Saraybosna’da restoran yangını: 2 Türk vatandaşı hayatını kaybetti](https://www.genclikgazetesi.com/saraybosna-restoran-yangini-iki-turk-vatandasi/) |
 | 14.47 | [Uğultulu Tepeler: Emily Brontë’nin tek romanı neden eskimiyor?](https://www.genclikgazetesi.com/ugultulu-tepeler-emily-bronte-kitap-incelemesi/) |
 | 13.12 | [Bisiklet Hırsızları: Bir babanın onuru ve savaş sonrası Roma](https://www.genclikgazetesi.com/bisiklet-hirsizlari-de-sica-film-incelemesi/) |
 | 12.40 | [SGK 66 ilacı daha ödeyecek: Kanser ve diyabet ilaçları listede](https://www.genclikgazetesi.com/sgk-66-ilac-geri-odeme-listesi-kanser-diyabet/) |
