@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (5 haber)
+## 25 Aralık Cuma (6 haber)
 
 | Saat | Haber |
 |---|---|
 | 09.40 | ⏳ Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler |
 | 09.00 | ⏳ Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı |
+| 09.00 | ⏳ Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor? |
 | 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
 | 07.23 | [AFAD’da deprem ve müdahale genel müdürleri görevden alındı](https://www.genclikgazetesi.com/afad-gorevden-alma-orhan-tatar/) |
 | 07.00 | [İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok](https://www.genclikgazetesi.com/ikinci-el-arac-6-ay-6-bin-km-kurali-4-aya-indi/) |
