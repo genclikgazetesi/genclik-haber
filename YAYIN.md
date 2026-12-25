@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (16 haber)
+## 25 Aralık Cuma (17 haber)
 
 | Saat | Haber |
 |---|---|
+| 15.56 | ⏳ Herkes engelli adayı: Dünyada ve Türkiye’de engellilik dosyası |
 | 15.40 | [İkinci el araçta gizli ayıp: Yargıtay’dan iki yıl sınırı kararı](https://www.genclikgazetesi.com/ikinci-el-aracta-gizli-ayip-yargitay-karari-iki-yil/) |
 | 15.39 | [Harry Potter dizisi yayınlandı: Bölüm takvimi ve ilk eleştiriler](https://www.genclikgazetesi.com/harry-potter-dizisi-yayinlandi-bolum-takvimi-hbo-max/) |
 | 15.36 | [Soma Termik Santrali işçileri Ankara’da: 1 milyar lira alacak](https://www.genclikgazetesi.com/soma-termik-santrali-iscileri-ankara-torku-alacak/) |
