@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 13.12 | ⏳ Bisiklet Hırsızları: Bir babanın onuru ve savaş sonrası Roma |
+| 13.12 | [Bisiklet Hırsızları: Bir babanın onuru ve savaş sonrası Roma](https://www.genclikgazetesi.com/bisiklet-hirsizlari-de-sica-film-incelemesi/) |
 | 12.40 | [SGK 66 ilacı daha ödeyecek: Kanser ve diyabet ilaçları listede](https://www.genclikgazetesi.com/sgk-66-ilac-geri-odeme-listesi-kanser-diyabet/) |
 | 12.00 | [Fon ödemeleri ne zaman bitecek? 46 bin yatırımcı bekliyor](https://www.genclikgazetesi.com/fon-odemeleri-ne-zaman-46-bin-yatirimci-simsek/) |
 | 10.29 | [Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli](https://www.genclikgazetesi.com/genclik-ahlak-mahremiyet-kolay-para-dosyasi/) |
@@ -36,7 +36,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 15.37 | [Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları](https://www.genclikgazetesi.com/richarlison-trabzonspor-kimdir-kariyeri-sozlesmesi/) |
 | 15.25 | [Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti](https://www.genclikgazetesi.com/hopa-otel-insaati-iskele-coktu/) |
 | 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
-| 13.25 | [MSB: S-400’lerin sahipliğinden çıkma sürecini başlattık](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
+| 13.25 | [Reuters: S-400’ler Endonezya’ya sevk için paketleniyor](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
 | 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
 | 12.20 | [Türkiye’de doğum oranı neden düşüyor? 100 yılın nüfus dosyası](https://www.genclikgazetesi.com/turkiyede-dogum-orani-neden-dusuyor-nufus-dosyasi/) |
 | 12.00 | [Cam balkon yaptıracaklara 4 yeni şart: Ruhsat ve komşu onayı](https://www.genclikgazetesi.com/cam-balkon-yeni-sartlar-ruhsat-komsu-onayi/) |
