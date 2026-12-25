@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 20.02 | ⏳ Dosya: Büyük servetler paylaşılsaydı açlık biter miydi? |
+| 20.02 | [Dosya: Büyük servetler paylaşılsaydı açlık biter miydi?](https://www.genclikgazetesi.com/dosya-servet-paylasilsaydi-aclik-biter-miydi/) |
 | 18.51 | [Kemençe sanatçısı Gündüz, hakaretler üzerine konserini iptal etti](https://www.genclikgazetesi.com/elif-canfeza-gunduz-konser-iptali/) |
 | 18.40 | [Dövize vergi gelecek mi? Şimşek’in yanıtı ve bugünkü kesintiler](https://www.genclikgazetesi.com/dovize-vergi-gelecek-mi-simsek-doviz-hesabi-stopaj/) |
 | 18.00 | [Takside kartla ödemede komisyon yasak mı? Mali cihaz süresi uzadı](https://www.genclikgazetesi.com/takside-kartla-odeme-komisyon-taksi-mali-cihaz-31-aralik/) |
@@ -130,7 +130,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.29 | [Evlilik kredisi 300 bin liraya çıkıyor: 2027 tutarları ve şartlar](https://www.genclikgazetesi.com/evlilik-kredisi-2027-tutar-basvuru-sartlari/) |
 | 10.00 | [ChatGPT Apple Watch’a geldi: Kimler kullanabilir, nasıl kurulur?](https://www.genclikgazetesi.com/chatgpt-apple-watch-nasil-kurulur-kimler-kullanabilir/) |
 | 08.30 | [YÖK yönetmeliği değişti: Engelli adaylar için sınavda yeni kurallar](https://www.genclikgazetesi.com/engelli-adaylar-sinav-yonetmeligi-degisti-2026/) |
-| 07.37 | [Konya’da çöken binada can kaybı 3’e yükseldi](https://www.genclikgazetesi.com/konya-karatay-coken-bina-son-durum/) |
+| 07.37 | [Konya’da çöken binanın müteahhidi tutuklandı, can kaybı 3](https://www.genclikgazetesi.com/konya-karatay-coken-bina-son-durum/) |
 | 07.10 | [Türkiye Kupası 5. tur programı: Hangi maç ne zaman, hangi kanalda?](https://www.genclikgazetesi.com/turkiye-kupasi-5-tur-mac-programi-22-24-aralik/) |
 | 07.10 | [Amasra'daki maden kazasında can kaybı 4'e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-yukseldi/) |
 | 01.48 | [2027 resmî tatiller belli: Bayramlar hangi günlere geliyor?](https://www.genclikgazetesi.com/2027-resmi-tatiller-bayram-gunleri/) |
