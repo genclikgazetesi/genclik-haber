@@ -2,6 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 25 Aralık Cuma (1 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.00 | ⏳ İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok |
+
 ## 24 Aralık Perşembe (26 haber)
 
 | Saat | Haber |
