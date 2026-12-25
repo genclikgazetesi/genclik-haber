@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 10.29 | ⏳ Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli |
+| 10.29 | [Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli](https://www.genclikgazetesi.com/genclik-ahlak-mahremiyet-kolay-para-dosyasi/) |
 | 09.47 | [Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya](https://www.genclikgazetesi.com/yapay-zeka-dosyasi-isler-riskler-tarihi-gelecegi/) |
 | 09.40 | [Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler](https://www.genclikgazetesi.com/turkiye-kupasi-son-16-kura-cekimi-torbalar-rakipler/) |
 | 09.00 | [Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
