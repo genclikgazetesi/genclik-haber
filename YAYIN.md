@@ -7,8 +7,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 09.40 | ⏳ Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler |
-| 09.00 | ⏳ Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı |
-| 09.00 | ⏳ Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor? |
+| 09.00 | [Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
+| 09.00 | [Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor?](https://www.genclikgazetesi.com/dogru-cv-hazirlama-rehberi-ozgecmis-nasil-yazilir/) |
 | 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
 | 07.23 | [AFAD’da deprem ve müdahale genel müdürleri görevden alındı](https://www.genclikgazetesi.com/afad-gorevden-alma-orhan-tatar/) |
 | 07.00 | [İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok](https://www.genclikgazetesi.com/ikinci-el-arac-6-ay-6-bin-km-kurali-4-aya-indi/) |
@@ -86,7 +86,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 20.59 | [Dosya: Avrupa’da sağ popülizm neden yükseliyor, gençler nerede?](https://www.genclikgazetesi.com/avrupada-sag-populizm-asiri-sag-ve-gencler/) |
-| 20.56 | [Asgari ücret 36.521 lira: Erdoğan’dan ilk değerlendirme](https://www.genclikgazetesi.com/2027-asgari-ucret-net-36521-lira-oldu/) |
+| 20.56 | [Asgari ücret 36.521 lira kararı Resmî Gazete’de yayımlandı](https://www.genclikgazetesi.com/2027-asgari-ucret-net-36521-lira-oldu/) |
 | 20.30 | [Made in EU kararı 2027’ye kaldı: Türkiye neden kapsam dışında?](https://www.genclikgazetesi.com/made-in-eu-nedir-turkiye-neden-kapsam-disinda/) |
 | 20.29 | [Yarıyıl tatili 2027 ne zaman? Karne günü ve ara tatil tarihleri](https://www.genclikgazetesi.com/yariyil-tatili-2027-ne-zaman-karne-tarihi/) |
 | 20.29 | [Tüketicinin güveni yılı düşüşle kapattı](https://www.genclikgazetesi.com/tuketici-guven-endeksi-aralik-2026/) |
