@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 25 Aralık Cuma (15 haber)
+## 25 Aralık Cuma (16 haber)
 
 | Saat | Haber |
 |---|---|
 | 15.40 | ⏳ İkinci el araçta gizli ayıp: Yargıtay’dan iki yıl sınırı kararı |
+| 15.39 | ⏳ Harry Potter dizisi yayınlandı: Bölüm takvimi ve ilk eleştiriler |
 | 15.36 | ⏳ Soma Termik Santrali işçileri Ankara’da: 1 milyar lira alacak |
 | 14.56 | [Saraybosna’da restoran yangını: 2 Türk vatandaşı hayatını kaybetti](https://www.genclikgazetesi.com/saraybosna-restoran-yangini-iki-turk-vatandasi/) |
 | 14.47 | [Uğultulu Tepeler: Emily Brontë’nin tek romanı neden eskimiyor?](https://www.genclikgazetesi.com/ugultulu-tepeler-emily-bronte-kitap-incelemesi/) |
