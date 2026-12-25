@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 09.47 | ⏳ Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya |
-| 09.40 | ⏳ Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler |
+| 09.47 | [Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya](https://www.genclikgazetesi.com/yapay-zeka-dosyasi-isler-riskler-tarihi-gelecegi/) |
+| 09.40 | [Türkiye Kupası kurası bugün 15.00’te: Son 16 torbaları ve rakipler](https://www.genclikgazetesi.com/turkiye-kupasi-son-16-kura-cekimi-torbalar-rakipler/) |
 | 09.00 | [Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
 | 09.00 | [Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor?](https://www.genclikgazetesi.com/dogru-cv-hazirlama-rehberi-ozgecmis-nasil-yazilir/) |
 | 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
