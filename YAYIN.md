@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 18.40 | ⏳ Dövize vergi gelecek mi? Şimşek’in yanıtı ve bugünkü kesintiler |
-| 18.00 | ⏳ Takside kartla ödemede komisyon yasak mı? Mali cihaz süresi uzadı |
+| 18.00 | [Takside kartla ödemede komisyon yasak mı? Mali cihaz süresi uzadı](https://www.genclikgazetesi.com/takside-kartla-odeme-komisyon-taksi-mali-cihaz-31-aralik/) |
 | 15.56 | [Herkes engelli adayı: Dünyada ve Türkiye’de engellilik dosyası](https://www.genclikgazetesi.com/herkes-engelli-adayi-dunyada-turkiyede-engellilik-dosyasi/) |
 | 15.40 | [İkinci el araçta gizli ayıp: Yargıtay’dan iki yıl sınırı kararı](https://www.genclikgazetesi.com/ikinci-el-aracta-gizli-ayip-yargitay-karari-iki-yil/) |
 | 15.39 | [Harry Potter dizisi yayınlandı: Bölüm takvimi ve ilk eleştiriler](https://www.genclikgazetesi.com/harry-potter-dizisi-yayinlandi-bolum-takvimi-hbo-max/) |
