@@ -61,5 +61,5 @@ Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin 
 ## Her gün bir kitap (Sercan, 25 Aralık 2026: "14.45'te her gün kitap gir")
 - Her gün 1 kitap yazısı, saat 14.45'te yayında. 14.14 çalışması hazırlar. 800-1.200 kelime. Örnek: 2026-12-25-kitap-ugultulu-tepeler. KURALLAR.md'deki "Kitap dosyası" ve yukarıdaki "FİLM VE KİTAP GÖRSELİ" kuralları geçerlidir; son açıklanmaz, kitaptan alıntı yapılmaz.
 - Sercan'ın istediği kitaplar (önce bunlar): (şu an yok)
-- YAZILANLAR (ikinci kez yazılmaz): Project Hail Mary (24 Aralık), Uğultulu Tepeler (İngiltere, 25 Aralık)
-- Sıra (aynı ülke üst üste gelmez): Kürk Mantolu Madonna; Suç ve Ceza; Yabancı; Saatleri Ayarlama Enstitüsü; Dönüşüm; Yüzyıllık Yalnızlık; İnce Memed; 1984; Körlük; Tutunamayanlar; Satranç; Fareler ve İnsanlar; Aylak Adam; Don Kişot; Madame Bovary; Huzur; Bülbülü Öldürmek; Anna Karenina; Çalıkuşu; Gurur ve Önyargı. Liste biterse aynı ölçüde yenisi seçilir.
+- YAZILANLAR (ikinci kez yazılmaz): Project Hail Mary (24 Aralık), Uğultulu Tepeler (İngiltere, 25 Aralık), Kürk Mantolu Madonna (Türkiye, 26 Aralık)
+- Sıra (aynı ülke üst üste gelmez): Suç ve Ceza; Yabancı; Saatleri Ayarlama Enstitüsü; Dönüşüm; Yüzyıllık Yalnızlık; İnce Memed; 1984; Körlük; Tutunamayanlar; Satranç; Fareler ve İnsanlar; Aylak Adam; Don Kişot; Madame Bovary; Huzur; Bülbülü Öldürmek; Anna Karenina; Çalıkuşu; Gurur ve Önyargı. Liste biterse aynı ölçüde yenisi seçilir.
