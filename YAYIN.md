@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 26 Aralık Cumartesi (5 haber)
+## 26 Aralık Cumartesi (6 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.00 | ⏳ Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev |
 | 10.30 | ⏳ 2027’de dava açmak kaç lira? Gider avansı ve bilirkişi ücretleri |
-| 10.01 | ⏳ Dünya Satranç Şampiyonası İstanbul’da: Carlsen ne zaman oynuyor? |
+| 10.01 | [Dünya Satranç Şampiyonası İstanbul’da: Carlsen ne zaman oynuyor?](https://www.genclikgazetesi.com/dunya-satranc-sampiyonasi-istanbul-2026-program-carlsen/) |
 | 07.40 | [13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli?](https://www.genclikgazetesi.com/13-yargi-paketi-meclis-af-infaz-nafaka-son-durum/) |
 | 07.03 | [İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek?](https://www.genclikgazetesi.com/izmir-kentsel-donusum-destegi-2027-hibe-kredi-sartlari/) |
 | 07.03 | [Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti](https://www.genclikgazetesi.com/mersin-camliyayla-soba-zehirlenmesi-4-can-kaybi/) |
