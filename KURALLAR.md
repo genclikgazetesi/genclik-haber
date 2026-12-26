@@ -274,3 +274,7 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 - Sercan 24 Aralık 2026'da elektrik haberini (sayaç, 3.000 kWh sınırı) istemedi: yeniden yazılmaz, geri getirilmez; o sormadıkça elektrik sayacı/tarifesi haberi girilmez.
 - Kavram dosyası örneği (akademik, dünya ve Türkiye verisi, eleştiriler, çözüm): 2026-12-24-dosya-prekarya.
 - Konusu yakın iki haberin kapağı aynı türden olmaz (ikisi de kurye, ikisi de para gibi); yakın aralıkla giren haberlerde farklı sahne seçilir (Sercan, 24 Aralık 2026).
+
+## Aynı görseller dönüp durmasın (Sercan, 26 Aralık 2026: "hep aynı görselleri kullanmak istemiyorum")
+- Marka, şirket ya da kurum haberinde genel para fotoğrafı koymadan önce Commons'ta en az 3 ayrı arama yap: marka adı + Istanbul/Turkey, marka adı + ürün, marka adı + yıl. Bulunan şube, ürün ya da bina fotoğrafı önce gelir.
+- Son 7 günde başka haberde kullanılmış görsel (pexels numarası ya da dosya) yeniden kullanılmaz; göndermeden önce haberler/ klasöründe ara. Altın haberinin sabit görseli bunun dışındadır.
