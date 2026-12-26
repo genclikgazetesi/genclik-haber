@@ -10,13 +10,13 @@ Onaylı isimler: (şu an yok)
 
 ## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
 Dizi rehberi, bölüm özeti, fragman ve yeni bölüm haberi YAZILMAZ. Sırayla her ülkeden bir film; aynı ülke üst üste gelmez:
-- YAZILANLAR (yazılan film buraya taşınır, ikinci kez yazılmaz): Kirazın Tadı (İran, 24 Aralık), Bisiklet Hırsızları (İtalya, 25 Aralık), Tokyo Hikâyesi (Japonya, 26 Aralık)
+- YAZILANLAR (yazılan film buraya taşınır, ikinci kez yazılmaz): Kirazın Tadı (İran, 24 Aralık), Bisiklet Hırsızları (İtalya, 25 Aralık), Tokyo Hikâyesi (Japonya, 26 Aralık), 12 Kızgın Adam (ABD, 26 Aralık; Sercan'ın ek isteği)
 - İran: Yakın Plan; Cennetin Çocukları; Arkadaşımın Evi Nerede; Bir Ayrılık
 - Japonya: Yedi Samuray; Raşomon; Harakiri; Yaşamak (1952)
 - Türkiye: Susuz Yaz; Sevmek Zamanı; Umut; Selvi Boylum Al Yazmalım; Yol; Anayurt Oteli; Muhsin Bey; Masumiyet (1997)
 - Güney Kore: Cinayet Günlüğü; İlkbahar, Yaz, Sonbahar, Kış... ve İlkbahar; Hizmetçi (1960); İhtiyar Delikanlı; Parazit
 - Afganistan: Osama (2003); Sabır Taşı (2012)
-- Hollywood: Yurttaş Kane; 12 Kızgın Adam; Taksi Şoförü; Baba; Bıçak Sırtı (1982)
+- Hollywood: Yurttaş Kane; Taksi Şoförü; Baba; Bıçak Sırtı (1982)
 - Sercan 25 Aralık 2026'da her gün bir film isteyince eklenen ülkeler: İtalya: Sonsuz Sokaklar; Cinema Paradiso. Fransa: 400 Darbe; Bir İdam Mahkûmu Kaçtı. İsveç: Yedinci Mühür; Yaban Çilekleri. Rusya/SSCB: Leylekler Uçarken; Ayna. Hindistan: Pather Panchali. Almanya: M (1931); Metropolis. İspanya: Arı Kovanının Ruhu. Polonya: Küller ve Elmaslar. Brezilya: Merkez İstasyonu. Senegal: Touki Bouki. Liste biterse aynı ölçüde yenisi seçilir.
 
 ## Dosya (düşündüren, tartışma açan, iki tarafı da anlatan yazılar)
