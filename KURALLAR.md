@@ -209,6 +209,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Yapay zekâ, robot (mavi zeminde robot eli): 8386440, 8386369
 - Dijital mahremiyet, internet bağımlılığı, şantaj uyarısı (karanlık odada silüet, yüz belli değil; cinsellik çağrıştıran görsel ASLA kullanılmaz): 9092444, 24880319
 - Uzay, bilimkurgu, gökyüzü (Samanyolu altında insan silüeti): 37682339, 20619855
+- Boş sınıf, okul (İstanbul, insan yok; dikey fotoğraf, sayfa açıklamasından seçildi): 35696552
 - Fizik, matematik, bilim (kara tahtada formül): 6256258, 22690751
 - Engellilik, bakım (tekerlekli sandalyeyi tutan el, yüz yok): 7446613; 8415561 (tekerlekli sandalyeyi iten kişi; Sercan seçti, 25 Aralık 2026)
 - Nüfus, doğum oranı, çocuk parkı (boş salıncak, insan yok; sayfa açıklamasından seçildi): 34164757, 2928186 (yakın çekim salıncak 20140927 kullanma: telefonda ne olduğu seçilmiyor)
