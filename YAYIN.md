@@ -130,7 +130,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 18.26 | [Asgari ücret nasıl belirlendi? Üç toplantıda adım adım süreç](https://www.genclikgazetesi.com/asgari-ucret-2027-22-aralik-toplantisi-rakam/) |
 | 17.00 | [İlaç fiyatları için yeni hesap: Hangi ilaçlar, zam var mı?](https://www.genclikgazetesi.com/ilac-fiyatlari-yeni-hesaplama-yontemi-resmi-gazete/) |
 | 16.40 | [Gaziantep’te fizyoterapi merkezinde yangın: Biri çocuk 3 can kaybı](https://www.genclikgazetesi.com/gaziantep-fizyoterapi-merkezi-yangin-3-can-kaybi/) |
-| 16.40 | [Amasra’daki maden kazasında can kaybı 4’e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-oldu/) |
+| 16.40 | [Amasra’daki maden kazasında can kaybı 5’e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-oldu/) |
 | 16.40 | [Kadir İnanır kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/kadir-inanir-kimdir-hayati-filmleri/) |
 | 16.36 | [Hacıosmanoğlu istifa etmiyor: TFF genel kurulu 19 Haziran’da](https://www.genclikgazetesi.com/tff-haciosmanoglu-istifa-etmiyor-genel-kurul-19-haziran-2027/) |
 | 16.00 | [Hava durumu: 23 Aralık’ta üç ile sarı kodlu yağış uyarısı](https://www.genclikgazetesi.com/hava-durumu-23-aralik-sari-kod-canakkale-edirne-kirklareli/) |
