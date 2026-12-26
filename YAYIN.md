@@ -6,9 +6,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.40 | ⏳ 13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli? |
-| 07.03 | ⏳ İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek? |
-| 07.03 | ⏳ Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti |
+| 07.40 | [13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli?](https://www.genclikgazetesi.com/13-yargi-paketi-meclis-af-infaz-nafaka-son-durum/) |
+| 07.03 | [İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek?](https://www.genclikgazetesi.com/izmir-kentsel-donusum-destegi-2027-hibe-kredi-sartlari/) |
+| 07.03 | [Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti](https://www.genclikgazetesi.com/mersin-camliyayla-soba-zehirlenmesi-4-can-kaybi/) |
 
 ## 25 Aralık Cuma (24 haber)
 
