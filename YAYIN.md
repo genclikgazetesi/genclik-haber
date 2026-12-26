@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 26 Aralık Cumartesi (19 haber)
+## 26 Aralık Cumartesi (20 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.39 | ⏳ Elazığ’da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı |
 | 21.30 | ⏳ Sahte içki nasıl anlaşılır? Belirtiler 24 saat gecikebiliyor |
 | 21.11 | [Dosya: Spinoza’nın felsefesi, kaynakları, karşıtları ve kitapları](https://www.genclikgazetesi.com/spinoza-felsefesi-dosyasi-kitaplari-filmleri/) |
 | 21.00 | [Pasaport harcı 2027: Yılbaşından önce almak ne kadar kazandırır?](https://www.genclikgazetesi.com/pasaport-harci-2027-yurt-disi-cikis-harci-ne-kadar/) |
