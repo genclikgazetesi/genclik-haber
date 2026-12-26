@@ -2,6 +2,14 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 26 Aralık Cumartesi (3 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.40 | ⏳ 13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli? |
+| 07.03 | ⏳ İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek? |
+| 07.03 | ⏳ Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti |
+
 ## 25 Aralık Cuma (24 haber)
 
 | Saat | Haber |
