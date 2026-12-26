@@ -43,6 +43,7 @@ Evlenecek gençlere verilen faizsiz kredi 300 bin liraya çıkıyor.
 ## Paylaşılmayanlar (prestij kuralı)
 - Suçlanan, gözaltına alınan ya da yargılanan kişinin adıyla suçlama; özel kişilerin kavgası, ifşası, sohbet ekranı; mağdur ve çocuk kimliği; intihar; söylenti; kimsenin görünüşüyle alay.
 - Tek kaynaklı iddia, doğrulanmamış video.
+- Günlük X paketi (26 Aralık 2026, kazanç programı kuralı: kişinin kendi sesi ve görüşü olmayan, otomatik üretilen metin ve sürekli "yanıtla, beğen, takip et" isteği ödeme almaz): Metinler TASLAKTIR, Sercan kendi cümlesiyle yazar. Her taslağın altına, kod kutusunun dışına, "Senin ekleyeceğin:" diye tek satır koy (kendi görüşü, gözlemi ya da itirazı için somut bir soru). Üç gönderiden en çok ikisi soruyla bitsin, "yorumlara yazın" türü istek hiç olmasın.
 
 ## Görsel
 - Haberin kendi görseli: sayfadaki `.../wp-content/uploads/YYYY/AA/SLUG-gorsel-1200x750.jpg`. `upload_asset` ile `url` vererek yükle, `altText` yaz.
