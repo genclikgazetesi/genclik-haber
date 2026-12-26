@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 26 Aralık Cumartesi (8 haber)
+## 26 Aralık Cumartesi (9 haber)
 
 | Saat | Haber |
 |---|---|
+| 14.00 | ⏳ Yeni plaka dönemi 1 Ocak’ta başlıyor: Eski plakalar değişecek mi? |
 | 13.57 | ⏳ Uludağ’da telesiyej arızası: 64 kişi havada kaldı, 48’i kurtarıldı |
 | 13.00 | [Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev](https://www.genclikgazetesi.com/tokyo-hikayesi-ozu-film-incelemesi/) |
 | 12.23 | [Rekabet Kurumu’ndan 27 restoran ve kahve zincirine soruşturma](https://www.genclikgazetesi.com/rekabet-kurumu-27-restoran-kahve-zinciri-sorusturma/) |
