@@ -280,3 +280,8 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 - Marka, şirket ya da kurum haberinde genel para fotoğrafı koymadan önce Commons'ta en az 3 ayrı arama yap: marka adı + Istanbul/Turkey, marka adı + ürün, marka adı + yıl. Bulunan şube, ürün ya da bina fotoğrafı önce gelir.
 - Son 7 günde başka haberde kullanılmış görsel (pexels numarası ya da dosya) yeniden kullanılmaz; göndermeden önce haberler/ klasöründe ara. Altın haberinin sabit görseli bunun dışındadır.
 - Sercan 26 Aralık 2026'da Didim'deki yavru Akdeniz foku haberini istemedi (videosu konamadığı için): yeniden yazılmaz, o istemeden geri getirilmez.
+
+## İzlenen haberler (26 Aralık 2026, okur verisi)
+Okuru en çok getiren, gelişen haberler burada durur. Günlük haber çalışmalarından günün ilki ve son dakika nöbeti bunları web aramasıyla kontrol eder. Gelişme varsa AYNI dosya, aynı slug güncellenir (yeni haber açılmaz): Kısaca kutusu, giriş ve ilgili bölüm yenilenir, "Son kontrol" satırına gün ve saat yazılır. Gelişme yoksa hiçbir şey değiştirilmez, tarih de yenilenmez.
+- 13. Yargı Paketi (2026-12-26-13-yargi-paketi-son-durum): teklif TBMM Başkanlığı'na verilince ya da madde metni açıklanınca hemen. Af ve infaz konusunda resmî metin olmadan umut veren cümle kurulmaz.
+Okurun ilgi gösterdiği türler: cebini ve hakkını doğrudan ilgilendiren kararlar (yargı, nafaka, asgari ücret, kredi kartı, kimlik ve ehliyet, burs) ile dosyalar. Eşit değerde iki konu varsa bunlar seçilir.
