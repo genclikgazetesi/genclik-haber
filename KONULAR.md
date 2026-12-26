@@ -10,9 +10,9 @@ Onaylı isimler: (şu an yok)
 
 ## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
 Dizi rehberi, bölüm özeti, fragman ve yeni bölüm haberi YAZILMAZ. Sırayla her ülkeden bir film; aynı ülke üst üste gelmez:
-- YAZILANLAR (yazılan film buraya taşınır, ikinci kez yazılmaz): Kirazın Tadı (İran, 24 Aralık), Bisiklet Hırsızları (İtalya, 25 Aralık)
+- YAZILANLAR (yazılan film buraya taşınır, ikinci kez yazılmaz): Kirazın Tadı (İran, 24 Aralık), Bisiklet Hırsızları (İtalya, 25 Aralık), Tokyo Hikâyesi (Japonya, 26 Aralık)
 - İran: Yakın Plan; Cennetin Çocukları; Arkadaşımın Evi Nerede; Bir Ayrılık
-- Japonya: Tokyo Hikâyesi; Yedi Samuray; Raşomon; Harakiri; Yaşamak (1952)
+- Japonya: Yedi Samuray; Raşomon; Harakiri; Yaşamak (1952)
 - Türkiye: Susuz Yaz; Sevmek Zamanı; Umut; Selvi Boylum Al Yazmalım; Yol; Anayurt Oteli; Muhsin Bey; Masumiyet (1997)
 - Güney Kore: Cinayet Günlüğü; İlkbahar, Yaz, Sonbahar, Kış... ve İlkbahar; Hizmetçi (1960); İhtiyar Delikanlı; Parazit
 - Afganistan: Osama (2003); Sabır Taşı (2012)
