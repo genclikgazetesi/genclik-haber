@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 26 Aralık Cumartesi (9 haber)
+## 26 Aralık Cumartesi (10 haber)
 
 | Saat | Haber |
 |---|---|
+| 14.45 | ⏳ Kürk Mantolu Madonna: Yetmiş yıl sonra çok satan roman |
 | 14.00 | [Yeni plaka dönemi 1 Ocak’ta başlıyor: Eski plakalar değişecek mi?](https://www.genclikgazetesi.com/yeni-plaka-2027-eski-plakalar-degisecek-mi-karekod/) |
 | 13.57 | [Uludağ’da telesiyej arızası: 64 kişi havada kaldı, 48’i kurtarıldı](https://www.genclikgazetesi.com/uludag-telesiyej-arizasi-mahsur-kalanlar-son-durum/) |
 | 13.00 | [Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev](https://www.genclikgazetesi.com/tokyo-hikayesi-ozu-film-incelemesi/) |
