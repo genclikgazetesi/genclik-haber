@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 13.00 | ⏳ Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev |
-| 12.23 | ⏳ Rekabet Kurumu’ndan 27 restoran ve kahve zincirine soruşturma |
+| 12.23 | [Rekabet Kurumu’ndan 27 restoran ve kahve zincirine soruşturma](https://www.genclikgazetesi.com/rekabet-kurumu-27-restoran-kahve-zinciri-sorusturma/) |
 | 10.30 | [2027’de dava açmak kaç lira? Gider avansı ve bilirkişi ücretleri](https://www.genclikgazetesi.com/2027-dava-masrafi-gider-avansi-bilirkisi-tanik-ucreti/) |
 | 10.01 | [Dünya Satranç Şampiyonası İstanbul’da: Carlsen ne zaman oynuyor?](https://www.genclikgazetesi.com/dunya-satranc-sampiyonasi-istanbul-2026-program-carlsen/) |
 | 07.40 | [13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli?](https://www.genclikgazetesi.com/13-yargi-paketi-meclis-af-infaz-nafaka-son-durum/) |
