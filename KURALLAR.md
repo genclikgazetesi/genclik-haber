@@ -209,6 +209,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Yapay zekâ, robot (mavi zeminde robot eli): 8386440, 8386369
 - Dijital mahremiyet, internet bağımlılığı, şantaj uyarısı (karanlık odada silüet, yüz belli değil; cinsellik çağrıştıran görsel ASLA kullanılmaz): 9092444, 24880319
 - Uzay, bilimkurgu, gökyüzü (Samanyolu altında insan silüeti): 37682339, 20619855
+- Sahte ya da kaçak içki (mantarlı, etiketsiz boş şişeler, marka yok; sayfa açıklamasından seçildi): 19342033
 - Boş sınıf, okul (yeşil tahta, ahşap sıralar, yatay; Sercan seçti): 36650154
 - Fizik, matematik, bilim (kara tahtada formül): 6256258, 22690751
 - Engellilik, bakım (tekerlekli sandalyeyi tutan el, yüz yok): 7446613; 8415561 (tekerlekli sandalyeyi iten kişi; Sercan seçti, 25 Aralık 2026)
