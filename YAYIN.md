@@ -6,12 +6,12 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 16.57 | ⏳ Dosya: Hippiler kimdi, ne istediler, Türkiye’den nasıl geçtiler? |
+| 16.57 | [Dosya: Hippiler kimdi, ne istediler, Türkiye’den nasıl geçtiler?](https://www.genclikgazetesi.com/dosya-hippi-kulturu-dunyada-ve-turkiyede-hippiler/) |
 | 16.21 | [Dosya: Türkiye’de kaç memur var, maaşları ekonomiye neye mal oluyor?](https://www.genclikgazetesi.com/dosya-turkiyede-kac-memur-var-maas-yuku/) |
 | 15.14 | [İzmir kimin kalesi? Erdoğan’ın sözleri ve 1950’den bugüne sandık](https://www.genclikgazetesi.com/izmir-kimin-kalesi-erdogan-kadifekale-secim-gecmisi/) |
 | 14.45 | [Kürk Mantolu Madonna: Yetmiş yıl sonra çok satan roman](https://www.genclikgazetesi.com/kurk-mantolu-madonna-sabahattin-ali-kitap-incelemesi/) |
 | 14.00 | [Yeni plaka dönemi 1 Ocak’ta başlıyor: Eski plakalar değişecek mi?](https://www.genclikgazetesi.com/yeni-plaka-2027-eski-plakalar-degisecek-mi-karekod/) |
-| 13.57 | [Uludağ’da telesiyej arızası: 64 kişi havada kaldı, 48’i kurtarıldı](https://www.genclikgazetesi.com/uludag-telesiyej-arizasi-mahsur-kalanlar-son-durum/) |
+| 13.57 | [Uludağ’da telesiyej arızası: Mahsur kalan 64 kişinin tamamı kurtarıldı](https://www.genclikgazetesi.com/uludag-telesiyej-arizasi-mahsur-kalanlar-son-durum/) |
 | 13.00 | [Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev](https://www.genclikgazetesi.com/tokyo-hikayesi-ozu-film-incelemesi/) |
 | 12.23 | [Rekabet Kurumu’ndan 27 restoran ve kahve zincirine soruşturma](https://www.genclikgazetesi.com/rekabet-kurumu-27-restoran-kahve-zinciri-sorusturma/) |
 | 10.30 | [2027’de dava açmak kaç lira? Gider avansı ve bilirkişi ücretleri](https://www.genclikgazetesi.com/2027-dava-masrafi-gider-avansi-bilirkisi-tanik-ucreti/) |
@@ -67,7 +67,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 15.37 | [Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları](https://www.genclikgazetesi.com/richarlison-trabzonspor-kimdir-kariyeri-sozlesmesi/) |
 | 15.25 | [Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti](https://www.genclikgazetesi.com/hopa-otel-insaati-iskele-coktu/) |
 | 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
-| 13.25 | [Reuters: S-400’ler Endonezya’ya sevk için paketleniyor](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
+| 13.25 | [Endonezya, Türkiye’den S-400 alacağı haberlerini yalanladı](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
 | 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
 | 12.20 | [Türkiye’de doğum oranı neden düşüyor? 100 yılın nüfus dosyası](https://www.genclikgazetesi.com/turkiyede-dogum-orani-neden-dusuyor-nufus-dosyasi/) |
 | 12.00 | [Cam balkon yaptıracaklara 4 yeni şart: Ruhsat ve komşu onayı](https://www.genclikgazetesi.com/cam-balkon-yeni-sartlar-ruhsat-komsu-onayi/) |
