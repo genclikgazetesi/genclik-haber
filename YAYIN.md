@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 18.40 | ⏳ Kimlik ve ehliyet yenileme: 487 bin belgenin süresi yıl sonu doluyor |
+| 18.40 | [Kimlik ve ehliyet yenileme: 487 bin belgenin süresi yıl sonu doluyor](https://www.genclikgazetesi.com/kimlik-ehliyet-yenileme-31-aralik-son-gun-ucret-2027/) |
 | 18.26 | [12 Kızgın Adam: Çoğunluğa karşı tek bir oyun hikâyesi](https://www.genclikgazetesi.com/12-kizgin-adam-sidney-lumet-film-incelemesi/) |
 | 18.00 | [Sağlık Bakanlığı 29 bin personel alımı: Başvuru ne zaman başlıyor?](https://www.genclikgazetesi.com/saglik-bakanligi-29-bin-61-personel-alimi-basvuru-ne-zaman/) |
 | 16.57 | [Dosya: Hippiler kimdi, ne istediler, Türkiye’den nasıl geçtiler?](https://www.genclikgazetesi.com/dosya-hippi-kulturu-dunyada-ve-turkiyede-hippiler/) |
