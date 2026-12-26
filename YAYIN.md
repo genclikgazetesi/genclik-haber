@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 23.08 | ⏳ Dosya: ABD Küba’dan ne istiyor? 1898’den bugüne iki ülke |
+| 23.08 | [Dosya: ABD Küba’dan ne istiyor? 1898’den bugüne iki ülke](https://www.genclikgazetesi.com/abd-kubadan-ne-istiyor-abd-kuba-iliskileri-tarihi-dosyasi/) |
 | 21.39 | [Elazığ’da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı](https://www.genclikgazetesi.com/elazig-sinifa-silah-iddiasi-ogretmen-aciga-alindi/) |
 | 21.30 | [Sahte içki nasıl anlaşılır? Belirtiler 24 saat gecikebiliyor](https://www.genclikgazetesi.com/sahte-icki-nasil-anlasilir-metil-alkol-belirtileri/) |
 | 21.11 | [Dosya: Spinoza’nın felsefesi, kaynakları, karşıtları ve kitapları](https://www.genclikgazetesi.com/spinoza-felsefesi-dosyasi-kitaplari-filmleri/) |
