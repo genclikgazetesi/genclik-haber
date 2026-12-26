@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 26 Aralık Cumartesi (14 haber)
+## 26 Aralık Cumartesi (15 haber)
 
 | Saat | Haber |
 |---|---|
+| 18.40 | ⏳ Kimlik ve ehliyet yenileme: 487 bin belgenin süresi yıl sonu doluyor |
 | 18.00 | ⏳ Sağlık Bakanlığı 29 bin personel alımı: Başvuru ne zaman başlıyor? |
 | 16.57 | [Dosya: Hippiler kimdi, ne istediler, Türkiye’den nasıl geçtiler?](https://www.genclikgazetesi.com/dosya-hippi-kulturu-dunyada-ve-turkiyede-hippiler/) |
 | 16.21 | [Dosya: Türkiye’de kaç memur var, maaşları ekonomiye neye mal oluyor?](https://www.genclikgazetesi.com/dosya-turkiyede-kac-memur-var-maas-yuku/) |
