@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.39 | ⏳ Elazığ’da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı |
+| 21.39 | [Elazığ’da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı](https://www.genclikgazetesi.com/elazig-sinifa-silah-iddiasi-ogretmen-aciga-alindi/) |
 | 21.30 | [Sahte içki nasıl anlaşılır? Belirtiler 24 saat gecikebiliyor](https://www.genclikgazetesi.com/sahte-icki-nasil-anlasilir-metil-alkol-belirtileri/) |
 | 21.11 | [Dosya: Spinoza’nın felsefesi, kaynakları, karşıtları ve kitapları](https://www.genclikgazetesi.com/spinoza-felsefesi-dosyasi-kitaplari-filmleri/) |
 | 21.00 | [Pasaport harcı 2027: Yılbaşından önce almak ne kadar kazandırır?](https://www.genclikgazetesi.com/pasaport-harci-2027-yurt-disi-cikis-harci-ne-kadar/) |
