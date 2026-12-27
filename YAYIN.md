@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (24 haber)
+## 27 Aralık Pazar (25 haber)
 
 | Saat | Haber |
 |---|---|
+| 18.40 | ⏳ IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark |
 | 18.00 | ⏳ 28 Aralık Pazartesi okullar tatil mi? Kar beklenen illerde son durum |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
 | 15.00 | [Galatasaray-Fenerbahçe kadın basketbol finali saat kaçta, nerede?](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
