@@ -2,16 +2,17 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (18 haber)
+## 27 Aralık Pazar (19 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.34 | ⏳ Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi |
 | 13.27 | ⏳ Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti |
 | 13.25 | ⏳ Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu |
 | 13.25 | ⏳ Magnus Carlsen kimdir? Satranç tahtının rakipsiz ismi |
-| 13.23 | ⏳ Sabahattin Ali kimdir? Hayatı, eserleri ve yarım kalan yolculuğu |
-| 13.23 | ⏳ Ferhan Şensoy kimdir? Ferhangi Şeyler’in ve kavuğun ustası |
-| 13.21 | ⏳ Türkan Şoray kimdir? Hayatı, filmleri ve “Şoray kanunları” |
+| 13.23 | [Sabahattin Ali kimdir? Hayatı, eserleri ve yarım kalan yolculuğu](https://www.genclikgazetesi.com/sabahattin-ali-kimdir-hayati-eserleri-olumu/) |
+| 13.23 | [Ferhan Şensoy kimdir? Ferhangi Şeyler’in ve kavuğun ustası](https://www.genclikgazetesi.com/ferhan-sensoy-kimdir-oyunlari-ferhangi-seyler-kavuk/) |
+| 13.21 | [Türkan Şoray kimdir? Hayatı, filmleri ve “Şoray kanunları”](https://www.genclikgazetesi.com/turkan-soray-kimdir-hayati-filmleri-kanunlari/) |
 | 13.05 | [Hülya Koçyiğit kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/hulya-kocyigit-kimdir-hayati-filmleri-odulleri/) |
 | 13.00 | [Susuz Yaz: Suyu tarlasına kapatan adamın hikâyesi](https://www.genclikgazetesi.com/susuz-yaz-metin-erksan-film-incelemesi/) |
 | 12.30 | [Elektrikte 820 lira sınırı: 1 Ocak’ta kimler destekten çıkıyor?](https://www.genclikgazetesi.com/elektrik-faturasi-820-lira-siniri-devlet-destegi-2027/) |
