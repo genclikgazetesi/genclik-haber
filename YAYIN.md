@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (13 haber)
+## 27 Aralık Pazar (15 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.23 | ⏳ Sabahattin Ali kimdir? Hayatı, eserleri ve yarım kalan yolculuğu |
+| 13.23 | ⏳ Ferhan Şensoy kimdir? Ferhangi Şeyler’in ve kavuğun ustası |
 | 13.21 | ⏳ Türkan Şoray kimdir? Hayatı, filmleri ve “Şoray kanunları” |
 | 13.05 | [Hülya Koçyiğit kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/hulya-kocyigit-kimdir-hayati-filmleri-odulleri/) |
 | 13.00 | [Susuz Yaz: Suyu tarlasına kapatan adamın hikâyesi](https://www.genclikgazetesi.com/susuz-yaz-metin-erksan-film-incelemesi/) |
