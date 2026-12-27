@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (30 haber)
+## 27 Aralık Pazar (32 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.30 | ⏳ 2027 aidat zammı en çok ne kadar olabilir? Yüzde 27,83 kuralı |
+| 21.00 | ⏳ Mert Hakan Yandaş Fenerbahçe’den ayrıldı: Sözleşmesi feshedildi |
 | 20.57 | ⏳ Survivor 2027 kadrosu ve yeni formatı: Takımlarda kimler var? |
 | 20.57 | ⏳ Acun Ilıcalı kimdir? Spor muhabirliğinden Premier Lig’e |
 | 19.24 | [Celâl Şengör Çanakkale’deki söyleşisinde neden protesto edildi?](https://www.genclikgazetesi.com/celal-sengor-canakkale-soylesi-ogrenci-protestosu/) |
