@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (17 haber)
+## 27 Aralık Pazar (18 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.27 | ⏳ Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti |
 | 13.25 | ⏳ Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu |
 | 13.25 | ⏳ Magnus Carlsen kimdir? Satranç tahtının rakipsiz ismi |
 | 13.23 | ⏳ Sabahattin Ali kimdir? Hayatı, eserleri ve yarım kalan yolculuğu |
