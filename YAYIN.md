@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (5 haber)
+## 27 Aralık Pazar (6 haber)
 
 | Saat | Haber |
 |---|---|
 | 10.40 | ⏳ Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı? |
+| 10.05 | ⏳ Şevket Çoruh kimdir? Kavuğun sahibi ve asgari ücret sözleri |
 | 10.00 | ⏳ Özel güvenlik sınavı bugün: Cevap anahtarı ve sonuçlar ne zaman? |
 | 08.28 | [Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
