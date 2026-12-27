@@ -2,7 +2,7 @@
  "baslik": "Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası",
  "slug": "einstein-zeki-mi-deli-mi-basarisi-ne",
  "ozet": "Dağınık saçları, dilini çıkardığı fotoğrafı ve kimsenin tam anlayamadığı formülüyle Albert Einstein, dehanın da tuhaflığın da simgesi oldu. Bu dosyada ünlü fizikçinin neyi başardığını, hakkındaki efsanelerin ne kadarının doğru olduğunu ve “dâhi mi, deli mi” sorusunun nereden doğduğunu anlatıyoruz.",
- "kategori": "teknoloji",
+ "kategori": "kim-kimdir",
  "etiketler": [
   "Dosya",
   "Albert Einstein",
@@ -11,7 +11,6 @@
  ],
  "gorsel": {
   "yerel": "albert-einstein.jpg",
-  "yenile": true,
   "alt": "Albert Einstein, takım elbisesiyle bir kara tahtanın önünde duruyor",
   "aciklama": "Albert Einstein, 1921, Viyana. Fotoğraf: Ferdinand Schmutzer / Wikimedia Commons, kamu malı (kırpıldı)."
  },
