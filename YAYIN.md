@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (19 haber)
+## 27 Aralık Pazar (20 haber)
 
 | Saat | Haber |
 |---|---|
-| 13.34 | ⏳ Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi |
+| 14.00 | ⏳ Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı? |
+| 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
 | 13.27 | [Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti](https://www.genclikgazetesi.com/emily-bronte-kimdir-hayati-ugultulu-tepeler/) |
 | 13.25 | [Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu](https://www.genclikgazetesi.com/orhan-pamuk-kimdir-hayati-romanlari-nobel/) |
 | 13.25 | [Magnus Carlsen kimdir? Satranç tahtının rakipsiz ismi](https://www.genclikgazetesi.com/magnus-carlsen-kimdir-sampiyonluklari-rekorlari/) |
@@ -22,7 +23,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.40 | [Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı?](https://www.genclikgazetesi.com/emekli-promosyonu-31-aralik-bankalar-ocak-2027/) |
 | 10.05 | [Şevket Çoruh kimdir? Hayatı, filmleri ve kavuğun hikâyesi](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
 | 10.00 | [Özel güvenlik sınavı bugün: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
-| 08.28 | [Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
+| 08.28 | [Pendik’te patlama: Valilik 2 yaralı açıkladı, soruşturma başladı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
 | 06.59 | [Van Muradiye’de okullar 1 Ocak’a kadar tatil: Kararın ayrıntıları](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
 
