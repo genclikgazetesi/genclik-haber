@@ -2,6 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 27 Aralık Pazar (2 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.00 | ⏳ Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark |
+| 06.59 | ⏳ Van Muradiye’de okullar 1 Ocak’a kadar tatil: Kararın ayrıntıları |
+
 ## 26 Aralık Cumartesi (21 haber)
 
 | Saat | Haber |
