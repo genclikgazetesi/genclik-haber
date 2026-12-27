@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (28 haber)
+## 27 Aralık Pazar (30 haber)
 
 | Saat | Haber |
 |---|---|
+| 20.57 | ⏳ Survivor 2027 kadrosu ve yeni formatı: Takımlarda kimler var? |
+| 20.57 | ⏳ Acun Ilıcalı kimdir? Spor muhabirliğinden Premier Lig’e |
 | 19.24 | [Celâl Şengör Çanakkale’deki söyleşisinde neden protesto edildi?](https://www.genclikgazetesi.com/celal-sengor-canakkale-soylesi-ogrenci-protestosu/) |
 | 19.24 | [Celâl Şengör kimdir? Hayatı, çalışmaları ve kitapları](https://www.genclikgazetesi.com/celal-sengor-kimdir-hayati-calismalari-kitaplari/) |
 | 18.40 | [IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark](https://www.genclikgazetesi.com/imei-kayit-ucreti-2027-yurt-disi-telefon-31-aralik/) |
