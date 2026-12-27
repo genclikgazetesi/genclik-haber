@@ -2,15 +2,17 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (9 haber)
+## 27 Aralık Pazar (11 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.05 | ⏳ Hülya Koçyiğit kimdir? Hayatı, filmleri ve ödülleri |
 | 13.00 | ⏳ Susuz Yaz: Suyu tarlasına kapatan adamın hikâyesi |
+| 11.59 | ⏳ Şevket Çoruh’tan asgari ücret yorumu: “Böyle yaşamayı hak etmiyorlar” |
 | 11.32 | [Beyrut Havalimanı’nda uçuşlar durdu: Yollar kapatıldı](https://www.genclikgazetesi.com/beyrut-havalimani-ucuslar-durduruldu-hizbullah/) |
 | 10.51 | [Dosya: Cahit Arf kimdir? 10 liradaki formülün hikâyesi](https://www.genclikgazetesi.com/cahit-arf-kimdir-10-lira-arf-degismezi-dosyasi/) |
 | 10.40 | [Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı?](https://www.genclikgazetesi.com/emekli-promosyonu-31-aralik-bankalar-ocak-2027/) |
-| 10.05 | [Şevket Çoruh kimdir? Kavuğun sahibi ve asgari ücret sözleri](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
+| 10.05 | [Şevket Çoruh kimdir? Hayatı, filmleri ve kavuğun hikâyesi](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
 | 10.00 | [Özel güvenlik sınavı bugün: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
 | 08.28 | [Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
