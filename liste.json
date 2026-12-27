@@ -196,7 +196,6 @@
 {"id": "2026-12-27-ozel-hastane-dogum-ucreti-iade", "surum": 2},
 {"id": "2026-12-27-imei-kayit-ucreti-2027", "surum": 2},
 {"id": "2026-12-27-celal-sengor-canakkale-protesto", "surum": 2},
-{"id": "2026-12-27-kadin-basketbol-kupa-finali", "surum": 2},
 {"id": "2026-12-27-aidat-zammi-2027-sinir", "surum": 1},
 {"id": "2026-12-27-orhan-pamuk-kimdir", "surum": 3},
 {"id": "2026-12-27-dostoyevski-kimdir", "surum": 3},
@@ -208,5 +207,6 @@
 {"id": "2026-12-27-survivor-2027", "surum": 5},
 {"id": "2026-12-27-mert-hakan-yandas-ayrilik", "surum": 2},
 {"id": "2026-12-22-yama-avengers-gorsel", "surum": 2},
-{"id": "2026-12-27-avengers-doomsday-hasilat", "surum": 1}
+{"id": "2026-12-27-avengers-doomsday-hasilat", "surum": 1},
+{"id": "2026-12-27-kadin-basketbol-kupa-finali", "surum": 3}
 ]
