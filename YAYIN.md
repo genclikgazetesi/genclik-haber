@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (2 haber)
+## 27 Aralık Pazar (3 haber)
 
 | Saat | Haber |
 |---|---|
+| 08.28 | ⏳ Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
 | 06.59 | [Van Muradiye’de okullar 1 Ocak’a kadar tatil: Kararın ayrıntıları](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
 
