@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.39 | ⏳ Avengers: Doomsday rekor kırdı: Fragman, oyuncular ve hasılat |
+| 21.39 | [Avengers: Doomsday rekor kırdı: Fragman, oyuncular ve hasılat](https://www.genclikgazetesi.com/avengers-doomsday-fragman-konusu-oyunculari-hasilat/) |
 | 21.30 | [2027 aidat zammı en çok ne kadar olabilir? Yüzde 27,83 kuralı](https://www.genclikgazetesi.com/2027-aidat-zammi-yuzde-27-83-siniri/) |
 | 21.05 | [Turabi Çamkıran kimdir? İki kez Survivor şampiyonu](https://www.genclikgazetesi.com/turabi-camkiran-kimdir-survivor-sampiyonluklari-kariyeri/) |
 | 21.05 | [Ogeday Girişken kimdir? Kürekten Survivor kupasına](https://www.genclikgazetesi.com/ogeday-girisken-kimdir-kurek-survivor-dizileri/) |
