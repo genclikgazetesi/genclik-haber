@@ -9,9 +9,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 21.30 | ⏳ 2027 aidat zammı en çok ne kadar olabilir? Yüzde 27,83 kuralı |
 | 21.05 | ⏳ Turabi Çamkıran kimdir? İki kez Survivor şampiyonu |
 | 21.05 | ⏳ Ogeday Girişken kimdir? Kürekten Survivor kupasına |
-| 21.00 | ⏳ Mert Hakan Yandaş Fenerbahçe’den ayrıldı: Sözleşmesi feshedildi |
-| 20.57 | ⏳ Survivor 2027 kadrosu ve yeni formatı: Takımlarda kimler var? |
-| 20.57 | ⏳ Acun Ilıcalı kimdir? Spor muhabirliğinden Premier Lig’e |
+| 21.00 | [Mert Hakan Yandaş Fenerbahçe’den ayrıldı: Sözleşmesi feshedildi](https://www.genclikgazetesi.com/mert-hakan-yandas-fenerbahceden-ayrildi/) |
+| 20.57 | [Survivor 2027 kadrosu ve yeni formatı: Takımlarda kimler var?](https://www.genclikgazetesi.com/survivor-2027-kadrosu-takimlar-yeni-format-ne-zaman/) |
+| 20.57 | [Acun Ilıcalı kimdir? Spor muhabirliğinden Premier Lig’e](https://www.genclikgazetesi.com/acun-ilicali-kimdir-hayati-kariyeri-hull-city/) |
 | 19.24 | [Celâl Şengör Çanakkale’deki söyleşisinde neden protesto edildi?](https://www.genclikgazetesi.com/celal-sengor-canakkale-soylesi-ogrenci-protestosu/) |
 | 19.24 | [Celâl Şengör kimdir? Hayatı, çalışmaları ve kitapları](https://www.genclikgazetesi.com/celal-sengor-kimdir-hayati-calismalari-kitaplari/) |
 | 18.40 | [IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark](https://www.genclikgazetesi.com/imei-kayit-ucreti-2027-yurt-disi-telefon-31-aralik/) |
