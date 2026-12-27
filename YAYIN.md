@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 18.40 | ⏳ IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark |
+| 18.40 | [IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark](https://www.genclikgazetesi.com/imei-kayit-ucreti-2027-yurt-disi-telefon-31-aralik/) |
 | 18.24 | [Özel hastanede doğum ücretine iade: 46 bin lira geri ödenecek](https://www.genclikgazetesi.com/ozel-hastane-dogum-ucreti-iadesi-46-bin-lira-hakem-heyeti/) |
 | 18.00 | [28 Aralık Pazartesi okullar tatil mi? Kar beklenen illerde son durum](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
