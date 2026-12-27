@@ -292,3 +292,6 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 Okuru en çok getiren, gelişen haberler burada durur. Günlük haber çalışmalarından günün ilki ve son dakika nöbeti bunları web aramasıyla kontrol eder. Gelişme varsa AYNI dosya, aynı slug güncellenir (yeni haber açılmaz): Kısaca kutusu, giriş ve ilgili bölüm yenilenir, "Son kontrol" satırına gün ve saat yazılır. Gelişme yoksa hiçbir şey değiştirilmez, tarih de yenilenmez.
 - 13. Yargı Paketi (2026-12-26-13-yargi-paketi-son-durum): teklif TBMM Başkanlığı'na verilince ya da madde metni açıklanınca hemen. Af ve infaz konusunda resmî metin olmadan umut veren cümle kurulmaz.
 Okurun ilgi gösterdiği türler: cebini ve hakkını doğrudan ilgilendiren kararlar (yargı, nafaka, asgari ücret, kredi kartı, kimlik ve ehliyet, burs) ile dosyalar. Eşit değerde iki konu varsa bunlar seçilir.
+
+- KİM KİMDİR UZUNLUĞU (Sercan, 27 Aralık 2026): çok tanınan kişilerin yazısı 800-1.400 kelime olur (künye tablosu ya da dönüm noktaları tablosu, dönem dönem hayat, eserler/işler, tartışmalar, etkisi). Az tanınanlar 450-700 kelime kalabilir; doğrulanamayan bilgiyle uzatılmaz.
+- SEO: her haberde en az 1 site içi bağlantı (ilgili haber gerçekten varsa); başlıkta aranan ad başta; aynı başlık iki haberde kullanılmaz.
