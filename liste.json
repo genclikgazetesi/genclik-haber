@@ -125,7 +125,6 @@
 {"id": "2026-12-25-fon-odemeleri-46-bin-yatirimci", "surum": 1},
 {"id": "2026-12-25-sgk-66-ilac-geri-odeme", "surum": 1},
 {"id": "2026-12-25-kult-bisiklet-hirsizlari", "surum": 3},
-{"id": "2026-12-25-kitap-ugultulu-tepeler", "surum": 1},
 {"id": "2026-12-25-ikinci-el-gizli-ayip-yargitay", "surum": 1},
 {"id": "2026-12-25-saraybosna-restoran-yangini", "surum": 2},
 {"id": "2026-12-25-somali-madenciler-ankara", "surum": 4},
@@ -190,5 +189,7 @@
 {"id": "2026-12-23-masumiyet-muzesi-dizisi-rehberi", "surum": 5},
 {"id": "2026-12-26-dunya-satranc-sampiyonasi-istanbul", "surum": 2},
 {"id": "2026-12-27-orhan-pamuk-kimdir", "surum": 2},
-{"id": "2026-12-27-magnus-carlsen-kimdir", "surum": 2}
+{"id": "2026-12-27-magnus-carlsen-kimdir", "surum": 2},
+{"id": "2026-12-27-emily-bronte-kimdir", "surum": 1},
+{"id": "2026-12-25-kitap-ugultulu-tepeler", "surum": 2}
 ]
