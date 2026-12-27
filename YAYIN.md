@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (15 haber)
+## 27 Aralık Pazar (17 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.25 | ⏳ Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu |
+| 13.25 | ⏳ Magnus Carlsen kimdir? Satranç tahtının rakipsiz ismi |
 | 13.23 | ⏳ Sabahattin Ali kimdir? Hayatı, eserleri ve yarım kalan yolculuğu |
 | 13.23 | ⏳ Ferhan Şensoy kimdir? Ferhangi Şeyler’in ve kavuğun ustası |
 | 13.21 | ⏳ Türkan Şoray kimdir? Hayatı, filmleri ve “Şoray kanunları” |
