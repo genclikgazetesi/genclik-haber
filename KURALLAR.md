@@ -282,6 +282,7 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 ## Aynı görseller dönüp durmasın (Sercan, 26 Aralık 2026: "hep aynı görselleri kullanmak istemiyorum")
 - Marka, şirket ya da kurum haberinde genel para fotoğrafı koymadan önce Commons'ta en az 3 ayrı arama yap: marka adı + Istanbul/Turkey, marka adı + ürün, marka adı + yıl. Bulunan şube, ürün ya da bina fotoğrafı önce gelir.
 - Son 7 günde başka haberde kullanılmış görsel (pexels numarası ya da dosya) yeniden kullanılmaz; göndermeden önce haberler/ klasöründe ara. Altın haberinin sabit görseli bunun dışındadır.
+- REKLAM GİBİ DURAN GÖRSEL YOK (Sercan, 27 Aralık 2026: "reklam anlaşılabilecek görseller seçmeyelim"): Birden çok banka, marka ya da şirketi anlatan veya karşılaştıran haberde tek birinin adı, logosu, şubesi, bankamatiği ya da ürünü görünen fotoğraf kapak olmaz; markasız, tarafsız görsel seçilir (banka haberinde ör. pexels 20374573). Haber doğrudan tek bir kurum ya da marka hakkındaysa o kurumun fotoğrafı kullanılabilir, ama tanıtım afişi gibi durmamalı. Bu madde, yukarıdaki marka fotoğrafı arama maddesinden önce gelir.
 - Sercan 26 Aralık 2026'da Didim'deki yavru Akdeniz foku haberini istemedi (videosu konamadığı için): yeniden yazılmaz, o istemeden geri getirilmez.
 
 ## İzlenen haberler (26 Aralık 2026, okur verisi)
