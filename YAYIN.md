@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (34 haber)
+## 27 Aralık Pazar (35 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.39 | ⏳ Avengers: Doomsday rekor kırdı: Fragman, oyuncular ve hasılat |
 | 21.30 | ⏳ 2027 aidat zammı en çok ne kadar olabilir? Yüzde 27,83 kuralı |
 | 21.05 | [Turabi Çamkıran kimdir? İki kez Survivor şampiyonu](https://www.genclikgazetesi.com/turabi-camkiran-kimdir-survivor-sampiyonluklari-kariyeri/) |
 | 21.05 | [Ogeday Girişken kimdir? Kürekten Survivor kupasına](https://www.genclikgazetesi.com/ogeday-girisken-kimdir-kurek-survivor-dizileri/) |
