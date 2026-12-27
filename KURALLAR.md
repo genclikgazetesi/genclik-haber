@@ -295,3 +295,4 @@ Okurun ilgi gösterdiği türler: cebini ve hakkını doğrudan ilgilendiren kar
 
 - KİM KİMDİR UZUNLUĞU (Sercan, 27 Aralık 2026): çok tanınan kişilerin yazısı 800-1.400 kelime olur (künye tablosu ya da dönüm noktaları tablosu, dönem dönem hayat, eserler/işler, tartışmalar, etkisi). Az tanınanlar 450-700 kelime kalabilir; doğrulanamayan bilgiyle uzatılmaz.
 - SEO: her haberde en az 1 site içi bağlantı (ilgili haber gerçekten varsa); başlıkta aranan ad başta; aynı başlık iki haberde kullanılmaz.
+- KULLANILMAZ: Ogeday Girişken'in Wikimedia'daki yeşil tişörtlü fotoğrafı (televizyon yayınından alınmış kare; yükleyenin verdiği lisans geçerli sayılmaz). Televizyon görüntüsü yerine kanalın resmî YouTube videosu gömülür.
