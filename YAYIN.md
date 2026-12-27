@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 13.00 | ⏳ Susuz Yaz: Suyu tarlasına kapatan adamın hikâyesi |
-| 11.32 | ⏳ Beyrut Havalimanı’nda uçuşlar durdu: Yollar kapatıldı |
+| 11.32 | [Beyrut Havalimanı’nda uçuşlar durdu: Yollar kapatıldı](https://www.genclikgazetesi.com/beyrut-havalimani-ucuslar-durduruldu-hizbullah/) |
 | 10.51 | [Dosya: Cahit Arf kimdir? 10 liradaki formülün hikâyesi](https://www.genclikgazetesi.com/cahit-arf-kimdir-10-lira-arf-degismezi-dosyasi/) |
 | 10.40 | [Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı?](https://www.genclikgazetesi.com/emekli-promosyonu-31-aralik-bankalar-ocak-2027/) |
 | 10.05 | [Şevket Çoruh kimdir? Kavuğun sahibi ve asgari ücret sözleri](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
