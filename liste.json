@@ -191,7 +191,6 @@
 {"id": "2026-12-27-kult-susuz-yaz", "surum": 5},
 {"id": "2026-12-27-pendik-patlama-bina-coktu", "surum": 2},
 {"id": "2026-12-27-muradiye-afet-bolgesi", "surum": 1},
-{"id": "2026-12-27-kadin-basketbol-kupa-finali", "surum": 1},
 {"id": "2026-12-27-beyrut-havalimani-ucuslar-durdu", "surum": 2},
 {"id": "2026-12-25-kitap-ugultulu-tepeler", "surum": 3},
 {"id": "2026-12-26-kitap-kurk-mantolu-madonna", "surum": 4},
@@ -201,5 +200,6 @@
 {"id": "2026-12-27-ozel-hastane-dogum-ucreti-iade", "surum": 2},
 {"id": "2026-12-27-imei-kayit-ucreti-2027", "surum": 2},
 {"id": "2026-12-27-celal-sengor-kimdir", "surum": 3},
-{"id": "2026-12-27-celal-sengor-canakkale-protesto", "surum": 2}
+{"id": "2026-12-27-celal-sengor-canakkale-protesto", "surum": 2},
+{"id": "2026-12-27-kadin-basketbol-kupa-finali", "surum": 2}
 ]
