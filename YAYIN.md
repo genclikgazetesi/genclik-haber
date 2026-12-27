@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 10.40 | ⏳ Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı? |
-| 10.05 | ⏳ Şevket Çoruh kimdir? Kavuğun sahibi ve asgari ücret sözleri |
+| 10.05 | [Şevket Çoruh kimdir? Kavuğun sahibi ve asgari ücret sözleri](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
 | 10.00 | [Özel güvenlik sınavı bugün: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
 | 08.28 | [Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
