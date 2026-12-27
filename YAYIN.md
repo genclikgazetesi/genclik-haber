@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (21 haber)
+## 27 Aralık Pazar (22 haber)
 
 | Saat | Haber |
 |---|---|
 | 15.00 | ⏳ Galatasaray-Fenerbahçe kadın basketbol finali saat kaçta, nerede? |
+| 14.45 | ⏳ Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı |
 | 14.00 | [Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
 | 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
 | 13.27 | [Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti](https://www.genclikgazetesi.com/emily-bronte-kimdir-hayati-ugultulu-tepeler/) |
