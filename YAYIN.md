@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 08.28 | ⏳ Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı |
+| 08.28 | [Pendik’te patlama: Bina kısmen çöktü, 4 kişi yaralandı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
 | 06.59 | [Van Muradiye’de okullar 1 Ocak’a kadar tatil: Kararın ayrıntıları](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
 
