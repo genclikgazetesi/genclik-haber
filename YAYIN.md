@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (22 haber)
+## 27 Aralık Pazar (23 haber)
 
 | Saat | Haber |
 |---|---|
+| 15.06 | ⏳ Dostoyevski kimdir? İdam meydanından dünya edebiyatına |
 | 15.00 | ⏳ Galatasaray-Fenerbahçe kadın basketbol finali saat kaçta, nerede? |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
 | 14.00 | [Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
