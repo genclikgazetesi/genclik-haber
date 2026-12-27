@@ -7,9 +7,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 13.34 | ⏳ Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi |
-| 13.27 | ⏳ Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti |
-| 13.25 | ⏳ Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu |
-| 13.25 | ⏳ Magnus Carlsen kimdir? Satranç tahtının rakipsiz ismi |
+| 13.27 | [Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti](https://www.genclikgazetesi.com/emily-bronte-kimdir-hayati-ugultulu-tepeler/) |
+| 13.25 | [Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu](https://www.genclikgazetesi.com/orhan-pamuk-kimdir-hayati-romanlari-nobel/) |
+| 13.25 | [Magnus Carlsen kimdir? Satranç tahtının rakipsiz ismi](https://www.genclikgazetesi.com/magnus-carlsen-kimdir-sampiyonluklari-rekorlari/) |
 | 13.23 | [Sabahattin Ali kimdir? Hayatı, eserleri ve yarım kalan yolculuğu](https://www.genclikgazetesi.com/sabahattin-ali-kimdir-hayati-eserleri-olumu/) |
 | 13.23 | [Ferhan Şensoy kimdir? Ferhangi Şeyler’in ve kavuğun ustası](https://www.genclikgazetesi.com/ferhan-sensoy-kimdir-oyunlari-ferhangi-seyler-kavuk/) |
 | 13.21 | [Türkan Şoray kimdir? Hayatı, filmleri ve “Şoray kanunları”](https://www.genclikgazetesi.com/turkan-soray-kimdir-hayati-filmleri-kanunlari/) |
