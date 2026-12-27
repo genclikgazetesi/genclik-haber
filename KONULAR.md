@@ -2,11 +2,14 @@
 
 Google Türkiye 2026 listesinden. Yazılmış olanı (haberler/ klasöründe) atla, yukarıdan aşağı ilerle.
 
-## Kim kimdir: yalnızca SERCAN'IN SEÇTİĞİ İSİMLER (23 Aralık 2026: "Futbolculardan yapmayalım, amatör ve alakasız duruyor; ünlülerde isimlere ben karar vereyim")
-Onaylı isimler: (şu an yok)
-- Bu satırda isim yoksa kim kimdir yazısı YAZILMAZ; 10.18 çalışması araştırma yapmadan hemen biter, yerine başka yazı yazmaz.
-- Hiçbir çalışma listeye kendiliğinden isim eklemez, aramalarda çok çıksa bile. Futbolcu, teknik direktör ve kulüp yöneticisi için kim kimdir yazılmaz.
-- Yazılan isim satırdan silinir. Ölüm, ödül ya da büyük bir gelişme olduğunda kişiyi tanıtan bölüm içeren HABER yazılabilir; başlığı "kimdir" kalıbıyla kurulmaz.
+## Kim kimdir: günde EN ÇOK 1 kişi, yalnız bu listeden (Sercan, 27 Aralık 2026: "Paylaştığımız filmlerde yer alan yönetmen ve başrol oyuncuları için de ayrı sayfalar olsun"; futbolcu yok)
+Sıradaki isimler: Metin Erksan (Susuz Yaz); Henry Fonda (12 Kızgın Adam); Sidney Lumet (12 Kızgın Adam); Vittorio De Sica (Bisiklet Hırsızları); Abbas Kiyarüstemi (Kirazın Tadı); Yasujiro Ozu (Tokyo Hikâyesi); Setsuko Hara (Tokyo Hikâyesi)
+YAZILANLAR: Hülya Koçyiğit (hulya-kocyigit-kimdir-hayati-filmleri-odulleri), Şevket Çoruh (sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri), Kadir İnanır, İlber Ortaylı, Cahit Arf
+- 10.18 çalışması kült filmden sonra listenin BAŞINDAKİ kişiyi yazar, `tarih` 17.00. Yazılanı YAZILANLAR'a slug'ıyla taşır. Liste boşsa kişi yazısı yazılmaz.
+- Yeni bir kült film yayınlanınca yönetmeni ve en çok iki başrolü listenin sonuna eklenir; hakkında 600 kelimelik doğrulanmış bilgi olmayan kişi eklenmez. Bunun dışındaki ünlülerde ismi Sercan seçer. Futbolcu, teknik direktör, kulüp yöneticisi yazılmaz.
+- Biçim: `kategori` "kultur-sanat", etiketlerin İLKİ "Kimdir" (site yazıyı Kim Kimdir bölümüne kendisi koyar). Başlık "Ad Soyad kimdir? ..." Örnek: 2026-12-27-hulya-kocyigit-kimdir.
+- KARŞILIKLI BAĞLANTI: kişi yazısından filme bağlantı verilir. Kişi yazısı YAYINDA olunca film yazısında adının geçtiği ilk yere bağlantı konur (aynı ID ile güncelle). Yazısı olmayan isme bağlantı konmaz.
+- HABER AYRI, TANITIM AYRI (Sercan, 27 Aralık 2026): ünlünün bir sözü ya da gelişmesi kendi haberidir, başlığı "kimdir" kalıbıyla kurulmaz; haberde adı geçen yer, varsa kim kimdir yazısına bağlanır. Örnek: 2026-12-27-sevket-coruh-asgari-ucret.
 
 ## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
 Dizi rehberi, bölüm özeti, fragman ve yeni bölüm haberi YAZILMAZ. Sırayla her ülkeden bir film; aynı ülke üst üste gelmez:

@@ -2,7 +2,7 @@
 """Haber dosyasını denetler ve liste.json'a ekler: python3 ekle.py ID [ID...]"""
 import json, re, sys, pathlib
 K = pathlib.Path(__file__).parent
-KAT = "gundem politika ekonomi dunya spor magazin teknoloji saglik yasam egitim kultur-sanat otomotiv yerel".split()
+KAT = "gundem politika ekonomi dunya spor magazin teknoloji saglik yasam egitim kultur-sanat otomotiv yerel kim-kimdir".split()
 def denetle(i):
     h = []
     if not re.fullmatch(r"\d{4}-\d\d-\d\d-[a-z0-9-]{3,100}", i): h.append("ID biçimi yanlış")
