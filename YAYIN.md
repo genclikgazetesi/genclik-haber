@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 27 Aralık Pazar (6 haber)
+## 27 Aralık Pazar (7 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.00 | ⏳ Susuz Yaz: Suyu tarlasına kapatan adamın hikâyesi |
 | 10.40 | ⏳ Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı? |
 | 10.05 | [Şevket Çoruh kimdir? Kavuğun sahibi ve asgari ücret sözleri](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
 | 10.00 | [Özel güvenlik sınavı bugün: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
