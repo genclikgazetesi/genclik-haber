@@ -19,7 +19,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 18.24 | [Özel hastanede doğum ücretine iade: 46 bin lira geri ödenecek](https://www.genclikgazetesi.com/ozel-hastane-dogum-ucreti-iadesi-46-bin-lira-hakem-heyeti/) |
 | 18.00 | [28 Aralık Pazartesi okullar tatil mi? Kar beklenen illerde son durum](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
-| 15.00 | [Galatasaray-Fenerbahçe kadın basketbol finali olaylarla iki kez durdu](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
+| 15.00 | [Galatasaray-Fenerbahçe finali ertelendi: Yarın 18.00, seyircisiz](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
 | 14.00 | [Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
 | 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
