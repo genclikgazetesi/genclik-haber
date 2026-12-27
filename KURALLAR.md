@@ -275,7 +275,7 @@ Rekor, sayı ya da birkaç gün içinde değişecek bilgi içeren dosya ve rehbe
 ## Kitap dosyası (Sercan, 24 Aralık 2026)
 - Kitap ve film yazılarında arka kapak tanıtımının ötesinde olay açıklanmaz, son ima edilmez; fragman sürprizi bozuyorsa konmaz. Yapı: girizgâh, yazarın hayatı (kronolojik), kitabın doğuşu, tanıtımda yazan kadar konu, satış ve okur rakamları, ödüller, neden sattığı, türün insanda neye seslendiği (araştırmayla), eleştiriler, kime uygun olduğu. Örnek: 2026-12-24-dosya-project-hail-mary.
 
-- Sercan 24 Aralık 2026'da elektrik haberini (sayaç, 3.000 kWh sınırı) istemedi: yeniden yazılmaz, geri getirilmez; o sormadıkça elektrik sayacı/tarifesi haberi girilmez.
+- Sercan 24 Aralık 2026'da elektrik haberini (sayaç, 3.000 kWh sınırı) istemedi: yeniden yazılmaz, geri getirilmez; o sormadıkça elektrik sayacı/tarifesi haberi girilmez. 27 Aralık'ta kendisi isteyince yeni haber girildi (2026-12-27-elektrik-820-lira-siniri); gelişme olursa yalnız O güncellenir, eskisi gizli kalır.
 - Kavram dosyası örneği (akademik, dünya ve Türkiye verisi, eleştiriler, çözüm): 2026-12-24-dosya-prekarya.
 - Konusu yakın iki haberin kapağı aynı türden olmaz (ikisi de kurye, ikisi de para gibi); yakın aralıkla giren haberlerde farklı sahne seçilir (Sercan, 24 Aralık 2026).
 
