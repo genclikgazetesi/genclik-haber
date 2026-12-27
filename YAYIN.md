@@ -7,8 +7,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 21.30 | ⏳ 2027 aidat zammı en çok ne kadar olabilir? Yüzde 27,83 kuralı |
-| 21.05 | ⏳ Turabi Çamkıran kimdir? İki kez Survivor şampiyonu |
-| 21.05 | ⏳ Ogeday Girişken kimdir? Kürekten Survivor kupasına |
+| 21.05 | [Turabi Çamkıran kimdir? İki kez Survivor şampiyonu](https://www.genclikgazetesi.com/turabi-camkiran-kimdir-survivor-sampiyonluklari-kariyeri/) |
+| 21.05 | [Ogeday Girişken kimdir? Kürekten Survivor kupasına](https://www.genclikgazetesi.com/ogeday-girisken-kimdir-kurek-survivor-dizileri/) |
 | 21.00 | [Mert Hakan Yandaş Fenerbahçe’den ayrıldı: Sözleşmesi feshedildi](https://www.genclikgazetesi.com/mert-hakan-yandas-fenerbahceden-ayrildi/) |
 | 20.57 | [Survivor 2027 kadrosu ve yeni formatı: Takımlarda kimler var?](https://www.genclikgazetesi.com/survivor-2027-kadrosu-takimlar-yeni-format-ne-zaman/) |
 | 20.57 | [Acun Ilıcalı kimdir? Spor muhabirliğinden Premier Lig’e](https://www.genclikgazetesi.com/acun-ilicali-kimdir-hayati-kariyeri-hull-city/) |
