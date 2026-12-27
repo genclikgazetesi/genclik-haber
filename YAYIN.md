@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 15.06 | ⏳ Dostoyevski kimdir? İdam meydanından dünya edebiyatına |
-| 15.00 | ⏳ Galatasaray-Fenerbahçe kadın basketbol finali saat kaçta, nerede? |
+| 15.00 | [Galatasaray-Fenerbahçe kadın basketbol finali saat kaçta, nerede?](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
 | 14.00 | [Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
 | 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
