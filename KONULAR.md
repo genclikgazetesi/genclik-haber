@@ -2,13 +2,17 @@
 
 Google Türkiye 2026 listesinden. Yazılmış olanı (haberler/ klasöründe) atla, yukarıdan aşağı ilerle.
 
-## Kim kimdir: günde EN ÇOK 1 kişi, yalnız bu listeden (Sercan, 27 Aralık 2026: "Paylaştığımız filmlerde yer alan yönetmen ve başrol oyuncuları için de ayrı sayfalar olsun"; futbolcu yok)
+## Kim kimdir: FİLMLE AYNI ANDA (Sercan, 27 Aralık 2026: "Yeni filmle birlikte aynı anda başrolü, yönetmeni, senaristi, senin belirlediğin kişilerin de sayfalarını oluştur ki incelemeye bakanlar gezerken kim kimdir sayfasına da geçsin")
+- Her yeni kült filmle birlikte o filmin KİŞİLERİ de yazılır: önce yönetmen ve başrol, sonra senarist ya da uyarlanan eserin yazarı, varsa filmi film yapan başka biri (görüntü yönetmeni, besteci). Film başına 2-4 kişi. Yönetmen ile senarist aynı kişiyse tek yazı.
+- Hakkında en az 600 kelimelik, iki kaynaktan doğrulanmış bilgi bulunmayan kişi YAZILMAZ, sayı doldurulmaz. Yazılar aynı kalıptan çıkmış gibi olmaz: girizgâh, ara başlıklar ve sıra kişiye göre değişir; film yazısındaki cümleler tekrarlanmaz.
+- `tarih`: kişiler 12.50, film 13.00. Böylece film açıldığında bağlantıların hepsi çalışır. Hepsi aynı commit'te gönderilir.
+- Film yazısında her kişinin adının geçtiği İLK yer ve künye tablosundaki adı kendi yazısına bağlanır; kişi yazısından da filme ve filmin öbür kişilerinden en az birine bağlantı verilir. Daha önce yazılmış kişi yeniden yazılmaz, eski yazısına bağlanır.
+- ESKİ FİLMLERDEN KALANLAR: aşağıdaki sıradan günde 1 kişi, 17.00'de; o gün filmin kişileri 4 ise atlanır. Yalnız 10.18 film görevi yazar, 16.18 dosya görevi bu listeden isim YAZMAZ.
 Sıradaki isimler: Metin Erksan (Susuz Yaz); Henry Fonda (12 Kızgın Adam); Sidney Lumet (12 Kızgın Adam); Vittorio De Sica (Bisiklet Hırsızları); Abbas Kiyarüstemi (Kirazın Tadı); Yasujiro Ozu (Tokyo Hikâyesi); Setsuko Hara (Tokyo Hikâyesi)
 YAZILANLAR: Hülya Koçyiğit (hulya-kocyigit-kimdir-hayati-filmleri-odulleri), Şevket Çoruh (sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri), Kadir İnanır, İlber Ortaylı, Cahit Arf
-- 10.18 çalışması kült filmden sonra listenin BAŞINDAKİ kişiyi yazar, `tarih` 17.00. Yazılanı YAZILANLAR'a slug'ıyla taşır. Liste boşsa kişi yazısı yazılmaz.
-- Yeni bir kült film yayınlanınca yönetmeni ve en çok iki başrolü listenin sonuna eklenir; hakkında 600 kelimelik doğrulanmış bilgi olmayan kişi eklenmez. Bunun dışındaki ünlülerde ismi Sercan seçer. Futbolcu, teknik direktör, kulüp yöneticisi yazılmaz.
+- Yazılan kişi, YAZILANLAR satırına slug'ıyla eklenir (sıradaysa oradan silinir). Kült film kişileri dışındaki ünlülerde ismi Sercan seçer. Futbolcu, teknik direktör, kulüp yöneticisi yazılmaz.
 - Biçim: `kategori` "kultur-sanat", etiketlerin İLKİ "Kimdir" (site yazıyı Kim Kimdir bölümüne kendisi koyar). Başlık "Ad Soyad kimdir? ..." Örnek: 2026-12-27-hulya-kocyigit-kimdir.
-- KARŞILIKLI BAĞLANTI: kişi yazısından filme bağlantı verilir. Kişi yazısı YAYINDA olunca film yazısında adının geçtiği ilk yere bağlantı konur (aynı ID ile güncelle). Yazısı olmayan isme bağlantı konmaz.
+- Eski filmin kişisi yazılınca, o film yazısı aynı ID ile güncellenip adın geçtiği ilk yere bağlantı konur. Yazısı olmayan isme bağlantı konmaz.
 - HABER AYRI, TANITIM AYRI (Sercan, 27 Aralık 2026): ünlünün bir sözü ya da gelişmesi kendi haberidir, başlığı "kimdir" kalıbıyla kurulmaz; haberde adı geçen yer, varsa kim kimdir yazısına bağlanır. Örnek: 2026-12-27-sevket-coruh-asgari-ucret.
 
 ## Kült sinema (dizi rehberinin YERİNE; Sercan, 23 Aralık 2026: "Dizi önerisi sitenin klaslığını bozuyor, dünya sinemasının kült filmlerine yer verelim")
