@@ -155,7 +155,6 @@
 {"id": "2026-12-26-pasaport-cikis-harci-2027", "surum": 1},
 {"id": "2026-12-26-elazig-ogretmen-silah-iddiasi", "surum": 3},
 {"id": "2026-12-26-sahte-icki-metil-alkol", "surum": 2},
-{"id": "2026-12-26-dosya-abd-kuba", "surum": 1},
 {"id": "2026-12-27-van-muradiye-okullar-tatil-uzadi", "surum": 1},
 {"id": "2026-12-27-yilbasi-sofrasi-maliyeti", "surum": 1},
 {"id": "2026-12-27-ozel-guvenlik-sinavi-124-donem", "surum": 1},
@@ -214,5 +213,7 @@
 {"id": "2026-12-25-dosya-ahlak-mahremiyet", "surum": 2},
 {"id": "2026-12-28-kiyi-emniyeti-96-isci", "surum": 2},
 {"id": "2026-12-28-avm-cuma-namazi-genelgesi", "surum": 2},
-{"id": "2026-12-28-piyasa-sabah", "surum": 2}
+{"id": "2026-12-28-piyasa-sabah", "surum": 2},
+{"id": "2026-12-26-dosya-abd-kuba", "surum": 2},
+{"id": "2026-12-28-abd-kubaya-saldirdi", "surum": 1}
 ]
