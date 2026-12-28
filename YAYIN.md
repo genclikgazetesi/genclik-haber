@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 08.30 | ⏳ Datça açıklarında deprem: Gece 5,0 ve 4,8’lik üç sarsıntı |
+| 08.30 | [Datça açıklarında deprem: Gece 5,0 ve 4,8’lik üç sarsıntı](https://www.genclikgazetesi.com/datca-aciklarinda-deprem-ege-denizi-28-aralik/) |
 | 07.40 | [2027 trafik cezaları: Kırmızı ışık, hız ve telefon kaç lira olacak?](https://www.genclikgazetesi.com/2027-trafik-cezalari-kirmizi-isik-hiz-telefon-kac-tl/) |
 | 07.01 | [Kademeli emeklilik teklifi Meclis’te: 1999-2008 için yaş tablosu](https://www.genclikgazetesi.com/kademeli-emeklilik-teklifi-1999-2008-yas-prim-tablosu/) |
 
