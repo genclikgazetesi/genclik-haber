@@ -2,12 +2,17 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 28 Aralık Pazartesi (7 haber)
+## 28 Aralık Pazartesi (12 haber)
 
 | Saat | Haber |
 |---|---|
-| 10.30 | ⏳ ABD Küba’ya saldırdı: Trump, Havana Limanı’nın vurulduğunu açıkladı |
-| 10.30 | ⏳ AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza |
+| 13.00 | ⏳ Yedinci Mühür: Ölüm’le satranç oynayan şövalye |
+| 12.50 | ⏳ Max von Sydow kimdir? Hayatı, filmleri ve rolleri |
+| 12.50 | ⏳ Ingmar Bergman kimdir? Hayatı, filmleri ve tiyatrosu |
+| 12.50 | ⏳ Gunnar Björnstrand kimdir? Bergman’ın alaycı silahtarı |
+| 12.50 | ⏳ Bibi Andersson kimdir? Hayatı, filmleri ve ödülleri |
+| 10.30 | [ABD Küba’ya saldırdı: Trump, Havana Limanı’nın vurulduğunu açıkladı](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
+| 10.30 | [AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza](https://www.genclikgazetesi.com/avm-cuma-namazi-genelgesi-ticaret-bakanligi-ceza/) |
 | 10.00 | [Kıyı Emniyeti 96 işçi alıyor: 48 kadroda KPSS şartı aranmıyor](https://www.genclikgazetesi.com/kiyi-emniyeti-96-isci-alimi-2026-basvuru-sartlari/) |
 | 09.40 | [Altın, gümüş, dolar ve euro kaç TL? 28 Aralık 2026 fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-28-aralik-2026/) |
 | 08.30 | [Datça açıklarında deprem: Gece 5,0 ve 4,8’lik üç sarsıntı](https://www.genclikgazetesi.com/datca-aciklarinda-deprem-ege-denizi-28-aralik/) |
