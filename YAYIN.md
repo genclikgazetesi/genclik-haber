@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 28 Aralık Pazartesi (21 haber)
+## 28 Aralık Pazartesi (23 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.30 | ⏳ 50 cc motosiklete trafik sigortası 1 Ocak’ta zorunlu oluyor |
+| 21.00 | ⏳ Süper Lig 17. hafta programı değişti: Dört maçın yeni günü ve saati |
 | 20.56 | ⏳ Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü |
 | 18.40 | [İŞKUR Gençlik Programı 2027 ücreti: Günlük 1.790, ayda 25.060 lira](https://www.genclikgazetesi.com/iskur-genclik-programi-2027-ucreti-gunluk-aylik/) |
 | 18.00 | [KPSS 2026/2 yerleştirme sonuçları açıklandı: En düşük kaç puan aldı?](https://www.genclikgazetesi.com/kpss-2026-2-yerlestirme-sonuclari-taban-puanlar/) |
@@ -45,7 +47,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 18.24 | [Özel hastanede doğum ücretine iade: 46 bin lira geri ödenecek](https://www.genclikgazetesi.com/ozel-hastane-dogum-ucreti-iadesi-46-bin-lira-hakem-heyeti/) |
 | 18.00 | [28 Aralık’ta okullar tatil mi? Konya, Isparta ve Van’daki kararlar](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
-| 15.00 | [Galatasaray-Fenerbahçe finali 28 Aralık 18.00’de, seyircisiz](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
+| 15.00 | [Kadınlar Türkiye Kupası Galatasaray’ın: Fenerbahçe’yi 55-51 yendi](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
 | 14.00 | [Muradiye’de 1.499 bina ağır hasarlı: Depremzede ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
 | 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
