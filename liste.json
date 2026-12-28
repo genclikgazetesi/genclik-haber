@@ -215,7 +215,6 @@
 {"id": "2026-12-28-deprem-konutu-pesin-odeme", "surum": 2},
 {"id": "2026-12-27-ozel-guvenlik-sinavi-124-donem", "surum": 2},
 {"id": "2026-12-26-dunya-satranc-sampiyonasi-istanbul", "surum": 3},
-{"id": "2026-12-27-kadin-basketbol-kupa-finali", "surum": 4},
 {"id": "2026-12-28-albert-camus-kimdir", "surum": 2},
 {"id": "2026-12-28-kitap-yabanci", "surum": 2},
 {"id": "2026-12-28-turkseker-259-isci", "surum": 2},
@@ -229,5 +228,7 @@
 {"id": "2026-12-28-esenyurt-bina-e5-coktu", "surum": 2},
 {"id": "2026-12-27-muradiye-afet-bolgesi", "surum": 2},
 {"id": "2026-12-27-van-muradiye-okullar-tatil-uzadi", "surum": 2},
-{"id": "2026-12-28-kirsehir-mucur-kaza", "surum": 1}
+{"id": "2026-12-28-kirsehir-mucur-kaza", "surum": 1},
+{"id": "2026-12-27-kadin-basketbol-kupa-finali", "surum": 5},
+{"id": "2026-12-28-super-lig-17-hafta-programi", "surum": 1}
 ]
