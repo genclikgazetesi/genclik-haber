@@ -7,14 +7,14 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 15.00 | ⏳ Deprem konutları peşin ödeme süresi uzatıldı mı? Son gün 31 Aralık |
-| 14.03 | ⏳ Türkşeker 259 işçi alıyor: Başvuru başladı, son gün 4 Ocak |
+| 14.03 | [Türkşeker 259 işçi alıyor: Başvuru başladı, son gün 4 Ocak](https://www.genclikgazetesi.com/turkseker-259-isci-alimi-basvuru-sartlari-kontenjan/) |
 | 13.00 | [Yedinci Mühür: Ölüm’le satranç oynayan şövalye](https://www.genclikgazetesi.com/yedinci-muhur-ingmar-bergman-film-incelemesi/) |
 | 12.50 | [Max von Sydow kimdir? Hayatı, filmleri ve rolleri](https://www.genclikgazetesi.com/max-von-sydow-kimdir-hayati-filmleri-rolleri/) |
 | 12.50 | [Ingmar Bergman kimdir? Hayatı, filmleri ve tiyatrosu](https://www.genclikgazetesi.com/ingmar-bergman-kimdir-hayati-filmleri-tiyatrosu/) |
 | 12.50 | [Gunnar Björnstrand kimdir? Bergman’ın alaycı silahtarı](https://www.genclikgazetesi.com/gunnar-bjornstrand-kimdir-hayati-bergman-filmleri/) |
 | 12.50 | [Bibi Andersson kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/bibi-andersson-kimdir-hayati-filmleri-odulleri/) |
 | 11.42 | [Trump’ın Küba görüntüleri: Fotoğraflarda ne var, ne doğrulandı?](https://www.genclikgazetesi.com/trump-kuba-dron-goruntuleri-havana-tersane-fotograflar/) |
-| 10.30 | [ABD Küba’ya saldırdı: Havana’da depolar vuruldu, Washington ne diyor?](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
+| 10.30 | [ABD’nin Küba saldırısı: Havana yanıt verdi, Trump 32 bomba dedi](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
 | 10.30 | [AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza](https://www.genclikgazetesi.com/avm-cuma-namazi-genelgesi-ticaret-bakanligi-ceza/) |
 | 10.00 | [Kıyı Emniyeti 96 işçi alıyor: 48 kadroda KPSS şartı aranmıyor](https://www.genclikgazetesi.com/kiyi-emniyeti-96-isci-alimi-2026-basvuru-sartlari/) |
 | 09.40 | [Altın, gümüş, dolar ve euro kaç TL? 28 Aralık 2026 fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-28-aralik-2026/) |
