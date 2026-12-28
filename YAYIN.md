@@ -41,7 +41,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 18.24 | [Özel hastanede doğum ücretine iade: 46 bin lira geri ödenecek](https://www.genclikgazetesi.com/ozel-hastane-dogum-ucreti-iadesi-46-bin-lira-hakem-heyeti/) |
 | 18.00 | [28 Aralık’ta okullar tatil mi? Konya, Isparta ve Van’daki kararlar](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
-| 15.00 | [Galatasaray-Fenerbahçe finali ertelendi: Yarın 18.00, seyircisiz](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
+| 15.00 | [Galatasaray-Fenerbahçe finali 28 Aralık 18.00’de, seyircisiz](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
 | 14.00 | [Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
 | 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
@@ -59,7 +59,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.51 | [Dosya: Cahit Arf kimdir? 10 liradaki formülün hikâyesi](https://www.genclikgazetesi.com/cahit-arf-kimdir-10-lira-arf-degismezi-dosyasi/) |
 | 10.40 | [Emekli promosyonu için 31 Aralık: Şimdi mi geçmeli, ocakta mı?](https://www.genclikgazetesi.com/emekli-promosyonu-31-aralik-bankalar-ocak-2027/) |
 | 10.05 | [Şevket Çoruh kimdir? Hayatı, filmleri ve kavuğun hikâyesi](https://www.genclikgazetesi.com/sevket-coruh-kimdir-kavuk-asgari-ucret-sozleri/) |
-| 10.00 | [Özel güvenlik sınavı bugün: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
+| 10.00 | [Özel güvenlik sınavı: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
 | 08.28 | [Pendik’te patlama: Valilik 2 yaralı açıkladı, soruşturma başladı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
 | 06.59 | [Van Muradiye’de okullar 1 Ocak’a kadar tatil: Kararın ayrıntıları](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
