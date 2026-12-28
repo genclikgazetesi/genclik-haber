@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 28 Aralık Pazartesi (24 haber)
+## 28 Aralık Pazartesi (25 haber)
 
 | Saat | Haber |
 |---|---|
-| 23.24 | ⏳ Hakkari ve Yüksekova’da okullar 29 Aralık Salı günü tatil |
+| 23.44 | ⏳ Menderes Samancılar’dan ‘Türkiye sineması’ sorusuna tepki |
+| 23.24 | [Hakkari ve Yüksekova’da okullar 29 Aralık Salı günü tatil](https://www.genclikgazetesi.com/hakkari-yuksekova-okullar-tatil-29-aralik-kar/) |
 | 21.30 | [50 cc motosiklete trafik sigortası 1 Ocak’ta zorunlu oluyor](https://www.genclikgazetesi.com/50-cc-motosiklet-moped-trafik-sigortasi-zorunlu-1-ocak-2027/) |
 | 21.00 | [Süper Lig 17. hafta programı değişti: Dört maçın yeni günü ve saati](https://www.genclikgazetesi.com/super-lig-17-hafta-programi-degisti-turkiye-kupasi-mac-saatleri/) |
 | 20.56 | [Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü](https://www.genclikgazetesi.com/kirsehir-mucur-kaza-tir-otomobil-4-can-kaybi/) |
