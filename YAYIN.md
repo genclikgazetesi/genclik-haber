@@ -6,9 +6,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.30 | ⏳ 50 cc motosiklete trafik sigortası 1 Ocak’ta zorunlu oluyor |
-| 21.00 | ⏳ Süper Lig 17. hafta programı değişti: Dört maçın yeni günü ve saati |
-| 20.56 | ⏳ Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü |
+| 21.30 | [50 cc motosiklete trafik sigortası 1 Ocak’ta zorunlu oluyor](https://www.genclikgazetesi.com/50-cc-motosiklet-moped-trafik-sigortasi-zorunlu-1-ocak-2027/) |
+| 21.00 | [Süper Lig 17. hafta programı değişti: Dört maçın yeni günü ve saati](https://www.genclikgazetesi.com/super-lig-17-hafta-programi-degisti-turkiye-kupasi-mac-saatleri/) |
+| 20.56 | [Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü](https://www.genclikgazetesi.com/kirsehir-mucur-kaza-tir-otomobil-4-can-kaybi/) |
 | 18.40 | [İŞKUR Gençlik Programı 2027 ücreti: Günlük 1.790, ayda 25.060 lira](https://www.genclikgazetesi.com/iskur-genclik-programi-2027-ucreti-gunluk-aylik/) |
 | 18.00 | [KPSS 2026/2 yerleştirme sonuçları açıklandı: En düşük kaç puan aldı?](https://www.genclikgazetesi.com/kpss-2026-2-yerlestirme-sonuclari-taban-puanlar/) |
 | 17.24 | [Esenyurt’ta E-5’e devrilen bina: Firmadan hesap hatası sözü](https://www.genclikgazetesi.com/esenyurt-yikilan-bina-e5-karayoluna-devrildi/) |
