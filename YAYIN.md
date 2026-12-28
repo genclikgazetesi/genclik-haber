@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 13.00 | ⏳ Yedinci Mühür: Ölüm’le satranç oynayan şövalye |
+| 13.00 | [Yedinci Mühür: Ölüm’le satranç oynayan şövalye](https://www.genclikgazetesi.com/yedinci-muhur-ingmar-bergman-film-incelemesi/) |
 | 12.50 | [Max von Sydow kimdir? Hayatı, filmleri ve rolleri](https://www.genclikgazetesi.com/max-von-sydow-kimdir-hayati-filmleri-rolleri/) |
 | 12.50 | [Ingmar Bergman kimdir? Hayatı, filmleri ve tiyatrosu](https://www.genclikgazetesi.com/ingmar-bergman-kimdir-hayati-filmleri-tiyatrosu/) |
 | 12.50 | [Gunnar Björnstrand kimdir? Bergman’ın alaycı silahtarı](https://www.genclikgazetesi.com/gunnar-bjornstrand-kimdir-hayati-bergman-filmleri/) |
