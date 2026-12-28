@@ -19,7 +19,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | [Gunnar Björnstrand kimdir? Bergman’ın alaycı silahtarı](https://www.genclikgazetesi.com/gunnar-bjornstrand-kimdir-hayati-bergman-filmleri/) |
 | 12.50 | [Bibi Andersson kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/bibi-andersson-kimdir-hayati-filmleri-odulleri/) |
 | 11.42 | [Trump’ın Küba görüntüleri: Fotoğraflarda ne var, ne doğrulandı?](https://www.genclikgazetesi.com/trump-kuba-dron-goruntuleri-havana-tersane-fotograflar/) |
-| 10.30 | [ABD’nin Küba saldırısı: Bir yaralı, AK Parti’den ilk tepki](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
+| 10.30 | [Küba, saldırının ardından ABD ile diplomatik ilişkilerini kesti](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
 | 10.30 | [AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza](https://www.genclikgazetesi.com/avm-cuma-namazi-genelgesi-ticaret-bakanligi-ceza/) |
 | 10.00 | [Kıyı Emniyeti 96 işçi alıyor: 48 kadroda KPSS şartı aranmıyor](https://www.genclikgazetesi.com/kiyi-emniyeti-96-isci-alimi-2026-basvuru-sartlari/) |
 | 09.40 | [Altın, gümüş, dolar ve euro kaç TL? 28 Aralık 2026 fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-28-aralik-2026/) |
