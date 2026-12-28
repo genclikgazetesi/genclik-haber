@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 15.00 | ⏳ Deprem konutları peşin ödeme süresi uzatıldı mı? Son gün 31 Aralık |
+| 15.00 | [Deprem konutları peşin ödeme süresi uzatıldı mı? Son gün 31 Aralık](https://www.genclikgazetesi.com/deprem-konutlari-pesin-odeme-suresi-uzatildi-mi-31-aralik/) |
 | 14.45 | [Yabancı: Albert Camus’nün yalan söylemeyen kahramanı](https://www.genclikgazetesi.com/yabanci-albert-camus-kitap-incelemesi/) |
 | 14.35 | [Albert Camus kimdir? Cezayir’in yoksul semtinden Nobel’e](https://www.genclikgazetesi.com/albert-camus-kimdir-hayati-eserleri-nobel/) |
 | 14.03 | [Türkşeker 259 işçi alıyor: Başvuru başladı, son gün 4 Ocak](https://www.genclikgazetesi.com/turkseker-259-isci-alimi-basvuru-sartlari-kontenjan/) |
