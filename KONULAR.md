@@ -37,7 +37,8 @@ Bir depo benzin asgari ücretin kaçta kaçıydı, 2002'den bugüne; Düğün 20
 - Doğrulanmış kamusal bilgi: doğum, eğitim, kariyer, eserler, ödüller, güncel durum. Kısa bilgi tablosu ve kariyer çizelgesi olsun.
 - Söylenti, aşk hayatı dedikodusu, servet tahmini, sağlık bilgisi, ev adresi, çocukların adı yazılmaz. Ölüm nedeni yalnızca aile ya da resmî açıklama varsa bir cümleyle; intihar ya da şüpheli ölümde neden yazılmaz.
 - Hakkında dava, suçlama ya da soruşturma bulunan kişide bu konuya girilecekse `onay: true`. Siyasetçilerde övgü ve yergi yok; tarafsız biyografi doğrudan yayınlanır.
-- Kişinin fotoğrafı kullanılmaz. Bunun yerine okur kişiyi VİDEODA görür: her kişi yazısında ilk paragraftan sonra resmî kanaldan bir video zorunlu olarak aranır (KURALLAR.md, Haberde video). Öncelik: kulübü, plak şirketi, dizi ya da film yapımcısı, TRT Arşiv, TRT 2, 32.Gün, AA. Başlığı kişinin adıyla başlasın.
+- KAPAKTA İLK ÖNCELİK KİŞİNİN KENDİ TELİFSİZ FOTOĞRAFI (Sercan, 28 Aralık 2026): Her kişi için Commons'ta adıyla en az 2 arama yapılır (ad + File, ad + yıl/Anefo/festival), lisansı sayfasından okunur. Çalışma fotoğrafı kendisi koymaz: Commons bağlantısını, lisansını ve boyutunu son mesajda "Kapak adayı" diye verir, Sercan gönderince `yerel` ile konur; o zamana kadar mesleği anlatan görsel durur. Bulunamayan kişi son mesajda açıkça söylenir.
+- Okur kişiyi VİDEODA da görür: her kişi yazısında ilk paragraftan sonra resmî kanaldan bir video zorunlu olarak aranır (KURALLAR.md, Haberde video). Öncelik: kulübü, plak şirketi, dizi ya da film yapımcısı, TRT Arşiv, TRT 2, 32.Gün, AA. Başlığı kişinin adıyla başlasın.
 - Kapak görseli ilk bakışta mesleğini anlatmalı: tarihçi için eski kitaplar, futbolcu için kulübünün stadyumu ya da sahası, müzisyen için sahne ve enstrüman, oyuncu için film seti ya da kamera, siyasetçi için görev yaptığı bina. Açıklaması uzun uzun anlatılmadan bağı anlaşılmayan yer fotoğrafı (saray, şehir manzarası) seçme.
 
 ## Kült sinema kuralları
