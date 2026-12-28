@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 18.40 | ⏳ İŞKUR Gençlik Programı 2027 ücreti: Günlük 1.790, ayda 25.060 lira |
-| 18.00 | ⏳ KPSS 2026/2 yerleştirme sonuçları açıklandı: En düşük kaç puan aldı? |
+| 18.40 | [İŞKUR Gençlik Programı 2027 ücreti: Günlük 1.790, ayda 25.060 lira](https://www.genclikgazetesi.com/iskur-genclik-programi-2027-ucreti-gunluk-aylik/) |
+| 18.00 | [KPSS 2026/2 yerleştirme sonuçları açıklandı: En düşük kaç puan aldı?](https://www.genclikgazetesi.com/kpss-2026-2-yerlestirme-sonuclari-taban-puanlar/) |
 | 17.24 | [Esenyurt’ta yıkılan bina E-5’e devrildi: Can kaybı yok](https://www.genclikgazetesi.com/esenyurt-yikilan-bina-e5-karayoluna-devrildi/) |
 | 15.00 | [Deprem konutları peşin ödeme süresi uzatıldı mı? Son gün 31 Aralık](https://www.genclikgazetesi.com/deprem-konutlari-pesin-odeme-suresi-uzatildi-mi-31-aralik/) |
 | 14.45 | [Yabancı: Albert Camus’nün yalan söylemeyen kahramanı](https://www.genclikgazetesi.com/yabanci-albert-camus-kitap-incelemesi/) |
