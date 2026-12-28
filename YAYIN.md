@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 28 Aralık Pazartesi (6 haber)
+## 28 Aralık Pazartesi (7 haber)
 
 | Saat | Haber |
 |---|---|
+| 10.30 | ⏳ ABD Küba’ya saldırdı: Trump, Havana Limanı’nın vurulduğunu açıkladı |
 | 10.30 | ⏳ AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza |
 | 10.00 | [Kıyı Emniyeti 96 işçi alıyor: 48 kadroda KPSS şartı aranmıyor](https://www.genclikgazetesi.com/kiyi-emniyeti-96-isci-alimi-2026-basvuru-sartlari/) |
 | 09.40 | [Altın, gümüş, dolar ve euro kaç TL? 28 Aralık 2026 fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-28-aralik-2026/) |
