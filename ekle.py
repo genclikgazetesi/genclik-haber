@@ -40,7 +40,11 @@ def denetle(i):
         o, kisa, uzun = sum(c) / len(c), sum(v < 9 for v in c) / len(c), sum(v > 19 for v in c) / len(c)
         if o < 14.5 or kisa > .17 or uzun < .15:
             h.append(f"üslup: ortalama cümle {o:.1f} kelime (en az 14,5), kısa cümle %{kisa*100:.0f} (en çok 17), uzun cümle %{uzun*100:.0f} (en az 15); cümleleri bağlayarak yeniden yaz")
-    if re.search(r"<(script|iframe|img|style)\b", a["icerik"], re.I): h.append("izin verilmeyen etiket")
+    ham = a["icerik"]
+    for f in re.findall(r'<img src="https://raw\.githubusercontent\.com/genclikgazetesi/genclik-haber/main/gorseller/([a-z0-9-]+\.jpg)" alt="[^"<>]{10,}" width="\d+" height="\d+" />', ham):
+        if not (K / "gorseller" / f).is_file(): h.append(f"yazı içi fotoğraf gorseller/ klasöründe yok: {f}")
+    ham = re.sub(r'<img src="https://raw\.githubusercontent\.com/genclikgazetesi/genclik-haber/main/gorseller/[a-z0-9-]+\.jpg" alt="[^"<>]{10,}" width="\d+" height="\d+" />', "", ham)
+    if re.search(r"<(script|iframe|img|style)\b", ham, re.I): h.append("izin verilmeyen etiket (yazı içi fotoğraf yalnız gorseller/ klasöründen)")
     ic = re.findall(r'<a href="https://www\.genclikgazetesi\.com/[a-z0-9-]{5,90}/">', a["icerik"])
     if len(ic) != len(re.findall(r"<a\b", a["icerik"], re.I)): h.append("yalnızca sitedeki haberlere bağlantı verilebilir")
     sinir = 10 if {"Kült sinema", "Kimdir"} & set(a.get("etiketler") or []) else 4
