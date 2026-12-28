@@ -17,7 +17,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 19.24 | [Celâl Şengör kimdir? Hayatı, çalışmaları ve kitapları](https://www.genclikgazetesi.com/celal-sengor-kimdir-hayati-calismalari-kitaplari/) |
 | 18.40 | [IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark](https://www.genclikgazetesi.com/imei-kayit-ucreti-2027-yurt-disi-telefon-31-aralik/) |
 | 18.24 | [Özel hastanede doğum ücretine iade: 46 bin lira geri ödenecek](https://www.genclikgazetesi.com/ozel-hastane-dogum-ucreti-iadesi-46-bin-lira-hakem-heyeti/) |
-| 18.00 | [28 Aralık Pazartesi okullar tatil mi? Kar beklenen illerde son durum](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
+| 18.00 | [28 Aralık’ta okullar tatil mi? Konya, Isparta ve Van’daki kararlar](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
 | 15.00 | [Galatasaray-Fenerbahçe finali ertelendi: Yarın 18.00, seyircisiz](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
@@ -91,7 +91,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.29 | [Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli](https://www.genclikgazetesi.com/genclik-ahlak-mahremiyet-kolay-para-dosyasi/) |
 | 09.47 | [Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya](https://www.genclikgazetesi.com/yapay-zeka-dosyasi-isler-riskler-tarihi-gelecegi/) |
 | 09.40 | [Türkiye Kupası son 16 eşleşmeleri belli oldu: Kim kiminle oynayacak?](https://www.genclikgazetesi.com/turkiye-kupasi-son-16-kura-cekimi-torbalar-rakipler/) |
-| 09.00 | [Yarıyıl tatili ertelenecek mi? 15 günlük talebin takvim hesabı](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
+| 09.00 | [Yarıyıl tatili ertelenecek mi? Bakan Tekin: Takvimde değişiklik yok](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
 | 09.00 | [Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor?](https://www.genclikgazetesi.com/dogru-cv-hazirlama-rehberi-ozgecmis-nasil-yazilir/) |
 | 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
 | 07.23 | [AFAD’da deprem ve müdahale genel müdürleri görevden alındı](https://www.genclikgazetesi.com/afad-gorevden-alma-orhan-tatar/) |
