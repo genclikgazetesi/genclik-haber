@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 28 Aralık Pazartesi (20 haber)
+## 28 Aralık Pazartesi (21 haber)
 
 | Saat | Haber |
 |---|---|
+| 20.56 | ⏳ Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü |
 | 18.40 | [İŞKUR Gençlik Programı 2027 ücreti: Günlük 1.790, ayda 25.060 lira](https://www.genclikgazetesi.com/iskur-genclik-programi-2027-ucreti-gunluk-aylik/) |
 | 18.00 | [KPSS 2026/2 yerleştirme sonuçları açıklandı: En düşük kaç puan aldı?](https://www.genclikgazetesi.com/kpss-2026-2-yerlestirme-sonuclari-taban-puanlar/) |
 | 17.24 | [Esenyurt’ta E-5’e devrilen bina: Firmadan hesap hatası sözü](https://www.genclikgazetesi.com/esenyurt-yikilan-bina-e5-karayoluna-devrildi/) |
