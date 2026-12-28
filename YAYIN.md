@@ -8,7 +8,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 |---|---|
 | 18.40 | [İŞKUR Gençlik Programı 2027 ücreti: Günlük 1.790, ayda 25.060 lira](https://www.genclikgazetesi.com/iskur-genclik-programi-2027-ucreti-gunluk-aylik/) |
 | 18.00 | [KPSS 2026/2 yerleştirme sonuçları açıklandı: En düşük kaç puan aldı?](https://www.genclikgazetesi.com/kpss-2026-2-yerlestirme-sonuclari-taban-puanlar/) |
-| 17.24 | [Esenyurt’ta yıkılan bina E-5’e devrildi: Can kaybı yok](https://www.genclikgazetesi.com/esenyurt-yikilan-bina-e5-karayoluna-devrildi/) |
+| 17.24 | [Esenyurt’ta E-5’e devrilen bina: Firmadan hesap hatası sözü](https://www.genclikgazetesi.com/esenyurt-yikilan-bina-e5-karayoluna-devrildi/) |
 | 15.00 | [Deprem konutları peşin ödeme süresi uzatıldı mı? Son gün 31 Aralık](https://www.genclikgazetesi.com/deprem-konutlari-pesin-odeme-suresi-uzatildi-mi-31-aralik/) |
 | 14.45 | [Yabancı: Albert Camus’nün yalan söylemeyen kahramanı](https://www.genclikgazetesi.com/yabanci-albert-camus-kitap-incelemesi/) |
 | 14.35 | [Albert Camus kimdir? Cezayir’in yoksul semtinden Nobel’e](https://www.genclikgazetesi.com/albert-camus-kimdir-hayati-eserleri-nobel/) |
@@ -19,7 +19,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | [Gunnar Björnstrand kimdir? Bergman’ın alaycı silahtarı](https://www.genclikgazetesi.com/gunnar-bjornstrand-kimdir-hayati-bergman-filmleri/) |
 | 12.50 | [Bibi Andersson kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/bibi-andersson-kimdir-hayati-filmleri-odulleri/) |
 | 11.42 | [Trump’ın Küba görüntüleri: Fotoğraflarda ne var, ne doğrulandı?](https://www.genclikgazetesi.com/trump-kuba-dron-goruntuleri-havana-tersane-fotograflar/) |
-| 10.30 | [Küba, saldırının ardından ABD ile diplomatik ilişkilerini kesti](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
+| 10.30 | [Küba ABD ile ilişkisini kesti, Ankara diyalog çağrısı yaptı](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
 | 10.30 | [AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza](https://www.genclikgazetesi.com/avm-cuma-namazi-genelgesi-ticaret-bakanligi-ceza/) |
 | 10.00 | [Kıyı Emniyeti 96 işçi alıyor: 48 kadroda KPSS şartı aranmıyor](https://www.genclikgazetesi.com/kiyi-emniyeti-96-isci-alimi-2026-basvuru-sartlari/) |
 | 09.40 | [Altın, gümüş, dolar ve euro kaç TL? 28 Aralık 2026 fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-28-aralik-2026/) |
@@ -46,7 +46,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
 | 15.00 | [Galatasaray-Fenerbahçe finali 28 Aralık 18.00’de, seyircisiz](https://www.genclikgazetesi.com/galatasaray-fenerbahce-kadin-basketbol-finali-saat-kacta-hangi-kanalda/) |
 | 14.45 | [Suç ve Ceza: Dostoyevski’nin cezayı zihinde başlatan romanı](https://www.genclikgazetesi.com/suc-ve-ceza-dostoyevski-kitap-incelemesi/) |
-| 14.00 | [Muradiye afet bölgesi ilan edildi: Depremzede şimdi ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
+| 14.00 | [Muradiye’de 1.499 bina ağır hasarlı: Depremzede ne yapmalı?](https://www.genclikgazetesi.com/muradiye-afet-bolgesi-ilan-edildi-hak-sahipligi/) |
 | 13.34 | [Erol Taş kimdir? Yeşilçam’ın kötü adamı, mahallenin kahvecisi](https://www.genclikgazetesi.com/erol-tas-kimdir-hayati-filmleri-odulleri/) |
 | 13.27 | [Emily Brontë kimdir? Tek romanla edebiyat tarihine geçti](https://www.genclikgazetesi.com/emily-bronte-kimdir-hayati-ugultulu-tepeler/) |
 | 13.25 | [Orhan Pamuk kimdir? Ressam olacaktı, Nobel’li romancı oldu](https://www.genclikgazetesi.com/orhan-pamuk-kimdir-hayati-romanlari-nobel/) |
