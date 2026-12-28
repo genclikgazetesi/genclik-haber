@@ -296,3 +296,9 @@ Okurun ilgi gösterdiği türler: cebini ve hakkını doğrudan ilgilendiren kar
 - KİM KİMDİR UZUNLUĞU (Sercan, 27 Aralık 2026): çok tanınan kişilerin yazısı 800-1.400 kelime olur (künye tablosu ya da dönüm noktaları tablosu, dönem dönem hayat, eserler/işler, tartışmalar, etkisi). Az tanınanlar 450-700 kelime kalabilir; doğrulanamayan bilgiyle uzatılmaz.
 - SEO: her haberde en az 1 site içi bağlantı (ilgili haber gerçekten varsa); başlıkta aranan ad başta; aynı başlık iki haberde kullanılmaz.
 - KULLANILMAZ: Ogeday Girişken'in Wikimedia'daki yeşil tişörtlü fotoğrafı (televizyon yayınından alınmış kare; yükleyenin verdiği lisans geçerli sayılmaz). Televizyon görüntüsü yerine kanalın resmî YouTube videosu gömülür.
+
+## Her sabah 09.30 piyasa haberi (Sercan'ın isteği, 28 Aralık 2026)
+- Her gün tek haber: altın, gümüş, platin, paladyum, dolar, euro, sterlin, frank aynı sayfada. Örnek: haberler/2026-12-28-piyasa-sabah.json. Ayrı görev yazar; diğer görevler aynı gün genel "altın/döviz bugün kaç TL" haberi yazmaz.
+- ID: YYYY-AA-GG-piyasa-sabah. Slug: altin-gumus-dolar-euro-fiyatlari-GG-ay-YYYY. Başlıkta "altın" ve tarih bulunur.
+- Her tablo TEK kaynaktan alınır (alış ve satış karışmaz). Platin, paladyum ve gümüşün gramı ons fiyatından hesaplanır: ons x dolar satış / 31,1035; hesap kodla yapılır ve metinde söylenir.
+- Karşılaştırma tablosu bizim önceki günkü piyasa haberimizin rakamlarıyla yapılır. Son bölüm o günün gerçek nedenini anlatır; önceki günün cümleleri tekrarlanmaz.
