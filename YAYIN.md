@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 28 Aralık Pazartesi (13 haber)
+## 28 Aralık Pazartesi (14 haber)
 
 | Saat | Haber |
 |---|---|
+| 14.03 | ⏳ Türkşeker 259 işçi alıyor: Başvuru başladı, son gün 4 Ocak |
 | 13.00 | [Yedinci Mühür: Ölüm’le satranç oynayan şövalye](https://www.genclikgazetesi.com/yedinci-muhur-ingmar-bergman-film-incelemesi/) |
 | 12.50 | [Max von Sydow kimdir? Hayatı, filmleri ve rolleri](https://www.genclikgazetesi.com/max-von-sydow-kimdir-hayati-filmleri-rolleri/) |
 | 12.50 | [Ingmar Bergman kimdir? Hayatı, filmleri ve tiyatrosu](https://www.genclikgazetesi.com/ingmar-bergman-kimdir-hayati-filmleri-tiyatrosu/) |
