@@ -2,6 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 28 Aralık Pazartesi (2 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.40 | ⏳ 2027 trafik cezaları: Kırmızı ışık, hız ve telefon kaç lira olacak? |
+| 07.01 | ⏳ Kademeli emeklilik teklifi Meclis’te: 1999-2008 için yaş tablosu |
+
 ## 27 Aralık Pazar (35 haber)
 
 | Saat | Haber |
