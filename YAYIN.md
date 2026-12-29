@@ -9,7 +9,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
 | 15.00 | ⏳ TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne? |
 | 14.45 | ⏳ Saatleri Ayarlama Enstitüsü: Tanpınar’ın zamanla alay eden romanı |
-| 14.35 | ⏳ Ahmet Hamdi Tanpınar kimdir? Okurunu geç bulan romancı |
+| 14.35 | [Ahmet Hamdi Tanpınar kimdir? Okurunu geç bulan romancı](https://www.genclikgazetesi.com/ahmet-hamdi-tanpinar-kimdir-hayati-eserleri/) |
 | 14.17 | [Gıda etiketlerinde yeni dönem 1 Ocak’ta: Raflarda neler değişecek?](https://www.genclikgazetesi.com/gida-etiketlerinde-yeni-donem-1-ocak-2027/) |
 | 14.07 | [Son seçim anketleri: Aralık 2026’da 11 şirketin sonucu yan yana](https://www.genclikgazetesi.com/son-secim-anketleri-aralik-2026-partilerin-oy-oranlari/) |
 | 14.03 | [Akaryakıta ÖTV zammı ocakta gelecek mi? Litrede 2 liralık hesap](https://www.genclikgazetesi.com/akaryakit-otv-zammi-ocak-2027-benzin-motorin/) |
