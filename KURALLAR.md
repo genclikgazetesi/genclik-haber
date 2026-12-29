@@ -341,3 +341,10 @@ Yabancı maç yayıncısı kanallarının (ESPN, beIN Asia vb.) videoları Türk
 - Lisansı sistemin kabul etmediği fotoğraf Sercan'a sorulmadan kullanılmaz; kisi_foto.py içindeki ONAYLI listesine zamanlanmış görevler ekleme yapmaz.
 - Serbest fotoğraf bulunamazsa ya da 5 dakikada gelmezse haber bekletilmez: kulüp ya da mesleğiyle ilgili görselle yayınlanır, son mesajda Sercan'dan fotoğraf istenir.
 - Hazır: kenan-yildiz.jpg (Kenan Yıldız haberleri; künye: "Fotoğraf: mlsz.hu – Macaristan Futbol Federasyonu, düzenleyen: Danyele / Wikimedia Commons (netleştirildi, kenarlara bulanık fon eklendi)."), ahmet-hamdi-tanpinar.jpg (künye: "Fotoğraf: TBMM / Wikimedia Commons, kamu malı (kenarlara bulanık fon eklendi).").
+
+## Şu an geçerli çalışma düzeni (Sercan onayladı, 29 Aralık 2026 akşamı; amaç haftalık kullanım hakkının yetmesi)
+- Açık görevler: trend ve son dakika (iki saatte bir, 06.57-22.57), günlük haberler (06.41, 09.41, 13.41, 17.41, 20.41), sabah piyasa (09.04), kült film (10.18, günde en çok 2 kişi sayfası), kitap (14.14), dosya (salı ve cuma 16.18), hesaplama araçları (yılda dört gün).
+- Kapalı görevler: ayrı son dakika nöbeti; X için günlük kart ve metin (Sercan: "Post üretimini durdur, ben hallederim"). Sercan istemeden sosyal medya görseli ya da kartı üretilmez.
+- Trend ve günlük haberler daha hafif modelle (Sonnet) çalışır. Dil bozulursa Sercan'a söylenip geri alınır.
+- Hedef: 5 Ocak 02.00'ye kadar günde en çok yüzde 12 haftalık kullanım. Yeni sohbette de tutumlu çalışılır: az arama, kısa yanıt, gereksiz canlı site kontrolü yok.
+- Bekleyen işler: Sercan genclik-tema-1.2.9'u kurunca canlı kontrol; PHP yükseltmesi "yapıldı" denince kontrol; piyasalar sayfası önerisine yanıt; Search Console'dan Performans ve Sayfalar ekranları.

@@ -3,6 +3,7 @@
 Google Türkiye 2026 listesinden. Yazılmış olanı (haberler/ klasöründe) atla, yukarıdan aşağı ilerle.
 
 ## Kim kimdir: FİLMLE AYNI ANDA (Sercan, 27 Aralık 2026: "Yeni filmle birlikte aynı anda başrolü, yönetmeni, senaristi, senin belirlediğin kişilerin de sayfalarını oluştur ki incelemeye bakanlar gezerken kim kimdir sayfasına da geçsin")
+- GÜNCEL SINIR (Sercan onayladı, 29 Aralık 2026, kullanımı azaltmak için): günde toplam EN ÇOK 2 kişi sayfası; önce başroller, sonra yönetmen. Yazılmayanlar "Sıradaki isimler" listesine eklenir. Aşağıdaki 2-4 ve "sınır aşılabilir" ifadeleri ile günde ek 1 kişi kuralı şimdilik geçerli değildir.
 - Her yeni kült filmle birlikte o filmin KİŞİLERİ de yazılır: önce yönetmen ve başrol, sonra senarist ya da uyarlanan eserin yazarı, varsa filmi film yapan başka biri (görüntü yönetmeni, besteci). Film başına 2-4 kişi. BAŞROLLER ATLANMAZ: filmin iki (ya da daha çok) başrolü varsa HEPSİNİN sayfası filmle aynı anda açılır, 4 sınırı başroller için aşılabilir (Sercan, 27 Aralık 2026: "ikisi de başrol, aksatma başrolleri"). Bilgi yetersizliği yüzünden yazılamayan başrol raporda söylenir. Yönetmen ile senarist aynı kişiyse tek yazı.
 - Hakkında en az 600 kelimelik, iki kaynaktan doğrulanmış bilgi bulunmayan kişi YAZILMAZ, sayı doldurulmaz. Yazılar aynı kalıptan çıkmış gibi olmaz: girizgâh, ara başlıklar ve sıra kişiye göre değişir; film yazısındaki cümleler tekrarlanmaz.
 - `tarih`: kişiler 12.50, film 13.00. Böylece film açıldığında bağlantıların hepsi çalışır. Hepsi aynı commit'te gönderilir.
