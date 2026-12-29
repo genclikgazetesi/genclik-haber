@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (2 haber)
+## 29 Aralık Salı (3 haber)
 
 | Saat | Haber |
 |---|---|
 | 07.40 | ⏳ İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza |
+| 07.03 | ⏳ Günde 531 çift boşanıyor: Nafaka, velayet ve davalarda son durum |
 | 07.01 | ⏳ 2027 lojman kiraları: 100 metrekare için ayda kaç lira ödenecek? |
 
 ## 28 Aralık Pazartesi (25 haber)
