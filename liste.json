@@ -249,10 +249,13 @@
 {"id": "2026-12-27-kult-susuz-yaz", "surum": 6},
 {"id": "2026-12-29-icardi-gaziantep-fk", "surum": 3},
 {"id": "2026-12-29-pendik-santaj-sorusturmasi", "surum": 2},
-{"id": "2026-12-29-goster-icardi", "surum": 1},
-{"id": "2026-12-29-goster-wanda-nara", "surum": 1},
-{"id": "2026-12-29-goster-china-suarez", "surum": 1},
 {"id": "2026-12-29-wanda-nara-kimdir", "surum": 3},
 {"id": "2026-12-29-china-suarez-kimdir", "surum": 3},
-{"id": "2026-12-28-hakkari-yuksekova-okullar-tatil-29-aralik", "surum": 3}
+{"id": "2026-12-28-hakkari-yuksekova-okullar-tatil-29-aralik", "surum": 3},
+{"id": "2026-12-29-goster-icardi", "surum": 2},
+{"id": "2026-12-29-goster-wanda-nara", "surum": 2},
+{"id": "2026-12-29-goster-china-suarez", "surum": 2},
+{"id": "2026-12-29-icardi-gaziantep-fk-iddiasi", "surum": 1},
+{"id": "2026-12-29-wanda-nara-hayati", "surum": 1},
+{"id": "2026-12-29-china-suarez-hayati", "surum": 1}
 ]
