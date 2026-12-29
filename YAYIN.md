@@ -15,7 +15,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 23.44 | [Menderes Samancılar’dan ‘Türkiye sineması’ sorusuna tepki](https://www.genclikgazetesi.com/menderes-samancilar-turk-sinemasi-turkiye-sinemasi-fon-magdurlari/) |
-| 23.24 | [Hakkari ve Yüksekova’da okullar 29 Aralık Salı günü tatil](https://www.genclikgazetesi.com/hakkari-yuksekova-okullar-tatil-29-aralik-kar/) |
+| 23.24 | [Hakkari ve Yüksekova’da kar tatili: Van Başkale’de taşımalı ara](https://www.genclikgazetesi.com/hakkari-yuksekova-okullar-tatil-29-aralik-kar/) |
 | 21.30 | [50 cc motosiklete trafik sigortası 1 Ocak’ta zorunlu oluyor](https://www.genclikgazetesi.com/50-cc-motosiklet-moped-trafik-sigortasi-zorunlu-1-ocak-2027/) |
 | 21.00 | [Süper Lig 17. hafta programı değişti: Dört maçın yeni günü ve saati](https://www.genclikgazetesi.com/super-lig-17-hafta-programi-degisti-turkiye-kupasi-mac-saatleri/) |
 | 20.56 | [Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü](https://www.genclikgazetesi.com/kirsehir-mucur-kaza-tir-otomobil-4-can-kaybi/) |
@@ -32,7 +32,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | [Gunnar Björnstrand kimdir? Bergman’ın alaycı silahtarı](https://www.genclikgazetesi.com/gunnar-bjornstrand-kimdir-hayati-bergman-filmleri/) |
 | 12.50 | [Bibi Andersson kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/bibi-andersson-kimdir-hayati-filmleri-odulleri/) |
 | 11.42 | [Trump’ın Küba görüntüleri: Fotoğraflarda ne var, ne doğrulandı?](https://www.genclikgazetesi.com/trump-kuba-dron-goruntuleri-havana-tersane-fotograflar/) |
-| 10.30 | [Küba ABD ile ilişkisini kesti, Ankara diyalog çağrısı yaptı](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
+| 10.30 | [Küba’da binlerce kişi ABD saldırısını protesto etti](https://www.genclikgazetesi.com/abd-kubaya-saldirdi-trump-havana-limani/) |
 | 10.30 | [AVM’lere cuma namazı genelgesi: Mağaza kapatmayı engelleyene ceza](https://www.genclikgazetesi.com/avm-cuma-namazi-genelgesi-ticaret-bakanligi-ceza/) |
 | 10.00 | [Kıyı Emniyeti 96 işçi alıyor: 48 kadroda KPSS şartı aranmıyor](https://www.genclikgazetesi.com/kiyi-emniyeti-96-isci-alimi-2026-basvuru-sartlari/) |
 | 09.40 | [Altın, gümüş, dolar ve euro kaç TL? 28 Aralık 2026 fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-28-aralik-2026/) |
