@@ -11,8 +11,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | ⏳ Thea von Harbou kimdir? Metropolis’i yazan kadın |
 | 12.50 | ⏳ Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen |
 | 12.50 | ⏳ Fritz Lang kimdir? Metropolis ve M’nin yönetmeni |
-| 12.40 | ⏳ Kar uyarısı: 30 Aralık’ta 12 ilde yoğun kar, okullar tatil mi? |
-| 12.40 | ⏳ Ekmek zammı 2027: 200 gram ekmek kaç lira olacak, karar kimde? |
+| 12.40 | [Kar uyarısı: 30 Aralık’ta 12 ilde yoğun kar, okullar tatil mi?](https://www.genclikgazetesi.com/kar-uyarisi-30-aralik-hangi-illerde-kar-yagacak-okullar-tatil-mi/) |
+| 12.40 | [Ekmek zammı 2027: 200 gram ekmek kaç lira olacak, karar kimde?](https://www.genclikgazetesi.com/ekmek-zammi-2027-200-gram-ekmek-kac-lira-olacak/) |
 | 11.27 | [Wanda Nara kimdir? Hayatı, programları ve evlilikleri](https://www.genclikgazetesi.com/wanda-nara-kimdir-hayati-programlari/) |
 | 11.27 | [Icardi Gaziantep FK’ye mi gidiyor? En büyük engel transfer yasağı](https://www.genclikgazetesi.com/mauro-icardi-gaziantep-fk-transfer-yasagi/) |
 | 11.27 | [China Suárez kimdir? Hayatı, dizileri ve Icardi ile ilişkisi](https://www.genclikgazetesi.com/china-suarez-kimdir-hayati-dizileri-filmleri/) |
