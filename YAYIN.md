@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 19.00 | ⏳ Dosya: Üniversite diploması hâlâ değerli mi? |
-| 17.15 | ⏳ Açlık sınırı aralıkta 42 bin 487 lira: Yeni asgari ücret yetiyor mu? |
+| 17.15 | [Açlık sınırı aralıkta 42 bin 487 lira: Yeni asgari ücret yetiyor mu?](https://www.genclikgazetesi.com/aclik-siniri-aralik-2026-yoksulluk-siniri-asgari-ucret/) |
 | 17.00 | [Metin Erksan kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/metin-erksan-kimdir-hayati-filmleri-odulleri/) |
 | 16.14 | [İBB burs sonuçları açıklandı mı? 125 bin öğrenci için son durum](https://www.genclikgazetesi.com/ibb-burs-sonuclari-2026-2027-ne-zaman-aciklanacak/) |
 | 16.01 | [Denetimli serbestlik nedir, kimler yararlanır? Bugünkü kurallar](https://www.genclikgazetesi.com/denetimli-serbestlik-nedir-kimler-yararlanir-2027-infaz-duzenlemesi/) |
