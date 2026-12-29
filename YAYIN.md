@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (30 haber)
+## 29 Aralık Salı (31 haber)
 
 | Saat | Haber |
 |---|---|
+| 19.00 | ⏳ Dosya: Üniversite diploması hâlâ değerli mi? |
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
-| 16.14 | ⏳ İBB burs sonuçları açıklandı mı? 125 bin öğrenci için son durum |
+| 16.14 | [İBB burs sonuçları açıklandı mı? 125 bin öğrenci için son durum](https://www.genclikgazetesi.com/ibb-burs-sonuclari-2026-2027-ne-zaman-aciklanacak/) |
 | 16.01 | [Denetimli serbestlik nedir, kimler yararlanır? Bugünkü kurallar](https://www.genclikgazetesi.com/denetimli-serbestlik-nedir-kimler-yararlanir-2027-infaz-duzenlemesi/) |
 | 15.13 | [Kenan Yıldız PSG’ye mi gidiyor? 80 milyon euroluk teklif iddiası](https://www.genclikgazetesi.com/kenan-yildiz-psg-transfer-iddiasi-juventus-80-milyon-euro/) |
 | 15.00 | [TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne?](https://www.genclikgazetesi.com/tayfun-blok-3-fuzesi-tsk-envanterine-girdi/) |
