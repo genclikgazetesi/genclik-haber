@@ -2,7 +2,7 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (17 haber)
+## 29 Aralık Salı (18 haber)
 
 | Saat | Haber |
 |---|---|
@@ -11,6 +11,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | ⏳ Thea von Harbou kimdir? Metropolis’i yazan kadın |
 | 12.50 | ⏳ Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen |
 | 12.50 | ⏳ Fritz Lang kimdir? Metropolis ve M’nin yönetmeni |
+| 11.06 | ⏳ Pendik’te okul müdürüne şantaj soruşturması: 2 kişi tutuklandı |
 | 10.36 | [Wanda Nara kimdir? Hayatı, televizyon kariyeri ve evlilikleri](https://www.genclikgazetesi.com/wanda-nara-kimdir-hayati-kariyeri-evlilikleri/) |
 | 10.36 | [Icardi için Gaziantep FK iddiası: Transfer yasağı en büyük engel](https://www.genclikgazetesi.com/icardi-gaziantep-fk-transfer-iddiasi-gorusme/) |
 | 10.36 | [China Suárez kimdir? Icardi’nin sevgilisinin hayatı ve dizileri](https://www.genclikgazetesi.com/china-suarez-kimdir-hayati-dizileri-icardi/) |
