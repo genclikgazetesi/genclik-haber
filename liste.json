@@ -149,7 +149,6 @@
 {"id": "2026-12-26-saglik-29-bin-personel-alimi", "surum": 1},
 {"id": "2026-12-26-kimlik-ehliyet-yenileme", "surum": 1},
 {"id": "2026-12-26-kult-12-kizgin-adam", "surum": 2},
-{"id": "2026-12-26-pasaport-cikis-harci-2027", "surum": 1},
 {"id": "2026-12-26-elazig-ogretmen-silah-iddiasi", "surum": 3},
 {"id": "2026-12-26-sahte-icki-metil-alkol", "surum": 2},
 {"id": "2026-12-27-yilbasi-sofrasi-maliyeti", "surum": 1},
@@ -245,5 +244,6 @@
 {"id": "2026-12-29-arabuluculuk-ucreti-2027", "surum": 1},
 {"id": "2026-12-29-icardi-gaziantep-fk", "surum": 1},
 {"id": "2026-12-29-wanda-nara-kimdir", "surum": 1},
-{"id": "2026-12-29-china-suarez-kimdir", "surum": 1}
+{"id": "2026-12-29-china-suarez-kimdir", "surum": 1},
+{"id": "2026-12-26-pasaport-cikis-harci-2027", "surum": 2}
 ]
