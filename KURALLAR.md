@@ -307,3 +307,4 @@ Okurun ilgi gösterdiği türler: cebini ve hakkını doğrudan ilgilendiren kar
 
 ### Yazı içi fotoğraf
 Yalnız Sercan’ın gönderdiği ve istediği fotoğraflar `gorseller/` klasöründen `<figure><img … /><figcaption>` ile konur; zamanlanmış görevler kendiliğinden eklemez.
+Yabancı maç yayıncısı kanallarının (ESPN, beIN Asia vb.) videoları Türkiye'de açılmaz, KONMAZ; Türkiye'deki resmî kanal seçilir (A Spor, TRT Spor, beIN SPORTS Türkiye).
