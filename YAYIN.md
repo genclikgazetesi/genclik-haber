@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (28 haber)
+## 29 Aralık Salı (29 haber)
 
 | Saat | Haber |
 |---|---|
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
+| 16.01 | ⏳ Denetimli serbestlik nedir, kimler yararlanır? Bugünkü kurallar |
 | 15.13 | [Kenan Yıldız PSG’ye mi gidiyor? 80 milyon euroluk teklif iddiası](https://www.genclikgazetesi.com/kenan-yildiz-psg-transfer-iddiasi-juventus-80-milyon-euro/) |
 | 15.00 | [TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne?](https://www.genclikgazetesi.com/tayfun-blok-3-fuzesi-tsk-envanterine-girdi/) |
 | 14.45 | [Saatleri Ayarlama Enstitüsü: Tanpınar’ın zamanla alay eden romanı](https://www.genclikgazetesi.com/saatleri-ayarlama-enstitusu-tanpinar-kitap-incelemesi/) |
