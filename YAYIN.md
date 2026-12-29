@@ -7,10 +7,10 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
-| 13.00 | ⏳ M (1931): Fritz Lang’ın bir ıslıkla kurduğu korku |
-| 12.50 | ⏳ Thea von Harbou kimdir? Metropolis’i yazan kadın |
-| 12.50 | ⏳ Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen |
-| 12.50 | ⏳ Fritz Lang kimdir? Metropolis ve M’nin yönetmeni |
+| 13.00 | [M (1931): Fritz Lang’ın bir ıslıkla kurduğu korku](https://www.genclikgazetesi.com/m-1931-fritz-lang-film-incelemesi/) |
+| 12.50 | [Thea von Harbou kimdir? Metropolis’i yazan kadın](https://www.genclikgazetesi.com/thea-von-harbou-kimdir-romanlari-senaryolari/) |
+| 12.50 | [Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen](https://www.genclikgazetesi.com/peter-lorre-kimdir-hayati-filmleri-rolleri/) |
+| 12.50 | [Fritz Lang kimdir? Metropolis ve M’nin yönetmeni](https://www.genclikgazetesi.com/fritz-lang-kimdir-hayati-filmleri-metropolis/) |
 | 12.40 | [Kar uyarısı: 30 Aralık’ta 12 ilde yoğun kar, okullar tatil mi?](https://www.genclikgazetesi.com/kar-uyarisi-30-aralik-hangi-illerde-kar-yagacak-okullar-tatil-mi/) |
 | 12.40 | [Ekmek zammı 2027: 200 gram ekmek kaç lira olacak, karar kimde?](https://www.genclikgazetesi.com/ekmek-zammi-2027-200-gram-ekmek-kac-lira-olacak/) |
 | 11.27 | [Wanda Nara kimdir? Hayatı, programları ve evlilikleri](https://www.genclikgazetesi.com/wanda-nara-kimdir-hayati-programlari/) |
