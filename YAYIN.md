@@ -11,9 +11,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | ⏳ Thea von Harbou kimdir? Metropolis’i yazan kadın |
 | 12.50 | ⏳ Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen |
 | 12.50 | ⏳ Fritz Lang kimdir? Metropolis ve M’nin yönetmeni |
-| 10.36 | ⏳ Wanda Nara kimdir? Hayatı, televizyon kariyeri ve evlilikleri |
-| 10.36 | ⏳ Icardi için Gaziantep FK iddiası: Transfer yasağı en büyük engel |
-| 10.36 | ⏳ China Suárez kimdir? Icardi’nin sevgilisinin hayatı ve dizileri |
+| 10.36 | [Wanda Nara kimdir? Hayatı, televizyon kariyeri ve evlilikleri](https://www.genclikgazetesi.com/wanda-nara-kimdir-hayati-kariyeri-evlilikleri/) |
+| 10.36 | [Icardi için Gaziantep FK iddiası: Transfer yasağı en büyük engel](https://www.genclikgazetesi.com/icardi-gaziantep-fk-transfer-iddiasi-gorusme/) |
+| 10.36 | [China Suárez kimdir? Icardi’nin sevgilisinin hayatı ve dizileri](https://www.genclikgazetesi.com/china-suarez-kimdir-hayati-dizileri-icardi/) |
 | 10.30 | [Arabuluculuk ücreti 2027: Kira ve alacak anlaşmasında kim, ne öder?](https://www.genclikgazetesi.com/arabuluculuk-ucreti-2027-kira-isci-alacak-tarifesi/) |
 | 10.03 | [İstanbul yılbaşı tedbirleri: 8 ilçede araç yasağı, yollarda son durum](https://www.genclikgazetesi.com/istanbul-yilbasi-tedbirleri-2027-8-ilce-arac-yasagi-kapali-yollar/) |
 | 09.39 | [Arda Güler’in muhteşem başarısı: Altındağ’dan Maradona Ödülü’ne](https://www.genclikgazetesi.com/arda-guler-muhtesem-basarisi-hayat-hikayesi-maradona-odulu/) |
