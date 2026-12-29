@@ -30,7 +30,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 23.44 | [Menderes Samancılar’dan ‘Türkiye sineması’ sorusuna tepki](https://www.genclikgazetesi.com/menderes-samancilar-turk-sinemasi-turkiye-sinemasi-fon-magdurlari/) |
-| 23.24 | [Hakkari ve Yüksekova’da kar tatili: Van Başkale’de taşımalı ara](https://www.genclikgazetesi.com/hakkari-yuksekova-okullar-tatil-29-aralik-kar/) |
+| 23.24 | [29 Aralık kar tatili: Hakkari, Yüksekova ve Başkale’de durum](https://www.genclikgazetesi.com/hakkari-yuksekova-okullar-tatil-29-aralik-kar/) |
 | 21.30 | [50 cc motosiklete trafik sigortası 1 Ocak’ta zorunlu oluyor](https://www.genclikgazetesi.com/50-cc-motosiklet-moped-trafik-sigortasi-zorunlu-1-ocak-2027/) |
 | 21.00 | [Süper Lig 17. hafta programı değişti: Dört maçın yeni günü ve saati](https://www.genclikgazetesi.com/super-lig-17-hafta-programi-degisti-turkiye-kupasi-mac-saatleri/) |
 | 20.56 | [Kırşehir’de TIR otomobile çarptı: Aynı aileden 4 kişi öldü](https://www.genclikgazetesi.com/kirsehir-mucur-kaza-tir-otomobil-4-can-kaybi/) |
