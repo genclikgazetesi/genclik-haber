@@ -315,6 +315,7 @@ Yalnız Sercan’ın gönderdiği ve istediği fotoğraflar `gorseller/` klasör
 Yabancı maç yayıncısı kanallarının (ESPN, beIN Asia vb.) videoları Türkiye'de açılmaz, KONMAZ; Türkiye'deki resmî kanal seçilir (A Spor, TRT Spor, beIN SPORTS Türkiye).
 
 ## Saat başı trend görevi (Sercan, 29 Aralık 2026)
+- GÜNCEL HALİ (Sercan onayladı, 29 Aralık 2026 akşamı, kullanımı azaltmak için): görev iki saatte bir çalışır (06.57-22.57, günde 9 kez) ve son dakika taramasını da yapar; ayrı son dakika nöbeti kapatıldı. Aşağıdaki saat bilgisi eskidir, öteki kurallar geçerli.
 - Her gün 07.00-23.00 arası saat başı ayrı bir görev Google Trends listesine bakar ve yükselen konudan en çok 1-2 haber girer. Bu görev https://trends.google.com/trending/rss?geo=TR adresini BİR KEZ deneyebilir ("İzin isteyen sayfalar" bölümündeki yasağın tek istisnası); açılmazsa web aramasıyla sürdürür.
 - Çift haber olmasın: bütün görevler göndermeden hemen önce `git pull --rebase` yapar, aynı kişi, olay ya da karar başka slug'la yazılmışsa kendi haberini göndermez, var olanı günceller.
 
