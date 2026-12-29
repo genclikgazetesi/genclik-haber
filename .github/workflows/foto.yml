@@ -1,0 +1,29 @@
+name: Kisi fotografi
+on:
+  push:
+    branches: [main]
+    paths: ['foto-istek.json', 'kisi_foto.py', '.github/workflows/foto.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: foto
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pillow
+      - run: python3 kisi_foto.py
+      - run: |
+          git config user.name "Kisi fotografi"
+          git config user.email "bilgi@genclikgazetesi.com"
+          git add gorseller
+          git diff --cached --quiet && exit 0
+          git commit -qm "Kişi fotoğrafları hazırlandı"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
