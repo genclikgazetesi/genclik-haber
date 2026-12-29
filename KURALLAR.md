@@ -194,11 +194,14 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Hastane, acil servis: ADÜ hastanesi ek bina.jpg, Taksim Eğitim Araştırma Hastanesi.jpg
 
 ### Pexels'ten gözle seçilenler (numarayla: `"gorsel": {"pexels_id": [35790726], "alt": "...", "aciklama": "Temsilî fotoğraf."}`)
-`pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara bir hafta içinde ikinci kez kullanılmaz.
+`pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara 30 gün içinde ikinci kez kullanılmaz (bkz. TEKRAR YOK).
 - Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
 - Saat, uyku, yaz saati (çalar saat): 19561331, 19909507
 - Ekmek, fırın: 1118332 (sepette çeşitli ekmekler), 16521891 (tahta üzerinde uzun ekmekler); 18656839 (camında Türk bayrağı olan fırın; Sercan seçti, 29 Aralık 2026); ikisinin tanımı da Pexels sayfasından okundu, insan ve marka yok
-- Döviz kuru: 7763040 (döviz bürosu tabelası)
+- Akaryakıt, benzin, motorin, ÖTV (araca takılı pompa tabancası, yakın çekim; tanımlar Pexels sayfasından): 28641279, 20500733, 21811094, 11116152, 14437598
+- Döviz kuru: 7763040 (döviz bürosu tabelası), 4386149 (euro ve dolar banknotları), 15965061 (euro banknotları)
+- Noter, sözleşme, resmî belge, başvuru (belge imzalayan el, yüz yok): 8730982, 8730977, 8441815, 7567600, 7054502, 8441783
+- Elektrik faturası, sayaç: 12274476 (duvarda elektrik sayaçları)
 - Bankamatik, emekli promosyonu, banka (bankamatik başında adam silüeti, Kastamonu Cide; Sercan seçti, 27 Aralık 2026): 20374573
 - Pazar, gıda fiyatı, enflasyon, tüketici: 36856578, 36856580, 37310871, 30931742, 25033572, 35206309, 30931726, 24906755, 15818123
 - Yağmur, hava durumu (İstanbul): 7971274 (İstiklal ve tramvay), 40378030, 7635646, 33411997, 34267924, 19207646
@@ -206,7 +209,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066
 - Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
 - Sınav, YKS, LGS, ÖSYM (yüzsüz): 6683391, 6683393, 6683394, 6684222, 6684268, 6684209
-- Genç işçi, kurye, güvencesizlik (gece kurye, yüz yok): 29934237, 30573891, 4153793 (pencerede insan silüeti); gündüz kurye: 7363190, 12203654
+- Genç işçi, kurye, güvencesizlik (gece kurye, yüz yok): 29934237, 30573891, 4153793 (pencerede insan silüeti); gündüz kurye: 7363190, 12203654, 7363198
 - İş başvurusu, özgeçmiş (masada CV ve dizüstü): 4101343
 - Memur, kamu personeli, ofis çalışanları (bilgisayar başında çalışan grup): 12903158 (Sercan seçti, 26 Aralık 2026)
 - Cep telefonu, IMEI, telefon fiyatı, vergi (masada yan yana iki akıllı telefon, yatay; SIM yuvası gibi parça fotoğrafı koyma, telefonun kendisi görünsün, Sercan 27 Aralık 2026): 27568716, 30639093
@@ -328,3 +331,4 @@ Yabancı maç yayıncısı kanallarının (ESPN, beIN Asia vb.) videoları Türk
 ## Görsel seçimi Sercan'a sorulmaz (Sercan, 29 Aralık 2026: "Görselleri sen koy, beğenmediğimi söylerim, ben atarım sana")
 - Her haber görseliyle yayınlanır; "hangisini koyayım" diye sorulmaz, seçenek gönderilip beklenmez. Lisansı serbest, konuya en uygun görsel seçilir ve konur.
 - Sercan beğenmezse söyler ya da kendi fotoğrafını gönderir; gönderdiği fotoğraf kapağa hemen konur (`yenile: true`).
+- TEKRAR YOK (Sercan, 29 Aralık 2026: "Altın ve zor bulunan kişi görselleri hariç, diğer görselleri her zaman değiştir"): Son 30 günde başka haberde yazılmış hiçbir görsel (dosya, pexels_id; yedek adaylar dâhil) yeni haberde kullanılmaz, ekle.py reddeder. Aynı konunun ikinci haberinde bile yeni görsel aranır: farklı açı, farklı nesne, farklı bina. Listede kullanılmamış numara kalmadıysa web aramasında pexels.com/photo sayfasının başlığını okuyup konuya uyan, insan yüzü ve marka görünmeyen yeni numarayı bu listeye tanımıyla ekle, sonra kullan (bu, KURALLAR.md'yi değiştirmeme kuralının istisnasıdır). İSTİSNALAR: `ceyrek-altin.jpg` ve Kim Kimdir'deki kişi fotoğrafları. Gerçekten başka uygun görsel bulunamazsa `"tekrar": "zorunlu"` yazılır; bu son çaredir, aynı gün iki haberde asla kullanılmaz.

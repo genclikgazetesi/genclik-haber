@@ -62,6 +62,18 @@ def denetle(i):
             b = json.loads(d.read_text("utf-8"))
             if d.stem != i and not b.get("onay") and (b.get("gorsel") or {}).get("sondakika") is True and "konya" not in d.stem:
                 h.append(f"Son Dakika görseli bugün şu haberde de var, önce onun görselini değiştir: {d.stem}")
+    # Görsel tekrarı: yeni haberde (ya da kapak yenilenirken) son 30 günün görselleri kullanılmaz. Altın ve kişi fotoğrafları (yerel, Kimdir) hariç.
+    adlar = lambda x: {str(v) for a_ in ("dosya", "pexels_id") for v in (x.get(a_) if isinstance(x.get(a_), list) else [x.get(a_)]) if v}
+    yeni = i not in (K / "liste.json").read_text("utf-8") or g.get("yenile")
+    if yeni and not g.get("yerel") and not g.get("sondakika") and "Kimdir" not in (a.get("etiketler") or []):
+        import datetime as dt
+        gun = lambda v: dt.date.fromisoformat(v[:10])
+        for d in K.glob("haberler/*.json"):
+            if d.stem == i or not re.match(r"\d{4}-\d\d-\d\d", d.stem) or abs((gun(d.stem) - gun(i)).days) > (0 if g.get("tekrar") == "zorunlu" else 30): continue
+            b = json.loads(d.read_text("utf-8")); bg = b.get("gorsel") or {}
+            if b.get("yama") or bg.get("yerel"): continue
+            ortak = adlar(g) & adlar(bg)
+            if ortak: h.append(f"görsel başka haberde var ({d.stem}): {sorted(ortak)}; farklı görsel seç (KURALLAR.md, TEKRAR YOK)")
     for d in K.glob("haberler/*.json"):
         b = json.loads(d.read_text("utf-8"))
         if d.stem != i and not b.get("yama") and b.get("slug") == a["slug"]: h.append(f"slug kullanılmış: {d.stem}")
