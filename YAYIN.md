@@ -2,12 +2,15 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (9 haber)
+## 29 Aralık Salı (12 haber)
 
 | Saat | Haber |
 |---|---|
+| 10.36 | ⏳ Wanda Nara kimdir? Hayatı, televizyon kariyeri ve evlilikleri |
+| 10.36 | ⏳ Icardi için Gaziantep FK iddiası: Transfer yasağı en büyük engel |
+| 10.36 | ⏳ China Suárez kimdir? Icardi’nin sevgilisinin hayatı ve dizileri |
 | 10.30 | ⏳ Arabuluculuk ücreti 2027: Kira ve alacak anlaşmasında kim, ne öder? |
-| 10.03 | ⏳ İstanbul yılbaşı tedbirleri: 8 ilçede araç yasağı, yollarda son durum |
+| 10.03 | [İstanbul yılbaşı tedbirleri: 8 ilçede araç yasağı, yollarda son durum](https://www.genclikgazetesi.com/istanbul-yilbasi-tedbirleri-2027-8-ilce-arac-yasagi-kapali-yollar/) |
 | 09.39 | [Arda Güler’in muhteşem başarısı: Altındağ’dan Maradona Ödülü’ne](https://www.genclikgazetesi.com/arda-guler-muhtesem-basarisi-hayat-hikayesi-maradona-odulu/) |
 | 09.33 | [Dosya: Sabit saat uygulaması nedir, kazandırıyor mu, yoruyor mu?](https://www.genclikgazetesi.com/sabit-saat-uygulamasi-nedir-neden-uygulaniyor-faydasi-zarari/) |
 | 09.30 | [Altın, gümüş, dolar ve euro bugün kaç TL? 29 Aralık 2026](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-29-aralik-2026/) |
