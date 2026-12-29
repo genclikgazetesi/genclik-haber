@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
-| 15.13 | ⏳ Kenan Yıldız PSG’ye mi gidiyor? 80 milyon euroluk teklif iddiası |
+| 15.13 | [Kenan Yıldız PSG’ye mi gidiyor? 80 milyon euroluk teklif iddiası](https://www.genclikgazetesi.com/kenan-yildiz-psg-transfer-iddiasi-juventus-80-milyon-euro/) |
 | 15.00 | [TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne?](https://www.genclikgazetesi.com/tayfun-blok-3-fuzesi-tsk-envanterine-girdi/) |
 | 14.45 | [Saatleri Ayarlama Enstitüsü: Tanpınar’ın zamanla alay eden romanı](https://www.genclikgazetesi.com/saatleri-ayarlama-enstitusu-tanpinar-kitap-incelemesi/) |
 | 14.35 | [Ahmet Hamdi Tanpınar kimdir? Okurunu geç bulan romancı](https://www.genclikgazetesi.com/ahmet-hamdi-tanpinar-kimdir-hayati-eserleri/) |
