@@ -263,7 +263,6 @@
 {"id": "2026-12-29-akaryakit-otv-zammi-ocak-2027", "surum": 2},
 {"id": "2026-12-29-src-kurye-belgesi-suresi", "surum": 2},
 {"id": "2026-12-29-kitap-saatleri-ayarlama-enstitusu", "surum": 1},
-{"id": "2026-12-29-kar-uyarisi-30-aralik", "surum": 2},
 {"id": "2026-12-26-saglik-29-bin-personel-alimi", "surum": 3},
 {"id": "2026-12-29-ahmet-hamdi-tanpinar-kimdir", "surum": 2},
 {"id": "2026-12-29-kenan-yildiz-psg-iddiasi", "surum": 2},
@@ -285,5 +284,6 @@
 {"id": "2026-12-29-dosya-universite-diplomasi", "surum": 1},
 {"id": "2026-12-29-aclik-siniri-aralik-2026", "surum": 1},
 {"id": "2026-12-29-kavcioglu-danistay-karari", "surum": 1},
-{"id": "2026-12-29-kilicdaroglu-il-baskanlari", "surum": 1}
+{"id": "2026-12-29-kilicdaroglu-il-baskanlari", "surum": 1},
+{"id": "2026-12-29-kar-uyarisi-30-aralik", "surum": 3}
 ]
