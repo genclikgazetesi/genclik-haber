@@ -6,9 +6,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.40 | ⏳ İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza |
-| 07.03 | ⏳ Günde 531 çift boşanıyor: Nafaka, velayet ve davalarda son durum |
-| 07.01 | ⏳ 2027 lojman kiraları: 100 metrekare için ayda kaç lira ödenecek? |
+| 07.40 | [İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza](https://www.genclikgazetesi.com/icra-ihalesi-yeni-kurallar-yuzde-5-ceza-teminat/) |
+| 07.03 | [Günde 531 çift boşanıyor: Nafaka, velayet ve davalarda son durum](https://www.genclikgazetesi.com/turkiye-bosanma-oranlari-nafaka-velayet-dava-suresi-2026/) |
+| 07.01 | [2027 lojman kiraları: 100 metrekare için ayda kaç lira ödenecek?](https://www.genclikgazetesi.com/2027-lojman-kiralari-100-metrekare-kac-lira/) |
 
 ## 28 Aralık Pazartesi (25 haber)
 
