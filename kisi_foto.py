@@ -26,6 +26,7 @@ def kapak(im):
     b = ImageEnhance.Brightness(b).enhance(.7); m = Image.new("L", f.size, 255); d = ImageDraw.Draw(m)
     for x in range(40):
         for y in (x, f.width - 1 - x): d.line((y, 0, y, H), fill=255 * x // 40)
+    if im.height < H: f = f.filter(ImageFilter.UnsharpMask(radius=1.6, percent=90, threshold=2))  # küçük fotoğraf büyütülünce yumuşamasın
     b.paste(f, ((W - f.width) // 2, 0), m); return b
 def main():
     kp = G / "kunye.json"; kunye = json.loads(kp.read_text("utf-8")) if kp.is_file() else {}
