@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (20 haber)
+## 29 Aralık Salı (21 haber)
 
 | Saat | Haber |
 |---|---|
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
+| 13.30 | ⏳ SRC kurye belgesi süresi uzatıldı: Yeni son tarih 1 Temmuz 2027 |
 | 13.00 | [M (1931): Fritz Lang’ın bir ıslıkla kurduğu korku](https://www.genclikgazetesi.com/m-1931-fritz-lang-film-incelemesi/) |
 | 12.50 | [Thea von Harbou kimdir? Metropolis’i yazan kadın](https://www.genclikgazetesi.com/thea-von-harbou-kimdir-romanlari-senaryolari/) |
 | 12.50 | [Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen](https://www.genclikgazetesi.com/peter-lorre-kimdir-hayati-filmleri-rolleri/) |
