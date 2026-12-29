@@ -199,6 +199,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Saat, uyku, yaz saati (çalar saat): 19561331, 19909507
 - Ekmek, fırın: 1118332 (sepette çeşitli ekmekler), 16521891 (tahta üzerinde uzun ekmekler); 18656839 (camında Türk bayrağı olan fırın; Sercan seçti, 29 Aralık 2026); ikisinin tanımı da Pexels sayfasından okundu, insan ve marka yok
 - Akaryakıt, benzin, motorin, ÖTV (araca takılı pompa tabancası, yakın çekim; tanımlar Pexels sayfasından): 28641279, 20500733, 21811094, 11116152, 14437598
+- Cezaevi, infaz, ceza (gökyüzü önünde dikenli telli çit, yüz yok; tanım Pexels sayfasından): 38253355, 36748230
 - Döviz kuru: 7763040 (döviz bürosu tabelası), 4386149 (euro ve dolar banknotları), 15965061 (euro banknotları)
 - Noter, sözleşme, resmî belge, başvuru (belge imzalayan el, yüz yok): 8730982, 8730977, 8441815, 7567600, 7054502, 8441783
 - Elektrik faturası, sayaç: 12274476 (duvarda elektrik sayaçları)
