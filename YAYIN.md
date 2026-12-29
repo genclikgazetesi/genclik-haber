@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.30 | ⏳ Borsa yüzde 3,92 yükseldi: BIST 100 neden bu kadar sert çıktı? |
+| 21.30 | [Borsa yüzde 3,92 yükseldi: BIST 100 neden bu kadar sert çıktı?](https://www.genclikgazetesi.com/borsa-bist-100-yuzde-3-92-yukselis-29-aralik-2026/) |
 | 21.00 | [İmralı’da koordinasyon kuruldu: Öcalan koordinatör olarak açıklandı](https://www.genclikgazetesi.com/imrali-baris-ve-demokratik-toplum-koordinasyonu-ocalan/) |
 | 19.00 | [Dosya: Üniversite diploması hâlâ değerli mi?](https://www.genclikgazetesi.com/dosya-universite-diplomasi-hala-degerli-mi/) |
 | 18.40 | [Kılıçdaroğlu CHP il başkanlarına seslendi: Faiz hesabı ve saha görevi](https://www.genclikgazetesi.com/kilicdaroglu-chp-il-baskanlari-toplantisi-29-aralik-2026/) |
