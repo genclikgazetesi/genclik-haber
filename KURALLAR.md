@@ -196,6 +196,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 ### Pexels'ten gözle seçilenler (numarayla: `"gorsel": {"pexels_id": [35790726], "alt": "...", "aciklama": "Temsilî fotoğraf."}`)
 `pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara bir hafta içinde ikinci kez kullanılmaz.
 - Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
+- Saat, uyku, yaz saati (çalar saat): 19561331, 19909507
 - Döviz kuru: 7763040 (döviz bürosu tabelası)
 - Bankamatik, emekli promosyonu, banka (bankamatik başında adam silüeti, Kastamonu Cide; Sercan seçti, 27 Aralık 2026): 20374573
 - Pazar, gıda fiyatı, enflasyon, tüketici: 36856578, 36856580, 37310871, 30931742, 25033572, 35206309, 30931726, 24906755, 15818123
