@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (4 haber)
+## 29 Aralık Salı (5 haber)
 
 | Saat | Haber |
 |---|---|
-| 08.28 | ⏳ 6284 sayılı Kanun nedir? Uzaklaştırma kararı, itiraz ve tartışmalar |
+| 09.30 | ⏳ Altın, gümüş, dolar ve euro bugün kaç TL? 29 Aralık 2026 |
+| 08.28 | [6284 sayılı Kanun nedir? Uzaklaştırma kararı, itiraz ve tartışmalar](https://www.genclikgazetesi.com/6284-sayili-kanun-nedir-uzaklastirma-karari-itiraz/) |
 | 07.40 | [İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza](https://www.genclikgazetesi.com/icra-ihalesi-yeni-kurallar-yuzde-5-ceza-teminat/) |
 | 07.03 | [Günde 531 çift boşanıyor: Nafaka, velayet ve davalarda son durum](https://www.genclikgazetesi.com/turkiye-bosanma-oranlari-nafaka-velayet-dava-suresi-2026/) |
 | 07.01 | [2027 lojman kiraları: 100 metrekare için ayda kaç lira ödenecek?](https://www.genclikgazetesi.com/2027-lojman-kiralari-100-metrekare-kac-lira/) |
