@@ -16,6 +16,8 @@ def bilgi(ad):
     s = next(iter(json.loads(al("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values()))
     return (s.get("imageinfo") or [None])[0]
 def serbest(l): return bool(re.match(r"(public domain|pd\b|cc0|cc by(-sa)? \d)", l.lower())) 
+# Sercan'ın 29 Aralık 2026'da tek tek onayladığı, "adını yazma şartıyla" (Attribution) lisanslı dosyalar. Genel kural değişmedi.
+ONAYLI = {"Kenan Yıldız in the international match (March 2025) (cropped).jpg"}
 def kapak(im):
     im = ImageOps.exif_transpose(im).convert("RGB")
     if im.width / im.height >= 1.25: return ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(.5, .3))
@@ -37,11 +39,11 @@ def main():
                 if not b: neden.append(f"{dosya}: bulunamadı"); continue
                 x = {k: duz(str(v.get("value"))) for k, v in b.get("extmetadata", {}).items()}
                 lis = x.get("LicenseShortName", "")
-                if not serbest(lis): neden.append(f"{dosya}: lisans uygun değil ({lis})"); continue
+                if not (serbest(lis) or (dosya in ONAYLI and lis == "Attribution")): neden.append(f"{dosya}: lisans uygun değil ({lis})"); continue
                 if b["mime"] not in ("image/jpeg", "image/png") or b["height"] < 350: neden.append(f"{dosya}: küçük ya da biçimi uygun değil"); continue
                 kapak(Image.open(io.BytesIO(al(b.get("thumburl") or b["url"])))).save(G / f"{ad}.jpg", quality=90, optimize=True)
                 kunye[ad] = {"dosya": dosya, "sahibi": x.get("Artist", "")[:200], "lisans": lis, "tarih": x.get("DateTimeOriginal", "")[:60],
-                    "aciklama": x.get("ImageDescription", "")[:300], "boyut": [b["width"], b["height"]], "sayfa": b["descriptionurl"], "atlanan": neden}
+                    "aciklama": x.get("ImageDescription", "")[:300], "boyut": [b["width"], b["height"]], "sayfa": b["descriptionurl"], "kosul": x.get("UsageTerms", "")[:300], "kaynak": x.get("Credit", "")[:300], "atlanan": neden}
                 break
             except Exception as e: neden.append(f"{dosya}: {type(e).__name__} {e}"[:200])
         else: kunye[ad] = {"hata": neden}
