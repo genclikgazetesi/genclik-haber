@@ -7,8 +7,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 19.00 | ⏳ Dosya: Üniversite diploması hâlâ değerli mi? |
-| 18.40 | ⏳ Kılıçdaroğlu CHP il başkanlarına seslendi: Faiz hesabı ve saha görevi |
-| 18.14 | ⏳ Burs rehberi: Lise ve üniversite öğrencileri nereden burs alabilir? |
+| 18.40 | [Kılıçdaroğlu CHP il başkanlarına seslendi: Faiz hesabı ve saha görevi](https://www.genclikgazetesi.com/kilicdaroglu-chp-il-baskanlari-toplantisi-29-aralik-2026/) |
+| 18.14 | [Burs rehberi: Lise ve üniversite öğrencileri nereden burs alabilir?](https://www.genclikgazetesi.com/lise-universite-ogrencileri-icin-burs-rehberi-2026-2027/) |
 | 18.00 | [Şahap Kavcıoğlu kararı: Danıştay soruşturma iznini kesinleştirdi](https://www.genclikgazetesi.com/sahap-kavcioglu-danistay-sorusturma-izni-kesinlesti/) |
 | 17.15 | [Açlık sınırı aralıkta 42 bin 487 lira: Yeni asgari ücret yetiyor mu?](https://www.genclikgazetesi.com/aclik-siniri-aralik-2026-yoksulluk-siniri-asgari-ucret/) |
 | 17.00 | [Metin Erksan kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/metin-erksan-kimdir-hayati-filmleri-odulleri/) |
