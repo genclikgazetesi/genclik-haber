@@ -6,9 +6,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 09.39 | ⏳ Arda Güler’in muhteşem başarısı: Altındağ’dan Maradona Ödülü’ne |
-| 09.33 | ⏳ Dosya: Sabit saat uygulaması nedir, kazandırıyor mu, yoruyor mu? |
-| 09.30 | ⏳ Altın, gümüş, dolar ve euro bugün kaç TL? 29 Aralık 2026 |
+| 09.39 | [Arda Güler’in muhteşem başarısı: Altındağ’dan Maradona Ödülü’ne](https://www.genclikgazetesi.com/arda-guler-muhtesem-basarisi-hayat-hikayesi-maradona-odulu/) |
+| 09.33 | [Dosya: Sabit saat uygulaması nedir, kazandırıyor mu, yoruyor mu?](https://www.genclikgazetesi.com/sabit-saat-uygulamasi-nedir-neden-uygulaniyor-faydasi-zarari/) |
+| 09.30 | [Altın, gümüş, dolar ve euro bugün kaç TL? 29 Aralık 2026](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-29-aralik-2026/) |
 | 08.28 | [6284 sayılı Kanun nedir? Uzaklaştırma kararı, itiraz ve tartışmalar](https://www.genclikgazetesi.com/6284-sayili-kanun-nedir-uzaklastirma-karari-itiraz/) |
 | 07.40 | [İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza](https://www.genclikgazetesi.com/icra-ihalesi-yeni-kurallar-yuzde-5-ceza-teminat/) |
 | 07.03 | [Günde 531 çift boşanıyor: Nafaka, velayet ve davalarda son durum](https://www.genclikgazetesi.com/turkiye-bosanma-oranlari-nafaka-velayet-dava-suresi-2026/) |
