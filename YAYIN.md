@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (35 haber)
+## 29 Aralık Salı (37 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.30 | ⏳ Borsa yüzde 3,92 yükseldi: BIST 100 neden bu kadar sert çıktı? |
+| 21.00 | ⏳ İmralı’da koordinasyon kuruldu: Öcalan koordinatör olarak açıklandı |
 | 19.00 | [Dosya: Üniversite diploması hâlâ değerli mi?](https://www.genclikgazetesi.com/dosya-universite-diplomasi-hala-degerli-mi/) |
 | 18.40 | [Kılıçdaroğlu CHP il başkanlarına seslendi: Faiz hesabı ve saha görevi](https://www.genclikgazetesi.com/kilicdaroglu-chp-il-baskanlari-toplantisi-29-aralik-2026/) |
 | 18.14 | [Burs rehberi: Lise ve üniversite öğrencileri nereden burs alabilir?](https://www.genclikgazetesi.com/lise-universite-ogrencileri-icin-burs-rehberi-2026-2027/) |
