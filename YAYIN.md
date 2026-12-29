@@ -2,13 +2,14 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (27 haber)
+## 29 Aralık Salı (28 haber)
 
 | Saat | Haber |
 |---|---|
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
-| 15.00 | ⏳ TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne? |
-| 14.45 | ⏳ Saatleri Ayarlama Enstitüsü: Tanpınar’ın zamanla alay eden romanı |
+| 15.13 | ⏳ Kenan Yıldız PSG’ye mi gidiyor? 80 milyon euroluk teklif iddiası |
+| 15.00 | [TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne?](https://www.genclikgazetesi.com/tayfun-blok-3-fuzesi-tsk-envanterine-girdi/) |
+| 14.45 | [Saatleri Ayarlama Enstitüsü: Tanpınar’ın zamanla alay eden romanı](https://www.genclikgazetesi.com/saatleri-ayarlama-enstitusu-tanpinar-kitap-incelemesi/) |
 | 14.35 | [Ahmet Hamdi Tanpınar kimdir? Okurunu geç bulan romancı](https://www.genclikgazetesi.com/ahmet-hamdi-tanpinar-kimdir-hayati-eserleri/) |
 | 14.17 | [Gıda etiketlerinde yeni dönem 1 Ocak’ta: Raflarda neler değişecek?](https://www.genclikgazetesi.com/gida-etiketlerinde-yeni-donem-1-ocak-2027/) |
 | 14.07 | [Son seçim anketleri: Aralık 2026’da 11 şirketin sonucu yan yana](https://www.genclikgazetesi.com/son-secim-anketleri-aralik-2026-partilerin-oy-oranlari/) |
