@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 19.00 | ⏳ Dosya: Üniversite diploması hâlâ değerli mi? |
+| 19.00 | [Dosya: Üniversite diploması hâlâ değerli mi?](https://www.genclikgazetesi.com/dosya-universite-diplomasi-hala-degerli-mi/) |
 | 18.40 | [Kılıçdaroğlu CHP il başkanlarına seslendi: Faiz hesabı ve saha görevi](https://www.genclikgazetesi.com/kilicdaroglu-chp-il-baskanlari-toplantisi-29-aralik-2026/) |
 | 18.14 | [Burs rehberi: Lise ve üniversite öğrencileri nereden burs alabilir?](https://www.genclikgazetesi.com/lise-universite-ogrencileri-icin-burs-rehberi-2026-2027/) |
 | 18.00 | [Şahap Kavcıoğlu kararı: Danıştay soruşturma iznini kesinleştirdi](https://www.genclikgazetesi.com/sahap-kavcioglu-danistay-sorusturma-izni-kesinlesti/) |
