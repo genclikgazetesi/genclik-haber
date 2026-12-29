@@ -324,3 +324,7 @@ Yabancı maç yayıncısı kanallarının (ESPN, beIN Asia vb.) videoları Türk
 - Kulis bilgisi ve isimsiz kaynağa dayanan iddia haber yapılmaz. Soruşturma ve dava haberinde masumiyet karinesi ve "Onay kuralının güncel hali" geçerli.
 - Anket haberinde şirket, saha tarihi, örneklem, yöntem ve kararsızların nasıl dağıtıldığı yazılır; açıklanmayan bilgi "açıklanmadı" diye belirtilir. Ay içinde yeni anket çıkarsa yeni haber açma, 2026-12-29-secim-anketleri-aralik-2026 haberini güncelle; ocakta aynı düzende yeni bir tablo haberi aç.
 - Görsel: TBMM, parti genel merkezi, kürsü ya da sandık. Tek partiyi öne çıkaran görsel, birden çok partiyi anlatan haberde kullanılmaz.
+
+## Görsel seçimi Sercan'a sorulmaz (Sercan, 29 Aralık 2026: "Görselleri sen koy, beğenmediğimi söylerim, ben atarım sana")
+- Her haber görseliyle yayınlanır; "hangisini koyayım" diye sorulmaz, seçenek gönderilip beklenmez. Lisansı serbest, konuya en uygun görsel seçilir ve konur.
+- Sercan beğenmezse söyler ya da kendi fotoğrafını gönderir; gönderdiği fotoğraf kapağa hemen konur (`yenile: true`).
