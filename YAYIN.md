@@ -2,14 +2,15 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (24 haber)
+## 29 Aralık Salı (25 haber)
 
 | Saat | Haber |
 |---|---|
 | 17.00 | ⏳ Metin Erksan kimdir? Hayatı, filmleri ve ödülleri |
 | 15.00 | ⏳ TAYFUN Blok-3 füzesi TSK envanterinde: Önceki modelden farkı ne? |
-| 14.07 | ⏳ Son seçim anketleri: Aralık 2026’da 11 şirketin sonucu yan yana |
-| 14.03 | ⏳ Akaryakıta ÖTV zammı ocakta gelecek mi? Litrede 2 liralık hesap |
+| 14.17 | ⏳ Gıda etiketlerinde yeni dönem 1 Ocak’ta: Raflarda neler değişecek? |
+| 14.07 | [Son seçim anketleri: Aralık 2026’da 11 şirketin sonucu yan yana](https://www.genclikgazetesi.com/son-secim-anketleri-aralik-2026-partilerin-oy-oranlari/) |
+| 14.03 | [Akaryakıta ÖTV zammı ocakta gelecek mi? Litrede 2 liralık hesap](https://www.genclikgazetesi.com/akaryakit-otv-zammi-ocak-2027-benzin-motorin/) |
 | 13.30 | [SRC kurye belgesi süresi uzatıldı: Yeni son tarih 1 Temmuz 2027](https://www.genclikgazetesi.com/src-kurye-belgesi-suresi-uzatildi-1-temmuz-2027/) |
 | 13.00 | [M (1931): Fritz Lang’ın bir ıslıkla kurduğu korku](https://www.genclikgazetesi.com/m-1931-fritz-lang-film-incelemesi/) |
 | 12.50 | [Thea von Harbou kimdir? Metropolis’i yazan kadın](https://www.genclikgazetesi.com/thea-von-harbou-kimdir-romanlari-senaryolari/) |
