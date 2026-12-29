@@ -197,6 +197,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 `pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara bir hafta içinde ikinci kez kullanılmaz.
 - Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
 - Saat, uyku, yaz saati (çalar saat): 19561331, 19909507
+- Ekmek, fırın: 1118332 (sepette çeşitli ekmekler), 16521891 (tahta üzerinde uzun ekmekler); ikisinin tanımı da Pexels sayfasından okundu, insan ve marka yok
 - Döviz kuru: 7763040 (döviz bürosu tabelası)
 - Bankamatik, emekli promosyonu, banka (bankamatik başında adam silüeti, Kastamonu Cide; Sercan seçti, 27 Aralık 2026): 20374573
 - Pazar, gıda fiyatı, enflasyon, tüketici: 36856578, 36856580, 37310871, 30931742, 25033572, 35206309, 30931726, 24906755, 15818123
@@ -308,3 +309,7 @@ Okurun ilgi gösterdiği türler: cebini ve hakkını doğrudan ilgilendiren kar
 ### Yazı içi fotoğraf
 Yalnız Sercan’ın gönderdiği ve istediği fotoğraflar `gorseller/` klasöründen `<figure><img … /><figcaption>` ile konur; zamanlanmış görevler kendiliğinden eklemez.
 Yabancı maç yayıncısı kanallarının (ESPN, beIN Asia vb.) videoları Türkiye'de açılmaz, KONMAZ; Türkiye'deki resmî kanal seçilir (A Spor, TRT Spor, beIN SPORTS Türkiye).
+
+## Saat başı trend görevi (Sercan, 29 Aralık 2026)
+- Her gün 07.00-23.00 arası saat başı ayrı bir görev Google Trends listesine bakar ve yükselen konudan en çok 1-2 haber girer. Bu görev https://trends.google.com/trending/rss?geo=TR adresini BİR KEZ deneyebilir ("İzin isteyen sayfalar" bölümündeki yasağın tek istisnası); açılmazsa web aramasıyla sürdürür.
+- Çift haber olmasın: bütün görevler göndermeden hemen önce `git pull --rebase` yapar, aynı kişi, olay ya da karar başka slug'la yazılmışsa kendi haberini göndermez, var olanı günceller.
