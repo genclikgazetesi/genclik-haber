@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 29 Aralık Salı (7 haber)
+## 29 Aralık Salı (9 haber)
 
 | Saat | Haber |
 |---|---|
+| 10.30 | ⏳ Arabuluculuk ücreti 2027: Kira ve alacak anlaşmasında kim, ne öder? |
+| 10.03 | ⏳ İstanbul yılbaşı tedbirleri: 8 ilçede araç yasağı, yollarda son durum |
 | 09.39 | [Arda Güler’in muhteşem başarısı: Altındağ’dan Maradona Ödülü’ne](https://www.genclikgazetesi.com/arda-guler-muhtesem-basarisi-hayat-hikayesi-maradona-odulu/) |
 | 09.33 | [Dosya: Sabit saat uygulaması nedir, kazandırıyor mu, yoruyor mu?](https://www.genclikgazetesi.com/sabit-saat-uygulamasi-nedir-neden-uygulaniyor-faydasi-zarari/) |
 | 09.30 | [Altın, gümüş, dolar ve euro bugün kaç TL? 29 Aralık 2026](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-29-aralik-2026/) |
