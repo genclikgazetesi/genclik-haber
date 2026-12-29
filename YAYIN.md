@@ -2,6 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 29 Aralık Salı (2 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.40 | ⏳ İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza |
+| 07.01 | ⏳ 2027 lojman kiraları: 100 metrekare için ayda kaç lira ödenecek? |
+
 ## 28 Aralık Pazartesi (25 haber)
 
 | Saat | Haber |
@@ -194,45 +201,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 08.25 | [Trump: Erdoğan benim tarafımda, dolayısıyla İsrail’in tarafında](https://www.genclikgazetesi.com/trump-erdogan-benim-tarafimda-israilin-tarafinda/) |
 | 07.40 | [Özel eğitimde ders süresi değişti: 50 dakika kuralı ne getiriyor?](https://www.genclikgazetesi.com/ozel-egitim-ders-suresi-50-dakika-erken-telafi/) |
 | 07.00 | [2027 noter ücretleri belli oldu: Hangi işlem ne kadar olacak?](https://www.genclikgazetesi.com/2027-noter-ucretleri-islem-tarifesi/) |
-
-## 22 Aralık Salı (34 haber)
-
-| Saat | Haber |
-|---|---|
-| 20.59 | [Dosya: Avrupa’da sağ popülizm neden yükseliyor, gençler nerede?](https://www.genclikgazetesi.com/avrupada-sag-populizm-asiri-sag-ve-gencler/) |
-| 20.56 | [Asgari ücret 36.521 lira kararı Resmî Gazete’de yayımlandı](https://www.genclikgazetesi.com/2027-asgari-ucret-net-36521-lira-oldu/) |
-| 20.30 | [Made in EU kararı 2027’ye kaldı: Türkiye neden kapsam dışında?](https://www.genclikgazetesi.com/made-in-eu-nedir-turkiye-neden-kapsam-disinda/) |
-| 20.29 | [Yarıyıl tatili 2027 ne zaman? Karne günü ve ara tatil tarihleri](https://www.genclikgazetesi.com/yariyil-tatili-2027-ne-zaman-karne-tarihi/) |
-| 20.29 | [Tüketicinin güveni yılı düşüşle kapattı](https://www.genclikgazetesi.com/tuketici-guven-endeksi-aralik-2026/) |
-| 20.29 | [Süper Lig’de devre arası: Puan durumu ve 17. hafta maçları](https://www.genclikgazetesi.com/super-lig-puan-durumu-16-hafta-devre-arasi/) |
-| 20.29 | [Sağlık Bakanlığı 8.939 işçi alıyor: Başvuru, şartlar ve iller](https://www.genclikgazetesi.com/saglik-bakanligi-8939-isci-alimi-basvuru-sartlari/) |
-| 20.29 | [En çok satan otomobil markaları: Togg kasımda üçüncü oldu](https://www.genclikgazetesi.com/en-cok-satan-otomobil-markalari-kasim-2026/) |
-| 20.29 | [2027 YKS ne zaman? İşte kaçırılmaması gereken tarihler](https://www.genclikgazetesi.com/2027-yks-ne-zaman-basvuru-sinav-takvimi/) |
-| 20.14 | [2027 MTV ne kadar olacak? Dolaşan listelerdeki hata ve doğru hesap](https://www.genclikgazetesi.com/2027-mtv-ne-kadar-olacak-tutarlar-hesaplama/) |
-| 19.30 | [TÜBİTAK bursları 2027’de ne kadar? Yeni tutarlar ve şartlar](https://www.genclikgazetesi.com/tubitak-burslari-2027-ne-kadar-sartlar/) |
-| 19.00 | [Yeraltı dizisi: Konusu, oyuncuları ve bölüm rehberi](https://www.genclikgazetesi.com/yeralti-dizisi-konusu-oyunculari-bolum-rehberi/) |
-| 18.54 | [Final yapan diziler: Bu sezon 9 dizi ekrana veda etti](https://www.genclikgazetesi.com/final-yapan-diziler-2026-2027-sezonu/) |
-| 18.26 | [Asgari ücret nasıl belirlendi? Üç toplantıda adım adım süreç](https://www.genclikgazetesi.com/asgari-ucret-2027-22-aralik-toplantisi-rakam/) |
-| 17.00 | [İlaç fiyatları için yeni hesap: Hangi ilaçlar, zam var mı?](https://www.genclikgazetesi.com/ilac-fiyatlari-yeni-hesaplama-yontemi-resmi-gazete/) |
-| 16.40 | [Gaziantep’te fizyoterapi merkezinde yangın: Biri çocuk 3 can kaybı](https://www.genclikgazetesi.com/gaziantep-fizyoterapi-merkezi-yangin-3-can-kaybi/) |
-| 16.40 | [Amasra’daki maden kazasında can kaybı 5’e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-oldu/) |
-| 16.40 | [Kadir İnanır kimdir? Hayatı, filmleri ve ödülleri](https://www.genclikgazetesi.com/kadir-inanir-kimdir-hayati-filmleri/) |
-| 16.36 | [Hacıosmanoğlu istifa etmiyor: TFF genel kurulu 19 Haziran’da](https://www.genclikgazetesi.com/tff-haciosmanoglu-istifa-etmiyor-genel-kurul-19-haziran-2027/) |
-| 16.00 | [Hava durumu: 23 Aralık’ta üç ile sarı kodlu yağış uyarısı](https://www.genclikgazetesi.com/hava-durumu-23-aralik-sari-kod-canakkale-edirne-kirklareli/) |
-| 15.40 | [İlber Ortaylı kimdir? Hayatı, eserleri ve mirası](https://www.genclikgazetesi.com/ilber-ortayli-kimdir-hayati-eserleri/) |
-| 15.00 | [GÖKSUR gece dikey atış testini geçti: Sistem ne işe yarıyor?](https://www.genclikgazetesi.com/goksur-gece-dikey-atis-testi-sinop/) |
-| 14.19 | [Konya’da bina çöktü: O gece adım adım neler yaşandı?](https://www.genclikgazetesi.com/konya-karatay-bina-coktu-son-durum/) |
-| 14.00 | [Motorine zam geldi: 22 Aralık benzin, motorin ve LPG fiyatları](https://www.genclikgazetesi.com/motorine-zam-geldi-22-aralik-2026-akaryakit-fiyatlari/) |
-| 13.15 | [Google 2026’yı açıkladı: Türkiye en çok kimleri aradı?](https://www.genclikgazetesi.com/google-2026-en-cok-arananlar-turkiye/) |
-| 12.00 | [Diri fay haritası yenilendi: Fay sayısı 485’ten 700’e çıktı](https://www.genclikgazetesi.com/turkiye-diri-fay-haritasi-2026-fay-sayisi-700/) |
-| 12.00 | [ABD’de kış fırtınası: Yüz binlerce abone elektriksiz, uçuşlar iptal](https://www.genclikgazetesi.com/abd-kis-firtinasi-elektrik-kesintisi-ucus-iptalleri-aralik-2026/) |
-| 10.29 | [Evlilik kredisi 300 bin liraya çıkıyor: 2027 tutarları ve şartlar](https://www.genclikgazetesi.com/evlilik-kredisi-2027-tutar-basvuru-sartlari/) |
-| 10.00 | [ChatGPT Apple Watch’a geldi: Kimler kullanabilir, nasıl kurulur?](https://www.genclikgazetesi.com/chatgpt-apple-watch-nasil-kurulur-kimler-kullanabilir/) |
-| 08.30 | [YÖK yönetmeliği değişti: Engelli adaylar için sınavda yeni kurallar](https://www.genclikgazetesi.com/engelli-adaylar-sinav-yonetmeligi-degisti-2026/) |
-| 07.37 | [Konya’da çöken binanın müteahhidi tutuklandı, can kaybı 3](https://www.genclikgazetesi.com/konya-karatay-coken-bina-son-durum/) |
-| 07.10 | [Türkiye Kupası 5. tur programı: Hangi maç ne zaman, hangi kanalda?](https://www.genclikgazetesi.com/turkiye-kupasi-5-tur-mac-programi-22-24-aralik/) |
-| 07.10 | [Amasra'daki maden kazasında can kaybı 4'e yükseldi](https://www.genclikgazetesi.com/amasra-maden-kazasi-can-kaybi-4-yukseldi/) |
-| 01.48 | [2027 resmî tatiller belli: Bayramlar hangi günlere geliyor?](https://www.genclikgazetesi.com/2027-resmi-tatiller-bayram-gunleri/) |
 
 ## Her gün yeni haber ne zaman gelir?
 
