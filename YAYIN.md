@@ -2,20 +2,21 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (12 haber)
+## 30 Aralık Çarşamba (13 haber)
 
 | Saat | Haber |
 |---|---|
 | 13.00 | ⏳ 400 Darbe: Truffaut’nun çocuklukla hesaplaşması |
 | 12.50 | ⏳ Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu |
 | 12.50 | ⏳ François Truffaut kimdir? Eleştirmenlikten Oscar’a uzanan hayatı |
-| 11.04 | ⏳ MSB: S-400 sistemleri Türkiye’den ayrıldı |
-| 11.01 | ⏳ Zonguldak’ta maden ocağında göçük: 1 işçi hayatını kaybetti |
+| 11.17 | ⏳ Yılbaşı gecesi metro kaça kadar? İstanbul, Ankara, İzmir saatleri |
+| 11.04 | [MSB: S-400 sistemleri Türkiye’den ayrıldı](https://www.genclikgazetesi.com/msb-s400-turkiyeden-ayrildi-30-aralik/) |
+| 11.01 | [Zonguldak’ta maden ocağında göçük: 1 işçi hayatını kaybetti](https://www.genclikgazetesi.com/zonguldak-kilimli-maden-ocagi-gocuk-30-aralik/) |
 | 10.30 | [İşsizlik oranı kasımda yüzde 9,3: TÜİK verisinde sert yükseliş](https://www.genclikgazetesi.com/issizlik-orani-kasim-2026-tuik-yuzde-9-3/) |
 | 10.21 | [Dosya: Akademi’den Köy Enstitüleri’ne, eğitim neyi vaat ediyor?](https://www.genclikgazetesi.com/dosya-egitim-akademiden-koy-enstitulerine/) |
 | 10.00 | [31 Aralık yarım gün mü? 1 Ocak’ta nereler açık, nereler kapalı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-1-ocak-bankalar-acik-mi/) |
 | 09.30 | [Altın geriledi: 30 Aralık 2026 gram, çeyrek, dolar, euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-30-aralik-2026/) |
-| 09.15 | [1 Ocak toplu taşıma ücretsiz mi? Bedava olan beş raylı hat](https://www.genclikgazetesi.com/1-ocak-2027-toplu-tasima-ucretsiz-mi-marmaray-baskentray-izban/) |
+| 09.15 | [1 Ocak toplu taşıma ücretsiz mi? İstanbul’da İBB hatları da bedava](https://www.genclikgazetesi.com/1-ocak-2027-toplu-tasima-ucretsiz-mi-marmaray-baskentray-izban/) |
 | 07.40 | [Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli](https://www.genclikgazetesi.com/bahceli-kibris-mesaji-iki-devletli-cozum/) |
 | 07.00 | [Hasta hakları yönetmeliği değişti: Şikâyete 30 günde karar](https://www.genclikgazetesi.com/hasta-haklari-yonetmeligi-degisti-30-gunde-karar/) |
 
