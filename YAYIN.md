@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 18.40 | ⏳ Ara transfer dönemi 2027 ne zaman başlıyor, ne zaman bitiyor? |
-| 18.26 | ⏳ Satranç spor mu? İstanbul’da Carlsen, Gürel ve 1400 yıllık oyun |
+| 18.40 | [Ara transfer dönemi 2027 ne zaman başlıyor, ne zaman bitiyor?](https://www.genclikgazetesi.com/ara-transfer-donemi-2027-ne-zaman-basliyor-bitiyor/) |
+| 18.26 | [Satranç spor mu? İstanbul’da Carlsen, Gürel ve 1400 yıllık oyun](https://www.genclikgazetesi.com/satranc-spor-mu-tarihcesi-istanbul-carlsen-ediz-gurel/) |
 | 18.00 | [1 Ocak 2027’de neler değişiyor? Kesinleşenler ve bekleyenler](https://www.genclikgazetesi.com/1-ocak-2027-neler-degisiyor-liste/) |
 | 16.12 | [En çok kazandıran meslekler 2026: Liste ne kadar güvenilir?](https://www.genclikgazetesi.com/en-cok-kazandiran-meslekler-2026-liste-guvenilir-mi/) |
 | 15.00 | [Alacabel Tüneli: İlk araçların 30 Aralık’ta geçmesi bekleniyor](https://www.genclikgazetesi.com/alacabel-tuneli-konya-antalya-yolu-30-aralik/) |
