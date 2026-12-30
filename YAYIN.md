@@ -2,12 +2,14 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (17 haber)
+## 30 Aralık Çarşamba (19 haber)
 
 | Saat | Haber |
 |---|---|
 | 15.00 | ⏳ Alacabel Tüneli: İlk araçların bugün geçmesi bekleniyor |
-| 14.00 | ⏳ Öğretmen mazeret ataması: Ön başvuru bugün 16.00’da bitiyor |
+| 14.45 | ⏳ Dönüşüm: Kafka’nın bir aileyi sınayan böcek hikâyesi |
+| 14.36 | ⏳ Franz Kafka kimdir? Sigorta memurluğundan dünya edebiyatına |
+| 14.00 | [Öğretmen mazeret ataması: Ön başvuru bugün 16.00’da bitiyor](https://www.genclikgazetesi.com/ogretmen-mazeret-yer-degistirme-son-basvuru-30-aralik/) |
 | 13.14 | [Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı](https://www.genclikgazetesi.com/isparta-rusvet-operasyonu-beyin-cerrahi-tutuklama/) |
 | 13.13 | [Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması](https://www.genclikgazetesi.com/bosanma-davasi-suresi-agir-kusur-bakan-gurlek-aciklamasi/) |
 | 13.00 | [400 Darbe: Truffaut’nun çocuklukla hesaplaşması](https://www.genclikgazetesi.com/400-darbe-francois-truffaut-film-incelemesi/) |
