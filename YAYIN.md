@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (19 haber)
+## 30 Aralık Çarşamba (20 haber)
 
 | Saat | Haber |
 |---|---|
+| 16.12 | ⏳ En çok kazandıran meslekler 2026: Liste ne kadar güvenilir? |
 | 15.00 | [Alacabel Tüneli: İlk araçların 30 Aralık’ta geçmesi bekleniyor](https://www.genclikgazetesi.com/alacabel-tuneli-konya-antalya-yolu-30-aralik/) |
 | 14.45 | [Dönüşüm: Kafka’nın bir aileyi sınayan böcek hikâyesi](https://www.genclikgazetesi.com/donusum-franz-kafka-kitap-incelemesi/) |
 | 14.36 | [Franz Kafka kimdir? Sigorta memurluğundan dünya edebiyatına](https://www.genclikgazetesi.com/franz-kafka-kimdir-hayati-eserleri/) |
