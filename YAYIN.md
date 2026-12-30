@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 23.14 | ⏳ 31 Aralık’ta okullar tatil mi? Hakkari, Kars ve Muş’ta kar arası |
+| 23.14 | [31 Aralık’ta okullar tatil mi? Hakkari, Kars ve Muş’ta kar arası](https://www.genclikgazetesi.com/31-aralik-okullar-tatil-mi-kar-hakkari-kars-mus/) |
 | 21.30 | [Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek](https://www.genclikgazetesi.com/emekli-zammi-teklifi-meclis-takvimi-en-dusuk-aylik/) |
 | 21.16 | [Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il](https://www.genclikgazetesi.com/yilbasi-gecesi-kar-yagacak-mi-31-aralik-hava-durumu/) |
 | 21.00 | [Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
