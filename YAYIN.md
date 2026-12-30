@@ -9,7 +9,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 13.00 | ⏳ 400 Darbe: Truffaut’nun çocuklukla hesaplaşması |
 | 12.50 | ⏳ Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu |
 | 12.50 | ⏳ François Truffaut kimdir? Eleştirmenlikten Oscar’a uzanan hayatı |
-| 11.17 | ⏳ Yılbaşı gecesi metro kaça kadar? İstanbul, Ankara, İzmir saatleri |
+| 11.17 | [Yılbaşı gecesi metro kaça kadar? İstanbul, Ankara, İzmir saatleri](https://www.genclikgazetesi.com/yilbasi-gecesi-metro-kaca-kadar-istanbul-ankara-izmir/) |
 | 11.04 | [MSB: S-400 sistemleri Türkiye’den ayrıldı](https://www.genclikgazetesi.com/msb-s400-turkiyeden-ayrildi-30-aralik/) |
 | 11.01 | [Zonguldak’ta maden ocağında göçük: 1 işçi hayatını kaybetti](https://www.genclikgazetesi.com/zonguldak-kilimli-maden-ocagi-gocuk-30-aralik/) |
 | 10.30 | [İşsizlik oranı kasımda yüzde 9,3: TÜİK verisinde sert yükseliş](https://www.genclikgazetesi.com/issizlik-orani-kasim-2026-tuik-yuzde-9-3/) |
