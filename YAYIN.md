@@ -2,13 +2,14 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (11 haber)
+## 30 Aralık Çarşamba (12 haber)
 
 | Saat | Haber |
 |---|---|
 | 13.00 | ⏳ 400 Darbe: Truffaut’nun çocuklukla hesaplaşması |
 | 12.50 | ⏳ Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu |
 | 12.50 | ⏳ François Truffaut kimdir? Eleştirmenlikten Oscar’a uzanan hayatı |
+| 11.04 | ⏳ MSB: S-400 sistemleri Türkiye’den ayrıldı |
 | 11.01 | ⏳ Zonguldak’ta maden ocağında göçük: 1 işçi hayatını kaybetti |
 | 10.30 | [İşsizlik oranı kasımda yüzde 9,3: TÜİK verisinde sert yükseliş](https://www.genclikgazetesi.com/issizlik-orani-kasim-2026-tuik-yuzde-9-3/) |
 | 10.21 | [Dosya: Akademi’den Köy Enstitüleri’ne, eğitim neyi vaat ediyor?](https://www.genclikgazetesi.com/dosya-egitim-akademiden-koy-enstitulerine/) |
