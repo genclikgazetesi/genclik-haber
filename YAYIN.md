@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (15 haber)
+## 30 Aralık Çarşamba (16 haber)
 
 | Saat | Haber |
 |---|---|
+| 14.00 | ⏳ Öğretmen mazeret ataması: Ön başvuru bugün 16.00’da bitiyor |
 | 13.14 | [Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı](https://www.genclikgazetesi.com/isparta-rusvet-operasyonu-beyin-cerrahi-tutuklama/) |
 | 13.13 | [Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması](https://www.genclikgazetesi.com/bosanma-davasi-suresi-agir-kusur-bakan-gurlek-aciklamasi/) |
 | 13.00 | [400 Darbe: Truffaut’nun çocuklukla hesaplaşması](https://www.genclikgazetesi.com/400-darbe-francois-truffaut-film-incelemesi/) |
