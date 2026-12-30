@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (5 haber)
+## 30 Aralık Çarşamba (6 haber)
 
 | Saat | Haber |
 |---|---|
-| 10.00 | ⏳ 31 Aralık yarım gün mü? 1 Ocak’ta nereler açık, nereler kapalı |
+| 10.21 | ⏳ Dosya: Akademi’den Köy Enstitüleri’ne, eğitim neyi vaat ediyor? |
+| 10.00 | [31 Aralık yarım gün mü? 1 Ocak’ta nereler açık, nereler kapalı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-1-ocak-bankalar-acik-mi/) |
 | 09.30 | [Altın geriledi: 30 Aralık 2026 gram, çeyrek, dolar, euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-30-aralik-2026/) |
 | 09.15 | [1 Ocak toplu taşıma ücretsiz mi? Bedava olan beş raylı hat](https://www.genclikgazetesi.com/1-ocak-2027-toplu-tasima-ucretsiz-mi-marmaray-baskentray-izban/) |
 | 07.40 | [Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli](https://www.genclikgazetesi.com/bahceli-kibris-mesaji-iki-devletli-cozum/) |
