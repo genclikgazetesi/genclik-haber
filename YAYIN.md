@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (23 haber)
+## 30 Aralık Çarşamba (24 haber)
 
 | Saat | Haber |
 |---|---|
+| 19.16 | ⏳ Somali’deki F-16’lar geri çekildi mi? DMM’den yalanlama |
 | 18.40 | [Ara transfer dönemi 2027 ne zaman başlıyor, ne zaman bitiyor?](https://www.genclikgazetesi.com/ara-transfer-donemi-2027-ne-zaman-basliyor-bitiyor/) |
 | 18.26 | [Satranç spor mu? İstanbul’da Carlsen, Gürel ve 1400 yıllık oyun](https://www.genclikgazetesi.com/satranc-spor-mu-tarihcesi-istanbul-carlsen-ediz-gurel/) |
 | 18.00 | [1 Ocak 2027’de neler değişiyor? Kesinleşenler ve bekleyenler](https://www.genclikgazetesi.com/1-ocak-2027-neler-degisiyor-liste/) |
