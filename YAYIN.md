@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (16 haber)
+## 30 Aralık Çarşamba (17 haber)
 
 | Saat | Haber |
 |---|---|
+| 15.00 | ⏳ Alacabel Tüneli: İlk araçların bugün geçmesi bekleniyor |
 | 14.00 | ⏳ Öğretmen mazeret ataması: Ön başvuru bugün 16.00’da bitiyor |
 | 13.14 | [Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı](https://www.genclikgazetesi.com/isparta-rusvet-operasyonu-beyin-cerrahi-tutuklama/) |
 | 13.13 | [Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması](https://www.genclikgazetesi.com/bosanma-davasi-suresi-agir-kusur-bakan-gurlek-aciklamasi/) |
