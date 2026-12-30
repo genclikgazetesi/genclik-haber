@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.30 | ⏳ Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek |
+| 21.30 | [Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek](https://www.genclikgazetesi.com/emekli-zammi-teklifi-meclis-takvimi-en-dusuk-aylik/) |
 | 21.16 | [Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il](https://www.genclikgazetesi.com/yilbasi-gecesi-kar-yagacak-mi-31-aralik-hava-durumu/) |
 | 21.00 | [Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
 | 19.18 | [Ediz Gürel kimdir? Dünya ikincisi olan genç büyükusta](https://www.genclikgazetesi.com/ediz-gurel-kimdir-satranc-buyukustasi-hayati/) |
