@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (14 haber)
+## 30 Aralık Çarşamba (15 haber)
 
 | Saat | Haber |
 |---|---|
+| 13.14 | ⏳ Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı |
 | 13.13 | ⏳ Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması |
 | 13.00 | [400 Darbe: Truffaut’nun çocuklukla hesaplaşması](https://www.genclikgazetesi.com/400-darbe-francois-truffaut-film-incelemesi/) |
 | 12.50 | [Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu](https://www.genclikgazetesi.com/jean-pierre-leaud-kimdir-hayati-filmleri-odulleri/) |
