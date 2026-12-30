@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 13.14 | ⏳ Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı |
-| 13.13 | ⏳ Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması |
+| 13.14 | [Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı](https://www.genclikgazetesi.com/isparta-rusvet-operasyonu-beyin-cerrahi-tutuklama/) |
+| 13.13 | [Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması](https://www.genclikgazetesi.com/bosanma-davasi-suresi-agir-kusur-bakan-gurlek-aciklamasi/) |
 | 13.00 | [400 Darbe: Truffaut’nun çocuklukla hesaplaşması](https://www.genclikgazetesi.com/400-darbe-francois-truffaut-film-incelemesi/) |
 | 12.50 | [Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu](https://www.genclikgazetesi.com/jean-pierre-leaud-kimdir-hayati-filmleri-odulleri/) |
 | 12.50 | [François Truffaut kimdir? Eleştirmenlikten Oscar’a uzanan hayatı](https://www.genclikgazetesi.com/francois-truffaut-kimdir-hayati-filmleri-elestirileri/) |
