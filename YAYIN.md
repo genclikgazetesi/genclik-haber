@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.40 | ⏳ Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli |
+| 07.40 | [Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli](https://www.genclikgazetesi.com/bahceli-kibris-mesaji-iki-devletli-cozum/) |
 | 07.00 | [Hasta hakları yönetmeliği değişti: Şikâyete 30 günde karar](https://www.genclikgazetesi.com/hasta-haklari-yonetmeligi-degisti-30-gunde-karar/) |
 
 ## 29 Aralık Salı (37 haber)
