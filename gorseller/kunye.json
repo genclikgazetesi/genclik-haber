@@ -280,5 +280,21 @@
   "kaynak": "Own work",
   "uyari_denetimi": "temiz",
   "atlanan": []
+ },
+ "franz-kafka": {
+  "dosya": "Franz Kafka, 1923.jpg",
+  "sahibi": "Unknown photographer",
+  "lisans": "Public domain",
+  "tarih": "between 1923 and 1924 date QS:P,+1923-00-00T00:00:00Z/8,P131",
+  "aciklama": "Last extant portrait photograph of Franz Kafka. It was probably taken in September 1923 at Wertheim Department Store in Berlin.",
+  "boyut": [
+   1992,
+   2656
+  ],
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg",
+  "kosul": "Public domain",
+  "kaynak": "Franz Kafka: Pictures of a Life by Klaus Wagenbach (1984), p. 209 and Kafka Bildarchiv . Photographer not identified. Exhibition Kafka: Making of an Icon , Morgan Library & Museum ( PDF , page 25) Kafka: The Years of Insight by Reiner Stach (2013), fig. 70. Details about the photograph.",
+  "uyari_denetimi": "temiz",
+  "atlanan": []
  }
 }
