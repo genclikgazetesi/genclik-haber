@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (27 haber)
+## 30 Aralık Çarşamba (28 haber)
 
 | Saat | Haber |
 |---|---|
 | 21.30 | ⏳ Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek |
-| 21.00 | ⏳ Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar |
+| 21.16 | ⏳ Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il |
+| 21.00 | [Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
 | 19.18 | [Ediz Gürel kimdir? Dünya finaline çıkan genç büyükusta](https://www.genclikgazetesi.com/ediz-gurel-kimdir-satranc-buyukustasi-hayati/) |
 | 19.16 | [Somali’deki F-16’lar geri çekildi mi? DMM’den yalanlama](https://www.genclikgazetesi.com/somali-f16-geri-cekildi-mi-dmm-aciklamasi/) |
 | 18.40 | [Ara transfer dönemi 2027 ne zaman başlıyor, ne zaman bitiyor?](https://www.genclikgazetesi.com/ara-transfer-donemi-2027-ne-zaman-basliyor-bitiyor/) |
