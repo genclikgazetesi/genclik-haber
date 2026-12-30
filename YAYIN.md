@@ -2,6 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 30 Aralık Çarşamba (2 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.40 | ⏳ Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli |
+| 07.00 | ⏳ Hasta hakları yönetmeliği değişti: Şikâyete 30 günde karar |
+
 ## 29 Aralık Salı (37 haber)
 
 | Saat | Haber |
@@ -199,43 +206,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 07.40 | [Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası](https://www.genclikgazetesi.com/altin-aliminda-5-gram-siniri-var-mi-30-bin-lira/) |
 | 07.23 | [GSS ve Bağ-Kur borcu olana hastane hakkı 2027 sonuna uzadı](https://www.genclikgazetesi.com/gss-bagkur-prim-borcu-olanlar-hastane-2027/) |
 | 07.00 | [2027 doğum yardımı belli oldu: İkinci çocuğa ayda 2.000 lira](https://www.genclikgazetesi.com/2027-dogum-yardimi-ne-kadar-ikinci-cocuk-2000-lira/) |
-
-## 23 Aralık Çarşamba (32 haber)
-
-| Saat | Haber |
-|---|---|
-| 23.08 | [Engelli aylığı ve evde bakım yardımı nasıl alınır? Adım adım](https://www.genclikgazetesi.com/engelli-ayligi-evde-bakim-yardimi-nasil-alinir/) |
-| 22.00 | [Bedelli askerlik ücreti 2027’de ne kadar olacak, kaç maaş edecek?](https://www.genclikgazetesi.com/bedelli-askerlik-ucreti-2027-kac-maas/) |
-| 21.05 | [Cristiano Ronaldo için 1000 gol neden bu kadar önemli?](https://www.genclikgazetesi.com/cristiano-ronaldo-992-gol-1000-gole-kac-gol-kaldi/) |
-| 20.40 | [Ehliyet almak 2027’de kaç lira olacak? Kalem kalem hesap](https://www.genclikgazetesi.com/ehliyet-almak-2027-kac-lira-b-sinifi-harc/) |
-| 20.04 | [Uzman öğretmenlik başvurusu 2027: Tarihler, şartlar, son gün](https://www.genclikgazetesi.com/uzman-ogretmenlik-basvurusu-2027-tarihleri-sartlari/) |
-| 19.00 | [Taşacak Bu Deniz: Konusu, oyuncuları ve 44. bölüm tarihi](https://www.genclikgazetesi.com/tasacak-bu-deniz-konusu-oyunculari-ve-44-bolum-tarihi/) |
-| 18.00 | [Yılbaşında kar yağacak mı? İl il ihtimaller ve son tahmin](https://www.genclikgazetesi.com/yilbasinda-kar-yagacak-mi-2027-il-il-kar-ihtimali/) |
-| 16.43 | [Dosya: Akran zorbalığı artıyor mu, okullarda neyi kaçırıyoruz?](https://www.genclikgazetesi.com/dosya-akran-zorbaligi-okul-siddeti-aileler-ne-yapmali/) |
-| 16.16 | [CIA’nın yusufçuk dronu: 1970’lerin 1 gramlık casusu](https://www.genclikgazetesi.com/cia-yusufcuk-casus-drone-insectothopter/) |
-| 16.01 | [Bursa’da okula bıçak ve baltayla girmek isteyen çocuk tutuklandı](https://www.genclikgazetesi.com/bursa-okula-saldiri-girisimi-14-yasindaki-supheli-tutuklandi/) |
-| 15.40 | [Yılbaşı otobüs biletlerinin yarısı tükendi: İade kuralı ne diyor?](https://www.genclikgazetesi.com/yilbasi-otobus-bileti-2027-yarisi-tukendi-iade-kurali/) |
-| 15.01 | [Emekli zammı Ocak 2027: Oluşan oran ve maaş maaş hesap](https://www.genclikgazetesi.com/emekli-zammi-ocak-2027-memur-maas-hesabi/) |
-| 14.05 | [Müge Anlı’da yapay zekâ doktora âşık kadına yapay zekâlı ikna](https://www.genclikgazetesi.com/muge-anli-yapay-zeka-doktora-asik-kadin-video/) |
-| 13.20 | [5G abone sayısı 48 milyona ulaştı: Bu rakam neyi anlatıyor?](https://www.genclikgazetesi.com/5g-abone-sayisi-48-milyon-btk-verileri/) |
-| 13.00 | [Masumiyet Müzesi dizisi: Konusu, oyuncuları, kaç bölüm?](https://www.genclikgazetesi.com/masumiyet-muzesi-dizisi-konusu-oyunculari-kac-bolum/) |
-| 12.40 | [KYK bursu 2027’de ne kadar olacak? Resmî durum ve hesaplar](https://www.genclikgazetesi.com/kyk-bursu-2027-ne-kadar-olacak-zam-odeme-gunleri/) |
-| 12.24 | [Asgari ücretle kaç çeyrek altın alınıyordu? 1974’ten bugüne](https://www.genclikgazetesi.com/asgari-ucretle-kac-ceyrek-altin-1974-bugun/) |
-| 12.00 | [Grip vakaları artıyor: Bakanlıktan “salgın yok” açıklaması](https://www.genclikgazetesi.com/grip-covid-19-vakalari-artiyor-ne-zaman-hastaneye-gitmeli/) |
-| 11.51 | [Gümüş ve platin fiyatı bugün: Gram kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/gumus-platin-paladyum-gram-fiyati-bugun/) |
-| 11.51 | [Dolar ve euro bugün kaç TL? Sterlin ve frank ne kadar? (23 Aralık)](https://www.genclikgazetesi.com/dolar-euro-bugun-kac-tl-doviz-kurlari/) |
-| 11.51 | [Altın fiyatları bugün: Gram ve çeyrek altın kaç TL? (23 Aralık)](https://www.genclikgazetesi.com/altin-fiyatlari-bugun-gram-ceyrek-altin-kac-tl/) |
-| 11.35 | [Benzine 2,30 lira zam geldi: 24 Aralık akaryakıt fiyatları](https://www.genclikgazetesi.com/benzine-zam-24-aralik-2026-benzin-fiyati/) |
-| 11.32 | [İBB kripto soruşturmasında 14 kişi tutuklandı](https://www.genclikgazetesi.com/ibb-yeni-operasyon-dalgasi-26-gozalti/) |
-| 11.30 | [Paribu’da 13,6 milyon dolarlık kayıp: Para çekme açılıyor](https://www.genclikgazetesi.com/paribu-siber-guvenlik-olayi-para-cekme-islemleri/) |
-| 11.25 | [Yanardağ Silivri’den çıktı, İmamoğlu’nun tutukluluğu sürüyor](https://www.genclikgazetesi.com/casusluk-davasi-savci-imamoglu-yanardag-talebi/) |
-| 11.18 | [Kaslı göğüs için ameliyat oldu, “kadın protezi takıldı” dedi](https://www.genclikgazetesi.com/reciel-xarson-turkiye-gogus-ameliyati-kadin-protezi-iddiasi/) |
-| 09.53 | [Yeni asgari ücretle ne alınır? Ekmekten Togg’a 25 ürün](https://www.genclikgazetesi.com/yeni-asgari-ucretle-ne-alinir-25-urun/) |
-| 09.40 | [2027 çevre cezaları belli oldu: Egzoz ölçümü, gürültü ve çöp](https://www.genclikgazetesi.com/2027-cevre-cezalari-egzoz-olcumu-gurultu-cop/) |
-| 09.00 | [Clint Eastwood 96 yaşında hayatını kaybetti: Kovboydan yönetmene](https://www.genclikgazetesi.com/clint-eastwood-hayatini-kaybetti-kimdir-filmleri/) |
-| 08.25 | [Trump: Erdoğan benim tarafımda, dolayısıyla İsrail’in tarafında](https://www.genclikgazetesi.com/trump-erdogan-benim-tarafimda-israilin-tarafinda/) |
-| 07.40 | [Özel eğitimde ders süresi değişti: 50 dakika kuralı ne getiriyor?](https://www.genclikgazetesi.com/ozel-egitim-ders-suresi-50-dakika-erken-telafi/) |
-| 07.00 | [2027 noter ücretleri belli oldu: Hangi işlem ne kadar olacak?](https://www.genclikgazetesi.com/2027-noter-ucretleri-islem-tarifesi/) |
 
 ## Her gün yeni haber ne zaman gelir?
 
