@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 07.40 | ⏳ Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli |
-| 07.00 | ⏳ Hasta hakları yönetmeliği değişti: Şikâyete 30 günde karar |
+| 07.00 | [Hasta hakları yönetmeliği değişti: Şikâyete 30 günde karar](https://www.genclikgazetesi.com/hasta-haklari-yonetmeligi-degisti-30-gunde-karar/) |
 
 ## 29 Aralık Salı (37 haber)
 
@@ -35,7 +35,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 12.50 | [Thea von Harbou kimdir? Metropolis’i yazan kadın](https://www.genclikgazetesi.com/thea-von-harbou-kimdir-romanlari-senaryolari/) |
 | 12.50 | [Peter Lorre kimdir? M’den Kazablanka’ya bir göçmen](https://www.genclikgazetesi.com/peter-lorre-kimdir-hayati-filmleri-rolleri/) |
 | 12.50 | [Fritz Lang kimdir? Metropolis ve M’nin yönetmeni](https://www.genclikgazetesi.com/fritz-lang-kimdir-hayati-filmleri-metropolis/) |
-| 12.40 | [Kar uyarısı: 30 Aralık’ta 12 ilde yoğun kar, okullar tatil mi?](https://www.genclikgazetesi.com/kar-uyarisi-30-aralik-hangi-illerde-kar-yagacak-okullar-tatil-mi/) |
+| 12.40 | [Kar tatili 30 Aralık: Zara ve Başkale’de okul kararı](https://www.genclikgazetesi.com/kar-uyarisi-30-aralik-hangi-illerde-kar-yagacak-okullar-tatil-mi/) |
 | 12.40 | [Ekmek zammı 2027: 200 gram ekmek kaç lira olacak, karar kimde?](https://www.genclikgazetesi.com/ekmek-zammi-2027-200-gram-ekmek-kac-lira-olacak/) |
 | 11.27 | [Wanda Nara kimdir? Hayatı, programları ve evlilikleri](https://www.genclikgazetesi.com/wanda-nara-kimdir-hayati-programlari/) |
 | 11.27 | [Icardi Gaziantep FK’ye mi gidiyor? En büyük engel transfer yasağı](https://www.genclikgazetesi.com/mauro-icardi-gaziantep-fk-transfer-yasagi/) |
@@ -45,7 +45,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.03 | [İstanbul yılbaşı tedbirleri: 8 ilçede araç yasağı, yollarda son durum](https://www.genclikgazetesi.com/istanbul-yilbasi-tedbirleri-2027-8-ilce-arac-yasagi-kapali-yollar/) |
 | 09.39 | [Arda Güler’in muhteşem başarısı: Altındağ’dan Maradona Ödülü’ne](https://www.genclikgazetesi.com/arda-guler-muhtesem-basarisi-hayat-hikayesi-maradona-odulu/) |
 | 09.33 | [Dosya: Sabit saat uygulaması nedir, kazandırıyor mu, yoruyor mu?](https://www.genclikgazetesi.com/sabit-saat-uygulamasi-nedir-neden-uygulaniyor-faydasi-zarari/) |
-| 09.30 | [Altın, gümüş, dolar ve euro bugün kaç TL? 29 Aralık 2026](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-29-aralik-2026/) |
+| 09.30 | [29 Aralık 2026 altın, gümüş, dolar ve euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-29-aralik-2026/) |
 | 08.28 | [6284 sayılı Kanun nedir? Uzaklaştırma kararı, itiraz ve tartışmalar](https://www.genclikgazetesi.com/6284-sayili-kanun-nedir-uzaklastirma-karari-itiraz/) |
 | 07.40 | [İcra ihalesinde yeni kural: Parayı yatırmayana yüzde 5 ceza](https://www.genclikgazetesi.com/icra-ihalesi-yeni-kurallar-yuzde-5-ceza-teminat/) |
 | 07.03 | [Günde 531 çift boşanıyor: Nafaka, velayet ve davalarda son durum](https://www.genclikgazetesi.com/turkiye-bosanma-oranlari-nafaka-velayet-dava-suresi-2026/) |
