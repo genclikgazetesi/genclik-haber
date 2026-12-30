@@ -8,7 +8,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 |---|---|
 | 15.00 | ⏳ Alacabel Tüneli: İlk araçların bugün geçmesi bekleniyor |
 | 14.45 | ⏳ Dönüşüm: Kafka’nın bir aileyi sınayan böcek hikâyesi |
-| 14.36 | ⏳ Franz Kafka kimdir? Sigorta memurluğundan dünya edebiyatına |
+| 14.36 | [Franz Kafka kimdir? Sigorta memurluğundan dünya edebiyatına](https://www.genclikgazetesi.com/franz-kafka-kimdir-hayati-eserleri/) |
 | 14.00 | [Öğretmen mazeret ataması: Ön başvuru bugün 16.00’da bitiyor](https://www.genclikgazetesi.com/ogretmen-mazeret-yer-degistirme-son-basvuru-30-aralik/) |
 | 13.14 | [Isparta merkezli rüşvet operasyonu: 8 beyin cerrahı tutuklandı](https://www.genclikgazetesi.com/isparta-rusvet-operasyonu-beyin-cerrahi-tutuklama/) |
 | 13.13 | [Boşanmada süreye takılanlar: Bakan Gürlek’ten ağır kusur açıklaması](https://www.genclikgazetesi.com/bosanma-davasi-suresi-agir-kusur-bakan-gurlek-aciklamasi/) |
