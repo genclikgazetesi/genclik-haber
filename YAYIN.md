@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (3 haber)
+## 30 Aralık Çarşamba (4 haber)
 
 | Saat | Haber |
 |---|---|
+| 09.30 | ⏳ Altın geriledi: 30 Aralık 2026 gram, çeyrek, dolar, euro fiyatları |
 | 09.15 | ⏳ 1 Ocak toplu taşıma ücretsiz mi? Bedava olan beş raylı hat |
 | 07.40 | [Bahçeli’den Kıbrıs mesajı: İki devletli yapı kabul edilmeli](https://www.genclikgazetesi.com/bahceli-kibris-mesaji-iki-devletli-cozum/) |
 | 07.00 | [Hasta hakları yönetmeliği değişti: Şikâyete 30 günde karar](https://www.genclikgazetesi.com/hasta-haklari-yonetmeligi-degisti-30-gunde-karar/) |
