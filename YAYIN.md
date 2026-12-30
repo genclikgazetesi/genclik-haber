@@ -7,9 +7,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 21.30 | ⏳ Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek |
-| 21.16 | ⏳ Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il |
+| 21.16 | [Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il](https://www.genclikgazetesi.com/yilbasi-gecesi-kar-yagacak-mi-31-aralik-hava-durumu/) |
 | 21.00 | [Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
-| 19.18 | [Ediz Gürel kimdir? Dünya finaline çıkan genç büyükusta](https://www.genclikgazetesi.com/ediz-gurel-kimdir-satranc-buyukustasi-hayati/) |
+| 19.18 | [Ediz Gürel kimdir? Dünya ikincisi olan genç büyükusta](https://www.genclikgazetesi.com/ediz-gurel-kimdir-satranc-buyukustasi-hayati/) |
 | 19.16 | [Somali’deki F-16’lar geri çekildi mi? DMM’den yalanlama](https://www.genclikgazetesi.com/somali-f16-geri-cekildi-mi-dmm-aciklamasi/) |
 | 18.40 | [Ara transfer dönemi 2027 ne zaman başlıyor, ne zaman bitiyor?](https://www.genclikgazetesi.com/ara-transfer-donemi-2027-ne-zaman-basliyor-bitiyor/) |
 | 18.26 | [Satranç spor mu? İstanbul’da Carlsen, Gürel ve 1400 yıllık oyun](https://www.genclikgazetesi.com/satranc-spor-mu-tarihcesi-istanbul-carlsen-ediz-gurel/) |
@@ -168,7 +168,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 13.00 | [Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev](https://www.genclikgazetesi.com/tokyo-hikayesi-ozu-film-incelemesi/) |
 | 12.23 | [Rekabet Kurumu’ndan 27 restoran ve kahve zincirine soruşturma](https://www.genclikgazetesi.com/rekabet-kurumu-27-restoran-kahve-zinciri-sorusturma/) |
 | 10.30 | [2027’de dava açmak kaç lira? Gider avansı ve bilirkişi ücretleri](https://www.genclikgazetesi.com/2027-dava-masrafi-gider-avansi-bilirkisi-tanik-ucreti/) |
-| 10.01 | [Dünya Satranç Şampiyonası İstanbul’da: Carlsen ne zaman oynuyor?](https://www.genclikgazetesi.com/dunya-satranc-sampiyonasi-istanbul-2026-program-carlsen/) |
+| 10.01 | [Dünya Satranç Şampiyonası İstanbul: Carlsen şampiyon, Gürel ikinci](https://www.genclikgazetesi.com/dunya-satranc-sampiyonasi-istanbul-2026-program-carlsen/) |
 | 07.40 | [13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli?](https://www.genclikgazetesi.com/13-yargi-paketi-meclis-af-infaz-nafaka-son-durum/) |
 | 07.03 | [İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek?](https://www.genclikgazetesi.com/izmir-kentsel-donusum-destegi-2027-hibe-kredi-sartlari/) |
 | 07.03 | [Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti](https://www.genclikgazetesi.com/mersin-camliyayla-soba-zehirlenmesi-4-can-kaybi/) |
