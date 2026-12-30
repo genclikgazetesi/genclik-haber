@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (20 haber)
+## 30 Aralık Çarşamba (21 haber)
 
 | Saat | Haber |
 |---|---|
+| 18.00 | ⏳ 1 Ocak 2027’de neler değişiyor? Kesinleşenler ve bekleyenler |
 | 16.12 | [En çok kazandıran meslekler 2026: Liste ne kadar güvenilir?](https://www.genclikgazetesi.com/en-cok-kazandiran-meslekler-2026-liste-guvenilir-mi/) |
 | 15.00 | [Alacabel Tüneli: İlk araçların 30 Aralık’ta geçmesi bekleniyor](https://www.genclikgazetesi.com/alacabel-tuneli-konya-antalya-yolu-30-aralik/) |
 | 14.45 | [Dönüşüm: Kafka’nın bir aileyi sınayan böcek hikâyesi](https://www.genclikgazetesi.com/donusum-franz-kafka-kitap-incelemesi/) |
