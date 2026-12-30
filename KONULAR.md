@@ -61,7 +61,7 @@ Bir depo benzin asgari ücretin kaçta kaçıydı, 2002'den bugüne; Düğün 20
   4. Yabancı dergiden ya da ilandan taranmış film karesi (ör. Fransız filminin Japon dergisindeki fotoğrafı) kamu malı etiketli olsa da kullanılmaz: karenin hakkı filmin ülkesine göre değerlendirilir.
   5. Fragman: "filmin özgün adı + bande-annonce/trailer officielle + hak sahibi" ile youtube.com'da ayrıca aranır; hak sahibinin kendi kanalındaysa konur (örnek: 400 Darbe, mk2).
 - Yukarıdaki koşullara uymayan afiş, film karesi ve oyuncu fotoğrafı KONMAZ (telif). Kapak: filmin geçtiği yer, eski sinema salonu, film makinesi ya da kamera (Commons, lisansı uygun). Video yalnızca yapımcının, dağıtımcının, festivalin ya da TRT 2'nin resmî kanalından.
-- Etiket: `Kült sinema` + film + yönetmen + ülke. Kategori `kultur-sanat`. Başlık filmin adıyla başlar ("Kirazın Tadı: Kiyarüstemi'nin yolda kurduğu soru" gibi).
+- Etiket: `Kült sinema` + film + yönetmen + ülke + `Film` + `Film izle` (son ikisi bütün film haberlerinde zorunlu, Sercan, 30 Aralık 2026; 3-4 etiket sınırı film haberlerinde geçmez). Kategori `kultur-sanat`. Başlık filmin adıyla başlar ("Kirazın Tadı: Kiyarüstemi'nin yolda kurduğu soru" gibi).
 
 ## Dosya kuralları (22 Aralık 2026, Sercan'ın isteği: akademik düzey)
 Okur akademisyen, araştırmacı ve üniversite öğrencisidir. Yazı gazetenin prestijini taşımalı, karşı yazı yazdıracak kadar iddialı olmalı. Örnek: 2026-12-22-dosya-kapitalizm-tartismasi. Ortaokul-lise düzeyinde tanım, madde madde "savunanlar/karşı çıkanlar" özeti yazma.
