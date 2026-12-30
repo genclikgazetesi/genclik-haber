@@ -196,6 +196,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 ### Pexels'ten gözle seçilenler (numarayla: `"gorsel": {"pexels_id": [35790726], "alt": "...", "aciklama": "Temsilî fotoğraf."}`)
 `pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara 30 gün içinde ikinci kez kullanılmaz (bkz. TEKRAR YOK).
 - Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
+- Para, emekli (İstanbul’da çay bardağı yanında Türk madenî paraları; tanım Pexels sayfasından): 7314473
 - Saat, uyku, yaz saati (çalar saat): 19561331, 19909507
 - Ekmek, fırın: 1118332 (sepette çeşitli ekmekler), 16521891 (tahta üzerinde uzun ekmekler); 18656839 (camında Türk bayrağı olan fırın; Sercan seçti, 29 Aralık 2026); ikisinin tanımı da Pexels sayfasından okundu, insan ve marka yok
 - Akaryakıt, benzin, motorin, ÖTV (araca takılı pompa tabancası, yakın çekim; tanımlar Pexels sayfasından): 28641279, 20500733, 21811094, 11116152, 14437598
