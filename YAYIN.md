@@ -6,9 +6,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 13.00 | ⏳ 400 Darbe: Truffaut’nun çocuklukla hesaplaşması |
-| 12.50 | ⏳ Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu |
-| 12.50 | ⏳ François Truffaut kimdir? Eleştirmenlikten Oscar’a uzanan hayatı |
+| 13.00 | [400 Darbe: Truffaut’nun çocuklukla hesaplaşması](https://www.genclikgazetesi.com/400-darbe-francois-truffaut-film-incelemesi/) |
+| 12.50 | [Jean-Pierre Léaud kimdir? Antoine Doinel’le büyüyen oyuncu](https://www.genclikgazetesi.com/jean-pierre-leaud-kimdir-hayati-filmleri-odulleri/) |
+| 12.50 | [François Truffaut kimdir? Eleştirmenlikten Oscar’a uzanan hayatı](https://www.genclikgazetesi.com/francois-truffaut-kimdir-hayati-filmleri-elestirileri/) |
 | 11.17 | [Yılbaşı gecesi metro kaça kadar? İstanbul, Ankara, İzmir saatleri](https://www.genclikgazetesi.com/yilbasi-gecesi-metro-kaca-kadar-istanbul-ankara-izmir/) |
 | 11.04 | [MSB: S-400 sistemleri Türkiye’den ayrıldı](https://www.genclikgazetesi.com/msb-s400-turkiyeden-ayrildi-30-aralik/) |
 | 11.01 | [Zonguldak’ta maden ocağında göçük: 1 işçi hayatını kaybetti](https://www.genclikgazetesi.com/zonguldak-kilimli-maden-ocagi-gocuk-30-aralik/) |
@@ -143,7 +143,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 21.00 | [Pasaport ve ehliyet harcı 2027: On yıllık pasaport 18 bini aşacak](https://www.genclikgazetesi.com/pasaport-harci-2027-yurt-disi-cikis-harci-ne-kadar/) |
 | 18.40 | [Kimlik ve ehliyet yenileme: 487 bin belgenin süresi yıl sonu doluyor](https://www.genclikgazetesi.com/kimlik-ehliyet-yenileme-31-aralik-son-gun-ucret-2027/) |
 | 18.26 | [12 Kızgın Adam: Çoğunluğa karşı tek bir oyun hikâyesi](https://www.genclikgazetesi.com/12-kizgin-adam-sidney-lumet-film-incelemesi/) |
-| 18.00 | [Sağlık Bakanlığı 29 bin personel alımı: Tercihler 30 Aralık’ta](https://www.genclikgazetesi.com/saglik-bakanligi-29-bin-61-personel-alimi-basvuru-ne-zaman/) |
+| 18.00 | [Sağlık Bakanlığı 29 bin personel alımı: Tercihler başladı](https://www.genclikgazetesi.com/saglik-bakanligi-29-bin-61-personel-alimi-basvuru-ne-zaman/) |
 | 16.57 | [Dosya: Hippiler kimdi, ne istediler, Türkiye’den nasıl geçtiler?](https://www.genclikgazetesi.com/dosya-hippi-kulturu-dunyada-ve-turkiyede-hippiler/) |
 | 16.21 | [Dosya: Türkiye’de kaç memur var, maaşları ekonomiye neye mal oluyor?](https://www.genclikgazetesi.com/dosya-turkiyede-kac-memur-var-maas-yuku/) |
 | 15.14 | [İzmir kimin kalesi? Erdoğan’ın sözleri ve 1950’den bugüne sandık](https://www.genclikgazetesi.com/izmir-kimin-kalesi-erdogan-kadifekale-secim-gecmisi/) |
