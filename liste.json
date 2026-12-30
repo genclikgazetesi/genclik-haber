@@ -139,7 +139,6 @@
 {"id": "2026-12-26-gizle-didim-fok", "surum": 1},
 {"id": "2026-12-26-izmir-kimin-kalesi", "surum": 2},
 {"id": "2026-12-26-dosya-hippi-kulturu", "surum": 1},
-{"id": "2026-12-24-msb-s400-devir-sureci", "surum": 3},
 {"id": "2026-12-26-kimlik-ehliyet-yenileme", "surum": 1},
 {"id": "2026-12-26-kult-12-kizgin-adam", "surum": 2},
 {"id": "2026-12-26-elazig-ogretmen-silah-iddiasi", "surum": 3},
@@ -300,5 +299,6 @@
 {"id": "2026-12-30-francois-truffaut-kimdir", "surum": 1},
 {"id": "2026-12-30-kult-400-darbe", "surum": 1},
 {"id": "2026-12-30-zonguldak-kilimli-maden-gocuk", "surum": 1},
-{"id": "2026-12-30-s400-turkiyeden-ayrildi", "surum": 1}
+{"id": "2026-12-30-s400-turkiyeden-ayrildi", "surum": 1},
+{"id": "2026-12-24-msb-s400-devir-sureci", "surum": 4}
 ]
