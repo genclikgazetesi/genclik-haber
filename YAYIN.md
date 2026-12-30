@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 30 Aralık Çarşamba (6 haber)
+## 30 Aralık Çarşamba (7 haber)
 
 | Saat | Haber |
 |---|---|
+| 10.30 | ⏳ İşsizlik oranı kasımda yüzde 9,3: TÜİK verisinde sert yükseliş |
 | 10.21 | ⏳ Dosya: Akademi’den Köy Enstitüleri’ne, eğitim neyi vaat ediyor? |
 | 10.00 | [31 Aralık yarım gün mü? 1 Ocak’ta nereler açık, nereler kapalı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-1-ocak-bankalar-acik-mi/) |
 | 09.30 | [Altın geriledi: 30 Aralık 2026 gram, çeyrek, dolar, euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-30-aralik-2026/) |
