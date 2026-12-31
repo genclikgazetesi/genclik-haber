@@ -2,13 +2,14 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (10 haber)
+## 31 Aralık Perşembe (11 haber)
 
 | Saat | Haber |
 |---|---|
-| 13.00 | ⏳ Parazit: Bong Joon-ho’nun merdivenlerle kurduğu sınıf haritası |
-| 12.50 | ⏳ Song Kang-ho kimdir? Parazit’in babası, Kore sinemasının yüzü |
-| 12.50 | ⏳ Bong Joon-ho kimdir? Parazit’in yönetmeninin yolculuğu |
+| 13.17 | ⏳ Kırsal kalkınma hibesi 2027: Yatırıma yüzde 70’e kadar destek |
+| 13.00 | [Parazit: Bong Joon-ho’nun merdivenlerle kurduğu sınıf haritası](https://www.genclikgazetesi.com/parazit-bong-joon-ho-film-incelemesi/) |
+| 12.50 | [Song Kang-ho kimdir? Parazit’in babası, Kore sinemasının yüzü](https://www.genclikgazetesi.com/song-kang-ho-kimdir-hayati-filmleri-odulleri/) |
+| 12.50 | [Bong Joon-ho kimdir? Parazit’in yönetmeninin yolculuğu](https://www.genclikgazetesi.com/bong-joon-ho-kimdir-hayati-filmleri-odulleri/) |
 | 10.00 | [İstanbul baraj doluluk oranı yüzde 74: Geçen yılın dört katı](https://www.genclikgazetesi.com/istanbul-baraj-doluluk-orani-31-aralik-2026/) |
 | 09.30 | [Altın yükseldi: 31 Aralık 2026 gram, çeyrek, dolar, euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-31-aralik-2026/) |
 | 09.15 | [Sigaraya zam mı geldi? ÖTV kararı Resmî Gazete’de](https://www.genclikgazetesi.com/sigara-otv-karari-2027-sigaraya-zam-mi-geldi/) |
