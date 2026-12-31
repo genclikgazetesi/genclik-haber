@@ -6,9 +6,9 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 16.16 | ⏳ İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır? |
-| 16.16 | ⏳ Yılbaşı akşamı TV’de ne var? 31 Aralık yayın akışı |
-| 16.16 | ⏳ Trafiğe kapatılacak yollar: İstanbul ve Ankara’da 31 Aralık listesi |
+| 16.16 | [İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır?](https://www.genclikgazetesi.com/influenza-covid-belirtileri-farki-nasil-anlasilir/) |
+| 16.16 | [Yılbaşı akşamı TV’de ne var? 31 Aralık yayın akışı](https://www.genclikgazetesi.com/yilbasi-aksami-tv-de-ne-var-31-aralik-yayin-akisi/) |
+| 16.16 | [Trafiğe kapatılacak yollar: İstanbul ve Ankara’da 31 Aralık listesi](https://www.genclikgazetesi.com/trafige-kapatilacak-yollar-31-aralik-istanbul-ankara/) |
 | 15.16 | [Doğal gaz abonelik ücreti 2027: Güvence bedeli ne kadar oldu?](https://www.genclikgazetesi.com/dogal-gaz-abonelik-ucreti-2027-guvence-bedeli-elektrik/) |
 | 15.00 | [Beşiktaş Bayern’i son anda geçti, Efes’ten Barcelona’ya fark](https://www.genclikgazetesi.com/euroleague-besiktas-bayern-anadolu-efes-barcelona-sonuc/) |
 | 14.45 | [Yüzyıllık Yalnızlık: García Márquez’in bir aileye sığan kıtası](https://www.genclikgazetesi.com/yuzyillik-yalnizlik-marquez-kitap-incelemesi/) |
