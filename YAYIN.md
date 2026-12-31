@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (3 haber)
+## 31 Aralık Perşembe (4 haber)
 
 | Saat | Haber |
 |---|---|
+| 07.47 | ⏳ Serkan Cıva kimdir? Eskipazar Belediye Başkanı’nın hayatı |
 | 07.40 | ⏳ Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi |
-| 07.16 | ⏳ Erzurum otobüs kazası: Tur otobüsü devrildi, 23 kişi öldü |
+| 07.16 | [Erzurum otobüs kazası: Tur otobüsü devrildi, 23 kişi öldü](https://www.genclikgazetesi.com/erzurum-otobus-kazasi-tortum-yolu-23-olu-25-yarali/) |
 | 07.00 | [Milli Piyango yılbaşı çekilişi saat kaçta? İkramiye tablosu](https://www.genclikgazetesi.com/milli-piyango-yilbasi-cekilisi-2027-saat-kacta-ikramiye-tablosu/) |
 
 ## 30 Aralık Çarşamba (29 haber)
