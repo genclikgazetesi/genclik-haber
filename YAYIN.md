@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (21 haber)
+## 31 Aralık Perşembe (22 haber)
 
 | Saat | Haber |
 |---|---|
-| 17.15 | ⏳ Mevduat güvencesi 2027’de 1,6 milyon liraya yükseliyor |
+| 17.32 | ⏳ Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi |
+| 17.15 | [Mevduat güvencesi 2027’de 1,6 milyon liraya yükseliyor](https://www.genclikgazetesi.com/mevduat-guvencesi-2027-1-6-milyon-lira/) |
 | 16.16 | [İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır?](https://www.genclikgazetesi.com/influenza-covid-belirtileri-farki-nasil-anlasilir/) |
 | 16.16 | [Yılbaşı akşamı TV’de ne var? 31 Aralık yayın akışı](https://www.genclikgazetesi.com/yilbasi-aksami-tv-de-ne-var-31-aralik-yayin-akisi/) |
 | 16.16 | [Trafiğe kapatılacak yollar: İstanbul ve Ankara’da 31 Aralık listesi](https://www.genclikgazetesi.com/trafige-kapatilacak-yollar-31-aralik-istanbul-ankara/) |
