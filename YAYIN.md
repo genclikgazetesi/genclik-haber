@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 19.21 | ⏳ Milli Piyango sonuçları 2027: Kazanan numaralar ve ikramiyeler |
+| 19.21 | [Milli Piyango sonuçları 2027: Kazanan numaralar ve ikramiyeler](https://www.genclikgazetesi.com/milli-piyango-sonuclari-2027-yilbasi-cekilisi-kazanan-numaralar/) |
 | 17.32 | [Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi](https://www.genclikgazetesi.com/oldboy-2003-ihtiyar-delikanli-park-chan-wook-film/) |
 | 17.15 | [Mevduat güvencesi 2027’de 1,6 milyon liraya yükseliyor](https://www.genclikgazetesi.com/mevduat-guvencesi-2027-1-6-milyon-lira/) |
 | 16.16 | [İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır?](https://www.genclikgazetesi.com/influenza-covid-belirtileri-farki-nasil-anlasilir/) |
