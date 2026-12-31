@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 15.16 | ⏳ Doğal gaz abonelik ücreti 2027: Güvence bedeli ne kadar oldu? |
+| 15.16 | [Doğal gaz abonelik ücreti 2027: Güvence bedeli ne kadar oldu?](https://www.genclikgazetesi.com/dogal-gaz-abonelik-ucreti-2027-guvence-bedeli-elektrik/) |
 | 15.00 | [Beşiktaş Bayern’i son anda geçti, Efes’ten Barcelona’ya fark](https://www.genclikgazetesi.com/euroleague-besiktas-bayern-anadolu-efes-barcelona-sonuc/) |
 | 14.45 | [Yüzyıllık Yalnızlık: García Márquez’in bir aileye sığan kıtası](https://www.genclikgazetesi.com/yuzyillik-yalnizlik-marquez-kitap-incelemesi/) |
 | 14.35 | [Gabriel García Márquez kimdir? Gazetecilikten Nobel’e hayatı](https://www.genclikgazetesi.com/gabriel-garcia-marquez-kimdir-hayati-romanlari/) |
