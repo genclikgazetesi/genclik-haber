@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.30 | ⏳ Yılbaşında köprü ve otoyollar ücretsiz mi? 1 Ocak 2027 yanıtı |
+| 21.30 | [Yılbaşında köprü ve otoyollar ücretsiz mi? 1 Ocak 2027 yanıtı](https://www.genclikgazetesi.com/yilbasinda-kopru-ve-otoyollar-ucretsiz-mi-1-ocak-2027/) |
 | 21.20 | [2027 gelir vergisi dilimleri açıklandı: İlk sınır 240 bin lira](https://www.genclikgazetesi.com/2027-gelir-vergisi-dilimleri-aciklandi/) |
 | 21.00 | [2026’da en çok kazandıran dolar oldu: Borsa ve altın ne getirdi?](https://www.genclikgazetesi.com/2026-da-en-cok-kazandiran-yatirim-araci-dolar-borsa-kiyaslamasi/) |
 | 19.21 | [Milli Piyango sonuçları 2027: Kazanan numaralar ve ikramiyeler](https://www.genclikgazetesi.com/milli-piyango-sonuclari-2027-yilbasi-cekilisi-kazanan-numaralar/) |
