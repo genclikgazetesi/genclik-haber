@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (25 haber)
+## 31 Aralık Perşembe (26 haber)
 
 | Saat | Haber |
 |---|---|
 | 21.30 | ⏳ Yılbaşında köprü ve otoyollar ücretsiz mi? 1 Ocak 2027 yanıtı |
+| 21.20 | ⏳ 2027 gelir vergisi dilimleri açıklandı: İlk sınır 240 bin lira |
 | 21.00 | [2026’da en çok kazandıran dolar oldu: Borsa ve altın ne getirdi?](https://www.genclikgazetesi.com/2026-da-en-cok-kazandiran-yatirim-araci-dolar-borsa-kiyaslamasi/) |
 | 19.21 | [Milli Piyango sonuçları 2027: Kazanan numaralar ve ikramiyeler](https://www.genclikgazetesi.com/milli-piyango-sonuclari-2027-yilbasi-cekilisi-kazanan-numaralar/) |
 | 17.32 | [Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi](https://www.genclikgazetesi.com/oldboy-2003-ihtiyar-delikanli-park-chan-wook-film/) |
@@ -151,7 +152,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 20.57 | [Acun Ilıcalı kimdir? Spor muhabirliğinden Premier Lig’e](https://www.genclikgazetesi.com/acun-ilicali-kimdir-hayati-kariyeri-hull-city/) |
 | 19.24 | [Celâl Şengör Çanakkale’deki söyleşisinde neden protesto edildi?](https://www.genclikgazetesi.com/celal-sengor-canakkale-soylesi-ogrenci-protestosu/) |
 | 19.24 | [Celâl Şengör kimdir? Hayatı, çalışmaları ve kitapları](https://www.genclikgazetesi.com/celal-sengor-kimdir-hayati-calismalari-kitaplari/) |
-| 18.40 | [IMEI kayıt ücreti 2027: 31 Aralık’ı kaçırana 15 bin lira fark](https://www.genclikgazetesi.com/imei-kayit-ucreti-2027-yurt-disi-telefon-31-aralik/) |
+| 18.40 | [IMEI kayıt ücreti 2027 belli oldu: 69 bin 358 lira](https://www.genclikgazetesi.com/imei-kayit-ucreti-2027-yurt-disi-telefon-31-aralik/) |
 | 18.24 | [Özel hastanede doğum ücretine iade: 46 bin lira geri ödenecek](https://www.genclikgazetesi.com/ozel-hastane-dogum-ucreti-iadesi-46-bin-lira-hakem-heyeti/) |
 | 18.00 | [28 Aralık’ta okullar tatil mi? Konya, Isparta ve Van’daki kararlar](https://www.genclikgazetesi.com/28-aralik-pazartesi-okullar-tatil-mi-kar-tatili/) |
 | 15.06 | [Dostoyevski kimdir? İdam meydanından dünya edebiyatına](https://www.genclikgazetesi.com/dostoyevski-kimdir-hayati-romanlari/) |
@@ -186,7 +187,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 21.39 | [Elazığ’da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı](https://www.genclikgazetesi.com/elazig-sinifa-silah-iddiasi-ogretmen-aciga-alindi/) |
 | 21.30 | [Sahte içki nasıl anlaşılır? Belirtiler 24 saat gecikebiliyor](https://www.genclikgazetesi.com/sahte-icki-nasil-anlasilir-metil-alkol-belirtileri/) |
 | 21.11 | [Dosya: Spinoza’nın felsefesi, kaynakları, karşıtları ve kitapları](https://www.genclikgazetesi.com/spinoza-felsefesi-dosyasi-kitaplari-filmleri/) |
-| 21.00 | [Pasaport ve ehliyet harcı 2027: On yıllık pasaport 18 bini aşacak](https://www.genclikgazetesi.com/pasaport-harci-2027-yurt-disi-cikis-harci-ne-kadar/) |
+| 21.00 | [Pasaport ve ehliyet harcı 2027 belli oldu: 10 yıllık 18.869 lira](https://www.genclikgazetesi.com/pasaport-harci-2027-yurt-disi-cikis-harci-ne-kadar/) |
 | 18.40 | [Kimlik ve ehliyet yenileme: 487 bin belgenin süresi yıl sonu doluyor](https://www.genclikgazetesi.com/kimlik-ehliyet-yenileme-31-aralik-son-gun-ucret-2027/) |
 | 18.26 | [12 Kızgın Adam: Çoğunluğa karşı tek bir oyun hikâyesi](https://www.genclikgazetesi.com/12-kizgin-adam-sidney-lumet-film-incelemesi/) |
 | 18.00 | [Sağlık Bakanlığı 29 bin personel alımı: Tercihler başladı](https://www.genclikgazetesi.com/saglik-bakanligi-29-bin-61-personel-alimi-basvuru-ne-zaman/) |
