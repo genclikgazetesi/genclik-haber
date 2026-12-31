@@ -303,7 +303,6 @@
 {"id": "2026-12-30-kult-400-darbe", "surum": 4},
 {"id": "2026-12-30-franz-kafka-kimdir", "surum": 1},
 {"id": "2026-12-30-kitap-donusum", "surum": 1},
-{"id": "2026-12-30-alacabel-tuneli", "surum": 2},
 {"id": "2026-12-30-piyasa-sabah", "surum": 2},
 {"id": "2026-12-30-en-cok-kazandiran-meslekler", "surum": 2},
 {"id": "2026-12-30-ogretmen-mazeret-atamasi", "surum": 3},
@@ -319,5 +318,7 @@
 {"id": "2026-12-30-motorine-indirim", "surum": 2},
 {"id": "2026-12-31-milli-piyango-yilbasi-cekilisi", "surum": 1},
 {"id": "2026-12-30-31-aralik-okullar-tatil-kar", "surum": 3},
-{"id": "2026-12-31-ozel-af-cagrisi", "surum": 1}
+{"id": "2026-12-31-ozel-af-cagrisi", "surum": 1},
+{"id": "2026-12-31-erzurum-tortum-tur-otobusu-kazasi", "surum": 1},
+{"id": "2026-12-30-alacabel-tuneli", "surum": 3}
 ]
