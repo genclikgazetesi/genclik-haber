@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (11 haber)
+## 31 Aralık Perşembe (12 haber)
 
 | Saat | Haber |
 |---|---|
-| 13.17 | ⏳ Kırsal kalkınma hibesi 2027: Yatırıma yüzde 70’e kadar destek |
+| 13.40 | ⏳ Kara Kuvvetleri 50 bin personel alımı: KPSS şartı yok |
+| 13.17 | [Kırsal kalkınma hibesi 2027: Yatırıma yüzde 70’e kadar destek](https://www.genclikgazetesi.com/kirsal-kalkinma-hibesi-2027-basvuru-yuzde-70/) |
 | 13.00 | [Parazit: Bong Joon-ho’nun merdivenlerle kurduğu sınıf haritası](https://www.genclikgazetesi.com/parazit-bong-joon-ho-film-incelemesi/) |
 | 12.50 | [Song Kang-ho kimdir? Parazit’in babası, Kore sinemasının yüzü](https://www.genclikgazetesi.com/song-kang-ho-kimdir-hayati-filmleri-odulleri/) |
 | 12.50 | [Bong Joon-ho kimdir? Parazit’in yönetmeninin yolculuğu](https://www.genclikgazetesi.com/bong-joon-ho-kimdir-hayati-filmleri-odulleri/) |
