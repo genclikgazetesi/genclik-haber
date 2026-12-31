@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.47 | ⏳ Serkan Cıva kimdir? Eskipazar Belediye Başkanı’nın hayatı |
-| 07.40 | ⏳ Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi |
+| 07.47 | [Serkan Cıva kimdir? Eskipazar Belediye Başkanı’nın hayatı](https://www.genclikgazetesi.com/serkan-civa-kimdir-eskipazar-belediye-baskani-hayati/) |
+| 07.40 | [Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi](https://www.genclikgazetesi.com/ozgur-ozel-af-cagrisi-toplumsal-mutabakat-2027-secim/) |
 | 07.16 | [Erzurum otobüs kazası: Tur otobüsü devrildi, 23 kişi öldü](https://www.genclikgazetesi.com/erzurum-otobus-kazasi-tortum-yolu-23-olu-25-yarali/) |
 | 07.00 | [Milli Piyango yılbaşı çekilişi saat kaçta? İkramiye tablosu](https://www.genclikgazetesi.com/milli-piyango-yilbasi-cekilisi-2027-saat-kacta-ikramiye-tablosu/) |
 
