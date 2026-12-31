@@ -6,11 +6,11 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 23.16 | ⏳ 2027 stopaj oranları: Mevduat değişmedi, tahvilde vergi yine sıfır |
+| 23.16 | [2027 stopaj oranları: Mevduat değişmedi, tahvilde vergi yine sıfır](https://www.genclikgazetesi.com/2027-stopaj-oranlari-mevduat-tahvil-bono/) |
 | 21.30 | [Yılbaşında köprü ve otoyollar ücretsiz mi? 1 Ocak 2027 yanıtı](https://www.genclikgazetesi.com/yilbasinda-kopru-ve-otoyollar-ucretsiz-mi-1-ocak-2027/) |
 | 21.20 | [2027 gelir vergisi dilimleri açıklandı: İlk sınır 240 bin lira](https://www.genclikgazetesi.com/2027-gelir-vergisi-dilimleri-aciklandi/) |
 | 21.00 | [2026’da en çok kazandıran dolar oldu: Borsa ve altın ne getirdi?](https://www.genclikgazetesi.com/2026-da-en-cok-kazandiran-yatirim-araci-dolar-borsa-kiyaslamasi/) |
-| 19.21 | [Milli Piyango sonuçları 2027: Kazanan numaralar ve ikramiyeler](https://www.genclikgazetesi.com/milli-piyango-sonuclari-2027-yilbasi-cekilisi-kazanan-numaralar/) |
+| 19.21 | [Milli Piyango sonuçları: Büyük ikramiye 3647539 numaraya çıktı](https://www.genclikgazetesi.com/milli-piyango-sonuclari-2027-yilbasi-cekilisi-kazanan-numaralar/) |
 | 17.32 | [Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi](https://www.genclikgazetesi.com/oldboy-2003-ihtiyar-delikanli-park-chan-wook-film/) |
 | 17.15 | [Mevduat güvencesi 2027’de 1,6 milyon liraya yükseliyor](https://www.genclikgazetesi.com/mevduat-guvencesi-2027-1-6-milyon-lira/) |
 | 16.16 | [İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır?](https://www.genclikgazetesi.com/influenza-covid-belirtileri-farki-nasil-anlasilir/) |
