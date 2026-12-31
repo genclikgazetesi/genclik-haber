@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 17.32 | ⏳ Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi |
+| 17.32 | [Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi](https://www.genclikgazetesi.com/oldboy-2003-ihtiyar-delikanli-park-chan-wook-film/) |
 | 17.15 | [Mevduat güvencesi 2027’de 1,6 milyon liraya yükseliyor](https://www.genclikgazetesi.com/mevduat-guvencesi-2027-1-6-milyon-lira/) |
 | 16.16 | [İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır?](https://www.genclikgazetesi.com/influenza-covid-belirtileri-farki-nasil-anlasilir/) |
 | 16.16 | [Yılbaşı akşamı TV’de ne var? 31 Aralık yayın akışı](https://www.genclikgazetesi.com/yilbasi-aksami-tv-de-ne-var-31-aralik-yayin-akisi/) |
