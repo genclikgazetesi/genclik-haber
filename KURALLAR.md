@@ -207,6 +207,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Bankamatik, emekli promosyonu, banka (bankamatik başında adam silüeti, Kastamonu Cide; Sercan seçti, 27 Aralık 2026): 20374573
 - Pazar, gıda fiyatı, enflasyon, tüketici: 36856578, 36856580, 37310871, 30931742, 25033572, 35206309, 30931726, 24906755, 15818123
 - Yağmur, hava durumu (İstanbul): 7971274 (İstiklal ve tramvay), 40378030, 7635646, 33411997, 34267924, 19207646
+- Kar, köy sokağı (Kars, taş evler, Ocak 2025; tanım Pexels sayfasından): 30475762
 - Sel, su baskını: 28447757, 28447763, 14562092, 17682749
 - Trafik kazası (yalnız araç, insan yok): 2265634 (kırık cam), 11627918 (hasarlı araç ve şerit), 28443036, 29879066
 - Hastane, sağlık sistemi (boş koridor, oda): 29948395, 5203594, 38816564, 11660581, 11660582, 19921278, 7380355, 11782003
