@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (1 haber)
+## 31 Aralık Perşembe (2 haber)
 
 | Saat | Haber |
 |---|---|
+| 07.40 | ⏳ Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi |
 | 07.00 | ⏳ Milli Piyango yılbaşı çekilişi saat kaçta? İkramiye tablosu |
 
 ## 30 Aralık Çarşamba (29 haber)
