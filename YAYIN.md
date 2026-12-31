@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (4 haber)
+## 31 Aralık Perşembe (5 haber)
 
 | Saat | Haber |
 |---|---|
+| 09.15 | ⏳ Sigaraya zam mı geldi? ÖTV kararı Resmî Gazete’de |
 | 07.47 | [Serkan Cıva kimdir? Eskipazar Belediye Başkanı’nın hayatı](https://www.genclikgazetesi.com/serkan-civa-kimdir-eskipazar-belediye-baskani-hayati/) |
 | 07.40 | [Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi](https://www.genclikgazetesi.com/ozgur-ozel-af-cagrisi-toplumsal-mutabakat-2027-secim/) |
 | 07.16 | [Erzurum otobüs kazası: Tur otobüsü devrildi, 23 kişi öldü](https://www.genclikgazetesi.com/erzurum-otobus-kazasi-tortum-yolu-23-olu-25-yarali/) |
@@ -65,7 +66,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 14.35 | [Ahmet Hamdi Tanpınar kimdir? Okurunu geç bulan romancı](https://www.genclikgazetesi.com/ahmet-hamdi-tanpinar-kimdir-hayati-eserleri/) |
 | 14.17 | [Gıda etiketlerinde yeni dönem 1 Ocak’ta: Raflarda neler değişecek?](https://www.genclikgazetesi.com/gida-etiketlerinde-yeni-donem-1-ocak-2027/) |
 | 14.07 | [Son seçim anketleri: Aralık 2026’da 11 şirketin sonucu yan yana](https://www.genclikgazetesi.com/son-secim-anketleri-aralik-2026-partilerin-oy-oranlari/) |
-| 14.03 | [Akaryakıta ÖTV zammı ocakta gelecek mi? Litrede 2 liralık hesap](https://www.genclikgazetesi.com/akaryakit-otv-zammi-ocak-2027-benzin-motorin/) |
+| 14.03 | [Akaryakıta ÖTV zammı iptal: Ocakta otomatik artış yapılmayacak](https://www.genclikgazetesi.com/akaryakit-otv-zammi-ocak-2027-benzin-motorin/) |
 | 13.30 | [SRC kurye belgesi süresi uzatıldı: Yeni son tarih 1 Temmuz 2027](https://www.genclikgazetesi.com/src-kurye-belgesi-suresi-uzatildi-1-temmuz-2027/) |
 | 13.00 | [M (1931): Fritz Lang’ın bir ıslıkla kurduğu korku](https://www.genclikgazetesi.com/m-1931-fritz-lang-film-incelemesi/) |
 | 12.50 | [Thea von Harbou kimdir? Metropolis’i yazan kadın](https://www.genclikgazetesi.com/thea-von-harbou-kimdir-romanlari-senaryolari/) |
