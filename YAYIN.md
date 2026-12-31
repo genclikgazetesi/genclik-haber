@@ -2,10 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (17 haber)
+## 31 Aralık Perşembe (20 haber)
 
 | Saat | Haber |
 |---|---|
+| 16.16 | ⏳ İnfluenza ve Covid belirtileri: Fark nasıl anlaşılır? |
+| 16.16 | ⏳ Yılbaşı akşamı TV’de ne var? 31 Aralık yayın akışı |
+| 16.16 | ⏳ Trafiğe kapatılacak yollar: İstanbul ve Ankara’da 31 Aralık listesi |
 | 15.16 | [Doğal gaz abonelik ücreti 2027: Güvence bedeli ne kadar oldu?](https://www.genclikgazetesi.com/dogal-gaz-abonelik-ucreti-2027-guvence-bedeli-elektrik/) |
 | 15.00 | [Beşiktaş Bayern’i son anda geçti, Efes’ten Barcelona’ya fark](https://www.genclikgazetesi.com/euroleague-besiktas-bayern-anadolu-efes-barcelona-sonuc/) |
 | 14.45 | [Yüzyıllık Yalnızlık: García Márquez’in bir aileye sığan kıtası](https://www.genclikgazetesi.com/yuzyillik-yalnizlik-marquez-kitap-incelemesi/) |
