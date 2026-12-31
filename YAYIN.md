@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (23 haber)
+## 31 Aralık Perşembe (25 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.30 | ⏳ Yılbaşında köprü ve otoyollar ücretsiz mi? 1 Ocak 2027 yanıtı |
+| 21.00 | ⏳ 2026’da en çok kazandıran dolar oldu: Borsa ve altın ne getirdi? |
 | 19.21 | [Milli Piyango sonuçları 2027: Kazanan numaralar ve ikramiyeler](https://www.genclikgazetesi.com/milli-piyango-sonuclari-2027-yilbasi-cekilisi-kazanan-numaralar/) |
 | 17.32 | [Oldboy: Park Chan-wook’un intikamı soruya çeviren filmi](https://www.genclikgazetesi.com/oldboy-2003-ihtiyar-delikanli-park-chan-wook-film/) |
 | 17.15 | [Mevduat güvencesi 2027’de 1,6 milyon liraya yükseliyor](https://www.genclikgazetesi.com/mevduat-guvencesi-2027-1-6-milyon-lira/) |
