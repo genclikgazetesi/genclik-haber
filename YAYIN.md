@@ -2,11 +2,17 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 31 Aralık Perşembe (1 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.00 | ⏳ Milli Piyango yılbaşı çekilişi saat kaçta? İkramiye tablosu |
+
 ## 30 Aralık Çarşamba (29 haber)
 
 | Saat | Haber |
 |---|---|
-| 23.14 | [31 Aralık’ta okullar tatil mi? Hakkari, Kars ve Muş’ta kar arası](https://www.genclikgazetesi.com/31-aralik-okullar-tatil-mi-kar-hakkari-kars-mus/) |
+| 23.14 | [31 Aralık’ta okullar tatil mi? Kar arası verilen il ve ilçeler](https://www.genclikgazetesi.com/31-aralik-okullar-tatil-mi-kar-hakkari-kars-mus/) |
 | 21.30 | [Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek](https://www.genclikgazetesi.com/emekli-zammi-teklifi-meclis-takvimi-en-dusuk-aylik/) |
 | 21.16 | [Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il](https://www.genclikgazetesi.com/yilbasi-gecesi-kar-yagacak-mi-31-aralik-hava-durumu/) |
 | 21.00 | [Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
@@ -202,37 +208,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
 | 07.23 | [AFAD’da deprem ve müdahale genel müdürleri görevden alındı](https://www.genclikgazetesi.com/afad-gorevden-alma-orhan-tatar/) |
 | 07.00 | [İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok](https://www.genclikgazetesi.com/ikinci-el-arac-6-ay-6-bin-km-kurali-4-aya-indi/) |
-
-## 24 Aralık Perşembe (26 haber)
-
-| Saat | Haber |
-|---|---|
-| 23.25 | [Kredi kartı limit indirimi kaldırıldı: BDDK’dan yeni karar](https://www.genclikgazetesi.com/bddk-kredi-karti-limit-indirimi-kaldirildi/) |
-| 22.40 | [Gıda takviyelerine barkod ve prospektüs geliyor: Neler değişecek?](https://www.genclikgazetesi.com/gida-takviyesi-barkod-prospektus-duzenlemesi-2027/) |
-| 22.00 | [Parsel Sorgu’ya e-Devlet şartı geldi: Giriş nasıl yapılıyor?](https://www.genclikgazetesi.com/parsel-sorgu-e-devlet-girisi-nasil-yapilir/) |
-| 21.00 | [Motokuryelere yüzde 30 zam: 158 bin liranın ne kadarı kalıyor?](https://www.genclikgazetesi.com/motokurye-paket-basi-ucret-zam-esnaf-kurye-kazanci/) |
-| 20.30 | [Prekarya nedir? Genç güvencesizler ve geleceğe bakışları](https://www.genclikgazetesi.com/prekarya-nedir-genc-guvencesizler-dosyasi/) |
-| 20.00 | [KPSS 2026/2 tercihleri bu gece bitiyor: 3.778 kadro için son saatler](https://www.genclikgazetesi.com/kpss-2026-2-tercihleri-ne-zaman-bitiyor-sonuclar/) |
-| 19.21 | [Project Hail Mary neden bu kadar çok okundu? Sürprizbozansız dosya](https://www.genclikgazetesi.com/project-hail-mary-kurtulus-projesi-kitap-dosyasi/) |
-| 18.40 | [Araç kiralama 2027’de değişiyor: Depozito, iptal ve kilometre](https://www.genclikgazetesi.com/arac-kiralama-2027-depozito-iptal-kilometre-siniri/) |
-| 18.00 | [KAAN P1 ilk uçuşunda 10 bin feet irtifaya ulaştı](https://www.genclikgazetesi.com/kaan-p1-ilk-ucus-ikinci-prototip/) |
-| 17.00 | [Kirazın Tadı: Kiyarüstemi’nin yolda kurduğu soru](https://www.genclikgazetesi.com/kirazin-tadi-kiyarustemi-film-incelemesi/) |
-| 15.40 | [Uçakta powerbank kuralı değişiyor: 100 Wh kaç mAh ediyor?](https://www.genclikgazetesi.com/ucakta-powerbank-kurali-2027-100-wh-kac-mah/) |
-| 15.37 | [Richarlison Trabzonspor’da: Kariyeri ve takıma katacakları](https://www.genclikgazetesi.com/richarlison-trabzonspor-kimdir-kariyeri-sozlesmesi/) |
-| 15.25 | [Hopa’da otel inşaatında iskele çöktü: 2 işçi hayatını kaybetti](https://www.genclikgazetesi.com/hopa-otel-insaati-iskele-coktu/) |
-| 13.36 | [Einstein zeki mi, deli mi? Dehanın ve efsanelerin dosyası](https://www.genclikgazetesi.com/einstein-zeki-mi-deli-mi-basarisi-ne/) |
-| 13.25 | [Endonezya, Türkiye’den S-400 alacağı haberlerini yalanladı](https://www.genclikgazetesi.com/msb-s400-sahipliginden-cikma-sureci/) |
-| 12.40 | [31 Aralık yarım gün mü? Yılbaşında çalışana ek ücret hesabı](https://www.genclikgazetesi.com/31-aralik-yarim-gun-mu-yilbasinda-calisana-ucret/) |
-| 12.20 | [Türkiye’de doğum oranı neden düşüyor? 100 yılın nüfus dosyası](https://www.genclikgazetesi.com/turkiyede-dogum-orani-neden-dusuyor-nufus-dosyasi/) |
-| 12.00 | [Cam balkon yaptıracaklara 4 yeni şart: Ruhsat ve komşu onayı](https://www.genclikgazetesi.com/cam-balkon-yeni-sartlar-ruhsat-komsu-onayi/) |
-| 10.37 | [Elon Musk kimdir? “2027 çok tuhaf geçecek” derken neyi kastetti?](https://www.genclikgazetesi.com/elon-musk-kimdir-2027-cok-tuhaf-gececek-ne-demek-istedi/) |
-| 09.40 | [Michael Jordan neden NBA efsanesi? Hayatı, rekorları, filmleri](https://www.genclikgazetesi.com/michael-jordan-neden-nba-efsanesi-hayati-rekorlari-filmleri/) |
-| 09.40 | [Süper Ay bu akşam saat kaçta? 24 Aralık için il il doğuş saatleri](https://www.genclikgazetesi.com/super-ay-24-aralik-2026-saat-kacta-soguk-ay/) |
-| 09.24 | [Peru’da toprak kayması: Can kaybı 61’e yükseldi](https://www.genclikgazetesi.com/peru-toprak-kaymasi-puno-san-gaban/) |
-| 09.00 | [Askerlik ve doğum borçlanması zamlanıyor: Son gün 31 Aralık](https://www.genclikgazetesi.com/askerlik-dogum-borclanmasi-2027-ne-kadar-son-gun-31-aralik/) |
-| 07.40 | [Altın alımında 5 gram sınırı var mı? 30 bin lira kuralı ve cezası](https://www.genclikgazetesi.com/altin-aliminda-5-gram-siniri-var-mi-30-bin-lira/) |
-| 07.23 | [GSS ve Bağ-Kur borcu olana hastane hakkı 2027 sonuna uzadı](https://www.genclikgazetesi.com/gss-bagkur-prim-borcu-olanlar-hastane-2027/) |
-| 07.00 | [2027 doğum yardımı belli oldu: İkinci çocuğa ayda 2.000 lira](https://www.genclikgazetesi.com/2027-dogum-yardimi-ne-kadar-ikinci-cocuk-2000-lira/) |
 
 ## Her gün yeni haber ne zaman gelir?
 
