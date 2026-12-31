@@ -2,12 +2,14 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (14 haber)
+## 31 Aralık Perşembe (16 haber)
 
 | Saat | Haber |
 |---|---|
 | 15.00 | ⏳ Beşiktaş Bayern’i son anda geçti, Efes’ten Barcelona’ya fark |
-| 14.00 | ⏳ 2027 yeni yıl mesajları: Liderler seçim ve süreç için ne dedi? |
+| 14.45 | ⏳ Yüzyıllık Yalnızlık: García Márquez’in bir aileye sığan kıtası |
+| 14.35 | ⏳ Gabriel García Márquez kimdir? Gazetecilikten Nobel’e hayatı |
+| 14.00 | [2027 yeni yıl mesajları: Liderler seçim ve süreç için ne dedi?](https://www.genclikgazetesi.com/2027-yeni-yil-mesajlari-liderler-ne-dedi/) |
 | 13.40 | [Kara Kuvvetleri 50 bin personel alımı: KPSS şartı yok](https://www.genclikgazetesi.com/kara-kuvvetleri-50-bin-personel-alimi-2027-basvuru/) |
 | 13.17 | [Kırsal kalkınma hibesi 2027: Yatırıma yüzde 70’e kadar destek](https://www.genclikgazetesi.com/kirsal-kalkinma-hibesi-2027-basvuru-yuzde-70/) |
 | 13.00 | [Parazit: Bong Joon-ho’nun merdivenlerle kurduğu sınıf haritası](https://www.genclikgazetesi.com/parazit-bong-joon-ho-film-incelemesi/) |
