@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (6 haber)
+## 31 Aralık Perşembe (7 haber)
 
 | Saat | Haber |
 |---|---|
-| 09.30 | ⏳ Altın yükseldi: 31 Aralık 2026 gram, çeyrek, dolar, euro fiyatları |
-| 09.15 | ⏳ Sigaraya zam mı geldi? ÖTV kararı Resmî Gazete’de |
+| 10.00 | ⏳ İstanbul baraj doluluk oranı yüzde 74: Geçen yılın dört katı |
+| 09.30 | [Altın yükseldi: 31 Aralık 2026 gram, çeyrek, dolar, euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-31-aralik-2026/) |
+| 09.15 | [Sigaraya zam mı geldi? ÖTV kararı Resmî Gazete’de](https://www.genclikgazetesi.com/sigara-otv-karari-2027-sigaraya-zam-mi-geldi/) |
 | 07.47 | [Serkan Cıva kimdir? Eskipazar Belediye Başkanı’nın hayatı](https://www.genclikgazetesi.com/serkan-civa-kimdir-eskipazar-belediye-baskani-hayati/) |
 | 07.40 | [Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi](https://www.genclikgazetesi.com/ozgur-ozel-af-cagrisi-toplumsal-mutabakat-2027-secim/) |
 | 07.16 | [Erzurum otobüs kazası: Tur otobüsü devrildi, 23 kişi öldü](https://www.genclikgazetesi.com/erzurum-otobus-kazasi-tortum-yolu-23-olu-25-yarali/) |
