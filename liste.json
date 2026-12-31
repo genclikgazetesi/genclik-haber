@@ -307,7 +307,6 @@
 {"id": "2026-12-31-ozel-af-cagrisi", "surum": 1},
 {"id": "2026-12-30-alacabel-tuneli", "surum": 3},
 {"id": "2026-12-31-serkan-civa-kimdir", "surum": 1},
-{"id": "2026-12-31-milli-piyango-yilbasi-cekilisi", "surum": 2},
 {"id": "2026-12-31-sigara-otv-karari", "surum": 1},
 {"id": "2026-12-29-akaryakit-otv-zammi-ocak-2027", "surum": 3},
 {"id": "2026-12-31-piyasa-sabah", "surum": 1},
@@ -340,5 +339,6 @@
 {"id": "2026-12-31-kult-parazit", "surum": 2},
 {"id": "2026-12-31-kult-oldboy", "surum": 3},
 {"id": "2026-12-24-kaan-p1-ilk-ucus", "surum": 4},
-{"id": "2026-12-31-milli-piyango-sonuclari", "surum": 1}
+{"id": "2026-12-31-milli-piyango-sonuclari", "surum": 2},
+{"id": "2026-12-31-milli-piyango-yilbasi-cekilisi", "surum": 3}
 ]
