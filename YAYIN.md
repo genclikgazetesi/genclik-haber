@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 31 Aralık Perşembe (5 haber)
+## 31 Aralık Perşembe (6 haber)
 
 | Saat | Haber |
 |---|---|
+| 09.30 | ⏳ Altın yükseldi: 31 Aralık 2026 gram, çeyrek, dolar, euro fiyatları |
 | 09.15 | ⏳ Sigaraya zam mı geldi? ÖTV kararı Resmî Gazete’de |
 | 07.47 | [Serkan Cıva kimdir? Eskipazar Belediye Başkanı’nın hayatı](https://www.genclikgazetesi.com/serkan-civa-kimdir-eskipazar-belediye-baskani-hayati/) |
 | 07.40 | [Özel’den af çağrısı: “Toplumsal mutabakat” şartı ve 2027 seçimi](https://www.genclikgazetesi.com/ozgur-ozel-af-cagrisi-toplumsal-mutabakat-2027-secim/) |
