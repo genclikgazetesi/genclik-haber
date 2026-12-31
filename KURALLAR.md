@@ -195,6 +195,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 
 ### Pexels'ten gözle seçilenler (numarayla: `"gorsel": {"pexels_id": [35790726], "alt": "...", "aciklama": "Temsilî fotoğraf."}`)
 `pexels` (arama) YASAK: doğum yardımı haberine yetişkin ayakları olan fotoğraf getirdi (24 Aralık 2026); ekle.py kabul etmez. Yalnız numara kullan. Listede olmayan numara YAZMA; numara uydurulmaz. Aynı numara 30 gün içinde ikinci kez kullanılmaz (bkz. TEKRAR YOK).
+- Tarım, sera, kırsal yatırım (Yalova’da seralar ve tarlalar, drone çekimi; tanım Pexels sayfasından): 19851402
 - Para, maaş, zam, ekonomi: 35790726, 35790727, 35790728, 35790730 (elde Türk lirası), 12944672 (bozuk para ve banknot)
 - Para, emekli (İstanbul’da çay bardağı yanında Türk madenî paraları; tanım Pexels sayfasından): 7314473
 - Saat, uyku, yaz saati (çalar saat): 19561331, 19909507
