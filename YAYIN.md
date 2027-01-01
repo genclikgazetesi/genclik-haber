@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 1 Ocak Cuma (18 haber)
+## 1 Ocak Cuma (20 haber)
 
 | Saat | Haber |
 |---|---|
+| 21.30 | ⏳ Şimşek’in 2027 beklentisine Yeni Parti’den itiraz |
+| 21.00 | ⏳ EFT, FAST ve havale ücretleri 2027: Bankalar en çok ne alabilir? |
 | 19.16 | [Beyaz et üretimi durdu mu? Bakanlık: Arzda daralma yok](https://www.genclikgazetesi.com/beyaz-et-uretimi-durdu-mu-bakanlik-aciklamasi/) |
 | 19.00 | [Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi?](https://www.genclikgazetesi.com/dosya-dort-gunluk-calisma-haftasi-turkiye/) |
 | 18.40 | [Sapanca Gölü’nde 3 yıl sonra su tahliyesi: Seviye 32,10 metre](https://www.genclikgazetesi.com/sapanca-golu-su-seviyesi-cark-deresi-tahliye/) |
