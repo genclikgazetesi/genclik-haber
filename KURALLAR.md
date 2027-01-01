@@ -229,6 +229,7 @@ Zamanlanmış çalışmalar fotoğrafı göremez; bu dosyalar tek tek bakılıp 
 - Engellilik, bakım (tekerlekli sandalyeyi tutan el, yüz yok): 7446613; 8415561 (tekerlekli sandalyeyi iten kişi; Sercan seçti, 25 Aralık 2026)
 - Nüfus, doğum oranı, çocuk parkı (boş salıncak, insan yok; sayfa açıklamasından seçildi): 34164757, 2928186 (yakın çekim salıncak 20140927 kullanma: telefonda ne olduğu seçilmiyor)
 - Doğum, bebek, aile yardımı (yalnız örgü patik, insan yok; sayfa açıklamasından seçildi): 12426614, 39462002
+- Muayene, sağlık ücreti (doktor masasında stetoskop, defter ve ilaç; insan yok; tanım Pexels sayfa başlığından): 5407237
 - İlaç, eczane: 37330388, 5452239, 3873149, 3873146, 7034131, 3873143
 - Trafik, ulaşım (İstanbul): 8619299, 6152378, 35209816, 29421730, 12695029, 13515500, 29957531
 - Polis, asayiş, operasyon: 12777394 (Türk polis aracı; adı geçen kişiye suç yükleyen haberde kullanma)

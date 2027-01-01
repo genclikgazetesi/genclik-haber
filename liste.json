@@ -331,7 +331,6 @@
 {"id": "2026-12-31-milli-piyango-yilbasi-cekilisi", "surum": 3},
 {"id": "2026-12-31-2026-en-cok-kazandiran-yatirim", "surum": 1},
 {"id": "2026-12-31-gelir-vergisi-dilimleri-2027", "surum": 1},
-{"id": "2026-12-22-mtv-2027-dogru-hesap", "surum": 3},
 {"id": "2026-12-26-pasaport-cikis-harci-2027", "surum": 3},
 {"id": "2026-12-27-imei-kayit-ucreti-2027", "surum": 3},
 {"id": "2026-12-26-kimlik-ehliyet-yenileme", "surum": 2},
@@ -358,5 +357,7 @@
 {"id": "2027-01-01-yasar-kemal-kimdir", "surum": 1},
 {"id": "2027-01-01-kitap-ince-memed", "surum": 1},
 {"id": "2027-01-01-galata-gazze-yuruyusu", "surum": 2},
-{"id": "2027-01-01-dosya-dort-gunluk-hafta", "surum": 1}
+{"id": "2027-01-01-dosya-dort-gunluk-hafta", "surum": 1},
+{"id": "2026-12-22-mtv-2027-dogru-hesap", "surum": 4},
+{"id": "2027-01-01-muayene-ucreti-katilim-payi-2027", "surum": 1}
 ]
