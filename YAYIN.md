@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 21.30 | ⏳ Şimşek’in 2027 beklentisine Yeni Parti’den itiraz |
-| 21.17 | ⏳ BOTAŞ işçi alımı 2027: 152 kadroya başvuru 4-8 Ocak’ta |
+| 21.30 | [Şimşek’in 2027 beklentisine Yeni Parti’den itiraz](https://www.genclikgazetesi.com/simsek-2027-enflasyon-beklentisi-yeni-parti-tepkisi/) |
+| 21.17 | [BOTAŞ işçi alımı 2027: 152 kadroya başvuru 4-8 Ocak’ta](https://www.genclikgazetesi.com/botas-isci-alimi-2027-152-daimi-isci-basvurusu/) |
 | 21.00 | [EFT, FAST ve havale ücretleri 2027: Bankalar en çok ne alabilir?](https://www.genclikgazetesi.com/eft-fast-havale-ucretleri-2027/) |
 | 19.16 | [Beyaz et üretimi durdu mu? Bakanlık: Arzda daralma yok](https://www.genclikgazetesi.com/beyaz-et-uretimi-durdu-mu-bakanlik-aciklamasi/) |
 | 19.00 | [Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi?](https://www.genclikgazetesi.com/dosya-dort-gunluk-calisma-haftasi-turkiye/) |
