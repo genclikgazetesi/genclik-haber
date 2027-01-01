@@ -54,7 +54,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 23.14 | [31 Aralık’ta okullar tatil mi? Kar arası verilen il ve ilçeler](https://www.genclikgazetesi.com/31-aralik-okullar-tatil-mi-kar-hakkari-kars-mus/) |
 | 21.30 | [Emekli zammında takvim: Teklif 4 Ocak’tan sonra Meclis’e gelecek](https://www.genclikgazetesi.com/emekli-zammi-teklifi-meclis-takvimi-en-dusuk-aylik/) |
 | 21.16 | [Yılbaşı gecesi kar yağacak mı? 31 Aralık hava durumu il il](https://www.genclikgazetesi.com/yilbasi-gecesi-kar-yagacak-mi-31-aralik-hava-durumu/) |
-| 21.00 | [Motorine indirim: Litre fiyatı 3,26 TL düşecek, il il yeni tutar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
+| 21.00 | [Motorin fiyatı 1 Ocak 2027: İndirim sonrası il il yeni tutarlar](https://www.genclikgazetesi.com/motorine-indirim-31-aralik-2026-il-il-motorin-fiyati/) |
 | 19.18 | [Ediz Gürel kimdir? Dünya ikincisi olan genç büyükusta](https://www.genclikgazetesi.com/ediz-gurel-kimdir-satranc-buyukustasi-hayati/) |
 | 19.16 | [Somali’deki F-16’lar geri çekildi mi? DMM’den yalanlama](https://www.genclikgazetesi.com/somali-f16-geri-cekildi-mi-dmm-aciklamasi/) |
 | 18.40 | [Ara transfer dönemi 2027 ne zaman başlıyor, ne zaman bitiyor?](https://www.genclikgazetesi.com/ara-transfer-donemi-2027-ne-zaman-basliyor-bitiyor/) |
