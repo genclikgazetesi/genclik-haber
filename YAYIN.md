@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 19.00 | ⏳ Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi? |
-| 17.18 | ⏳ 2027 muayene ücreti ne kadar? Hastane ve reçete tutarları |
+| 17.18 | [2027 muayene ücreti ne kadar? Hastane ve reçete tutarları](https://www.genclikgazetesi.com/2027-muayene-ucreti-katilim-payi-recete-ne-kadar/) |
 | 15.00 | [Ocak 2027 kira artış oranı ne zaman belli olacak? Tahmin yüzde 31](https://www.genclikgazetesi.com/ocak-2027-kira-artis-orani-ne-zaman-aciklanacak-tahmin/) |
 | 14.45 | [İnce Memed: Yaşar Kemal’in dağa çıkardığı adalet arayışı](https://www.genclikgazetesi.com/ince-memed-yasar-kemal-kitap-incelemesi/) |
 | 14.35 | [Yaşar Kemal kimdir? Çukurova’dan dünya edebiyatına](https://www.genclikgazetesi.com/yasar-kemal-kimdir-hayati-romanlari-odulleri/) |
