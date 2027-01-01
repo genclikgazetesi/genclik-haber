@@ -2,6 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 1 Ocak Cuma (2 haber)
+
+| Saat | Haber |
+|---|---|
+| 07.30 | ⏳ Hafta sonu hava durumu: 1-3 Ocak’ta yağış batı kıyılarında |
+| 07.01 | ⏳ Kademeli emeklilik gündemde mi? AK Parti’den yanıt ve zam takvimi |
+
 ## 31 Aralık Perşembe (27 haber)
 
 | Saat | Haber |
@@ -205,35 +212,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 07.40 | [13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli?](https://www.genclikgazetesi.com/13-yargi-paketi-meclis-af-infaz-nafaka-son-durum/) |
 | 07.03 | [İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek?](https://www.genclikgazetesi.com/izmir-kentsel-donusum-destegi-2027-hibe-kredi-sartlari/) |
 | 07.03 | [Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti](https://www.genclikgazetesi.com/mersin-camliyayla-soba-zehirlenmesi-4-can-kaybi/) |
-
-## 25 Aralık Cuma (24 haber)
-
-| Saat | Haber |
-|---|---|
-| 21.30 | [WhatsApp 1 Ocak’ta hangi telefonlarda çalışmayacak? Güncel sınır](https://www.genclikgazetesi.com/whatsapp-1-ocak-2027-hangi-telefonlarda-calismayacak/) |
-| 21.03 | [Hafta sonu hava nasıl olacak? Üç ile sarı kod, batıda sağanak](https://www.genclikgazetesi.com/hafta-sonu-hava-nasil-olacak-26-27-aralik-sari-kod/) |
-| 20.54 | [Covid-19 yeniden yükselişte: DSÖ’den PJ.2.1 ve aşı açıklaması](https://www.genclikgazetesi.com/dunyada-covid-19-vakalari-yukseliste-pj-2-1-varyanti/) |
-| 20.02 | [Dosya: Büyük servetler paylaşılsaydı açlık biter miydi?](https://www.genclikgazetesi.com/dosya-servet-paylasilsaydi-aclik-biter-miydi/) |
-| 18.51 | [Kemençe sanatçısı Gündüz, hakaretler üzerine konserini iptal etti](https://www.genclikgazetesi.com/elif-canfeza-gunduz-konser-iptali/) |
-| 18.40 | [Dövize vergi gelecek mi? Şimşek’in yanıtı ve bugünkü kesintiler](https://www.genclikgazetesi.com/dovize-vergi-gelecek-mi-simsek-doviz-hesabi-stopaj/) |
-| 18.00 | [Takside kartla ödemede komisyon yasak mı? Mali cihaz süresi uzadı](https://www.genclikgazetesi.com/takside-kartla-odeme-komisyon-taksi-mali-cihaz-31-aralik/) |
-| 15.56 | [Herkes engelli adayı: Dünyada ve Türkiye’de engellilik dosyası](https://www.genclikgazetesi.com/herkes-engelli-adayi-dunyada-turkiyede-engellilik-dosyasi/) |
-| 15.40 | [İkinci el araçta gizli ayıp: Yargıtay’dan iki yıl sınırı kararı](https://www.genclikgazetesi.com/ikinci-el-aracta-gizli-ayip-yargitay-karari-iki-yil/) |
-| 15.39 | [Harry Potter dizisi yayınlandı: Bölüm takvimi ve ilk eleştiriler](https://www.genclikgazetesi.com/harry-potter-dizisi-yayinlandi-bolum-takvimi-hbo-max/) |
-| 15.36 | [Soma Termik Santrali işçileri Ankara’da: 1 milyar lira alacak](https://www.genclikgazetesi.com/soma-termik-santrali-iscileri-ankara-torku-alacak/) |
-| 14.56 | [Saraybosna’da restoran yangını: 2 Türk vatandaşı hayatını kaybetti](https://www.genclikgazetesi.com/saraybosna-restoran-yangini-iki-turk-vatandasi/) |
-| 14.47 | [Uğultulu Tepeler: Emily Brontë’nin tek romanı neden eskimiyor?](https://www.genclikgazetesi.com/ugultulu-tepeler-emily-bronte-kitap-incelemesi/) |
-| 13.12 | [Bisiklet Hırsızları: Bir babanın onuru ve savaş sonrası Roma](https://www.genclikgazetesi.com/bisiklet-hirsizlari-de-sica-film-incelemesi/) |
-| 12.40 | [SGK 66 ilacı daha ödeyecek: Kanser ve diyabet ilaçları listede](https://www.genclikgazetesi.com/sgk-66-ilac-geri-odeme-listesi-kanser-diyabet/) |
-| 12.00 | [Fon ödemeleri ne zaman bitecek? 46 bin yatırımcı bekliyor](https://www.genclikgazetesi.com/fon-odemeleri-ne-zaman-46-bin-yatirimci-simsek/) |
-| 10.29 | [Gençler, kolay para ve ahlak: Dijital çağda mahremiyetin bedeli](https://www.genclikgazetesi.com/genclik-ahlak-mahremiyet-kolay-para-dosyasi/) |
-| 09.47 | [Yapay zekâ işimizi alacak mı? Doğuşundan 2030’a kapsamlı dosya](https://www.genclikgazetesi.com/yapay-zeka-dosyasi-isler-riskler-tarihi-gelecegi/) |
-| 09.40 | [Türkiye Kupası son 16 eşleşmeleri belli oldu: Kim kiminle oynayacak?](https://www.genclikgazetesi.com/turkiye-kupasi-son-16-kura-cekimi-torbalar-rakipler/) |
-| 09.00 | [Yarıyıl tatili ertelenecek mi? Bakan Tekin: Takvimde değişiklik yok](https://www.genclikgazetesi.com/yariyil-tatili-ertelenecek-mi-ramazan-2027/) |
-| 09.00 | [Doğru CV hazırlama rehberi: İşverenler özgeçmişte neye bakıyor?](https://www.genclikgazetesi.com/dogru-cv-hazirlama-rehberi-ozgecmis-nasil-yazilir/) |
-| 07.40 | [Tüketici hakem heyeti sınırı 2027’de 237 bin lira: Nasıl başvurulur?](https://www.genclikgazetesi.com/tuketici-hakem-heyeti-siniri-2027-nasil-basvurulur/) |
-| 07.23 | [AFAD’da deprem ve müdahale genel müdürleri görevden alındı](https://www.genclikgazetesi.com/afad-gorevden-alma-orhan-tatar/) |
-| 07.00 | [İkinci el araçta 6 ay kuralı değişti: Süre 4 ay, kilometre şartı yok](https://www.genclikgazetesi.com/ikinci-el-arac-6-ay-6-bin-km-kurali-4-aya-indi/) |
 
 ## Her gün yeni haber ne zaman gelir?
 
