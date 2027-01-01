@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 1 Ocak Cuma (10 haber)
+## 1 Ocak Cuma (11 haber)
 
 | Saat | Haber |
 |---|---|
+| 15.00 | ⏳ Ocak 2027 kira artış oranı ne zaman belli olacak? Tahmin yüzde 31 |
 | 14.00 | ⏳ Partilere Hazine yardımı 2027: Hangi parti kaç lira alacak? |
 | 13.15 | [Yemek parası 2027: Günlük vergisiz tutar 418 TL oldu](https://www.genclikgazetesi.com/yemek-parasi-2027-gunluk-418-tl/) |
 | 13.00 | [Pather Panchali: Satyajit Ray’in bir köy evinden açtığı dünya](https://www.genclikgazetesi.com/pather-panchali-satyajit-ray-film-incelemesi/) |
