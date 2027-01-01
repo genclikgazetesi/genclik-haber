@@ -326,7 +326,6 @@
 {"id": "2026-12-29-istanbul-yilbasi-tedbirleri", "surum": 2},
 {"id": "2026-12-31-trafige-kapatilacak-yollar", "surum": 1},
 {"id": "2026-12-31-yilbasi-aksami-tv-yayin-akisi", "surum": 2},
-{"id": "2026-12-31-erzurum-tortum-tur-otobusu-kazasi", "surum": 6},
 {"id": "2026-12-31-mevduat-guvencesi-2027", "surum": 1},
 {"id": "2026-12-31-kult-parazit", "surum": 2},
 {"id": "2026-12-31-kult-oldboy", "surum": 3},
@@ -345,5 +344,7 @@
 {"id": "2026-12-31-ozel-af-cagrisi", "surum": 2},
 {"id": "2026-12-30-s400-turkiyeden-ayrildi", "surum": 2},
 {"id": "2026-12-31-milli-piyango-sonuclari", "surum": 13},
-{"id": "2027-01-01-kademeli-emeklilik-gundemde-mi", "surum": 1}
+{"id": "2027-01-01-kademeli-emeklilik-gundemde-mi", "surum": 1},
+{"id": "2027-01-01-hafta-sonu-hava-durumu", "surum": 1},
+{"id": "2026-12-31-erzurum-tortum-tur-otobusu-kazasi", "surum": 7}
 ]
