@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 1 Ocak Cuma (21 haber)
+## 1 Ocak Cuma (22 haber)
 
 | Saat | Haber |
 |---|---|
+| 23.16 | ⏳ Tapuda güvenli ödeme zorunlu oldu: Ev satışında para nasıl ödenecek? |
 | 21.30 | [Şimşek’in 2027 beklentisine Yeni Parti’den itiraz](https://www.genclikgazetesi.com/simsek-2027-enflasyon-beklentisi-yeni-parti-tepkisi/) |
 | 21.17 | [BOTAŞ işçi alımı 2027: 152 kadroya başvuru 4-8 Ocak’ta](https://www.genclikgazetesi.com/botas-isci-alimi-2027-152-daimi-isci-basvurusu/) |
 | 21.00 | [EFT, FAST ve havale ücretleri 2027: Bankalar en çok ne alabilir?](https://www.genclikgazetesi.com/eft-fast-havale-ucretleri-2027/) |
