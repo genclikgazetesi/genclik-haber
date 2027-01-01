@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 19.16 | ⏳ Beyaz et üretimi durdu mu? Bakanlık: Arzda daralma yok |
+| 19.16 | [Beyaz et üretimi durdu mu? Bakanlık: Arzda daralma yok](https://www.genclikgazetesi.com/beyaz-et-uretimi-durdu-mu-bakanlik-aciklamasi/) |
 | 19.00 | [Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi?](https://www.genclikgazetesi.com/dosya-dort-gunluk-calisma-haftasi-turkiye/) |
 | 18.40 | [Sapanca Gölü’nde 3 yıl sonra su tahliyesi: Seviye 32,10 metre](https://www.genclikgazetesi.com/sapanca-golu-su-seviyesi-cark-deresi-tahliye/) |
 | 18.00 | [Süper Kupa 2027 maç programı: Yarı finaller ve final ne zaman?](https://www.genclikgazetesi.com/super-kupa-2027-mac-programi-final-ne-zaman/) |
