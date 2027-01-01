@@ -2,12 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 1 Ocak Cuma (20 haber)
+## 1 Ocak Cuma (21 haber)
 
 | Saat | Haber |
 |---|---|
 | 21.30 | ⏳ Şimşek’in 2027 beklentisine Yeni Parti’den itiraz |
-| 21.00 | ⏳ EFT, FAST ve havale ücretleri 2027: Bankalar en çok ne alabilir? |
+| 21.17 | ⏳ BOTAŞ işçi alımı 2027: 152 kadroya başvuru 4-8 Ocak’ta |
+| 21.00 | [EFT, FAST ve havale ücretleri 2027: Bankalar en çok ne alabilir?](https://www.genclikgazetesi.com/eft-fast-havale-ucretleri-2027/) |
 | 19.16 | [Beyaz et üretimi durdu mu? Bakanlık: Arzda daralma yok](https://www.genclikgazetesi.com/beyaz-et-uretimi-durdu-mu-bakanlik-aciklamasi/) |
 | 19.00 | [Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi?](https://www.genclikgazetesi.com/dosya-dort-gunluk-calisma-haftasi-turkiye/) |
 | 18.40 | [Sapanca Gölü’nde 3 yıl sonra su tahliyesi: Seviye 32,10 metre](https://www.genclikgazetesi.com/sapanca-golu-su-seviyesi-cark-deresi-tahliye/) |
@@ -24,7 +25,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.30 | [Reşat Nuri Güntekin eserleri kamu malı oldu: Neler serbest?](https://www.genclikgazetesi.com/resat-nuri-guntekin-eserleri-kamu-mali-2027/) |
 | 10.00 | [Galata Köprüsü’nde Gazze için yeni yıl sabahı buluşması](https://www.genclikgazetesi.com/galata-koprusu-gazze-yuruyusu-1-ocak-2027/) |
 | 09.30 | [Altın 1 Ocak 2027: Gram, çeyrek, gümüş, dolar ve euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-01-ocak-2027/) |
-| 07.30 | [Hafta sonu hava durumu: 1-3 Ocak’ta yağış batı kıyılarında](https://www.genclikgazetesi.com/hafta-sonu-hava-durumu-1-3-ocak-2027/) |
+| 07.30 | [Hafta sonu hava durumu: Ege kıyılarına sarı kodlu sağanak uyarısı](https://www.genclikgazetesi.com/hafta-sonu-hava-durumu-1-3-ocak-2027/) |
 | 07.01 | [Kademeli emeklilik gündemde mi? AK Parti’den yanıt ve zam takvimi](https://www.genclikgazetesi.com/kademeli-emeklilik-gundemde-mi-emekli-zammi-teklifi-2027/) |
 
 ## 31 Aralık Perşembe (27 haber)
@@ -203,7 +204,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 10.00 | [Özel güvenlik sınavı: Cevap anahtarı ve sonuçlar ne zaman?](https://www.genclikgazetesi.com/ozel-guvenlik-sinavi-124-donem-cevap-anahtari-sonuc-tarihi/) |
 | 08.28 | [Pendik’te patlama: Valilik 2 yaralı açıkladı, soruşturma başladı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
-| 06.59 | [Van Muradiye’de okullar 1 Ocak’a kadar tatil: Kararın ayrıntıları](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
+| 06.59 | [Van Muradiye’de okullar tatil: 4-8 Ocak’ta da ders yok](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
 
 ## 26 Aralık Cumartesi (21 haber)
 
