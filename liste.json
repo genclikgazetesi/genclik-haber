@@ -296,7 +296,6 @@
 {"id": "2026-12-30-satranc-spor-mu-tarihcesi", "surum": 3},
 {"id": "2026-12-27-magnus-carlsen-kimdir", "surum": 5},
 {"id": "2026-12-26-dunya-satranc-sampiyonasi-istanbul", "surum": 5},
-{"id": "2026-12-30-motorine-indirim", "surum": 2},
 {"id": "2026-12-30-alacabel-tuneli", "surum": 3},
 {"id": "2026-12-31-serkan-civa-kimdir", "surum": 1},
 {"id": "2026-12-31-sigara-otv-karari", "surum": 1},
@@ -352,5 +351,6 @@
 {"id": "2027-01-01-resat-nuri-kamu-mali", "surum": 1},
 {"id": "2027-01-01-karuna-banerjee-kimdir", "surum": 1},
 {"id": "2027-01-01-satyajit-ray-kimdir", "surum": 1},
-{"id": "2027-01-01-kult-pather-panchali", "surum": 1}
+{"id": "2027-01-01-kult-pather-panchali", "surum": 1},
+{"id": "2026-12-30-motorine-indirim", "surum": 3}
 ]
