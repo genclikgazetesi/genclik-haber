@@ -8,7 +8,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 |---|---|
 | 15.00 | ⏳ Ocak 2027 kira artış oranı ne zaman belli olacak? Tahmin yüzde 31 |
 | 14.45 | ⏳ İnce Memed: Yaşar Kemal’in dağa çıkardığı adalet arayışı |
-| 14.35 | ⏳ Yaşar Kemal kimdir? Çukurova’dan dünya edebiyatına |
+| 14.35 | [Yaşar Kemal kimdir? Çukurova’dan dünya edebiyatına](https://www.genclikgazetesi.com/yasar-kemal-kimdir-hayati-romanlari-odulleri/) |
 | 14.00 | [Partilere Hazine yardımı 2027: Hangi parti kaç lira alacak?](https://www.genclikgazetesi.com/partilere-hazine-yardimi-2027-hangi-parti-kac-lira/) |
 | 13.15 | [Yemek parası 2027: Günlük vergisiz tutar 418 TL oldu](https://www.genclikgazetesi.com/yemek-parasi-2027-gunluk-418-tl/) |
 | 13.00 | [Pather Panchali: Satyajit Ray’in bir köy evinden açtığı dünya](https://www.genclikgazetesi.com/pather-panchali-satyajit-ray-film-incelemesi/) |
