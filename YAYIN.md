@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 13.15 | ⏳ Yemek parası 2027: Günlük vergisiz tutar 418 TL oldu |
+| 13.15 | [Yemek parası 2027: Günlük vergisiz tutar 418 TL oldu](https://www.genclikgazetesi.com/yemek-parasi-2027-gunluk-418-tl/) |
 | 13.00 | [Pather Panchali: Satyajit Ray’in bir köy evinden açtığı dünya](https://www.genclikgazetesi.com/pather-panchali-satyajit-ray-film-incelemesi/) |
 | 12.50 | [Satyajit Ray kimdir? Hint sinemasını dünyaya açan yönetmen](https://www.genclikgazetesi.com/satyajit-ray-kimdir-hayati-filmleri-odulleri/) |
 | 12.50 | [Karuna Banerjee kimdir? Apu’nun annesi, Bengal’in yazan oyuncusu](https://www.genclikgazetesi.com/karuna-banerjee-kimdir-hayati-filmleri-yazilari/) |
