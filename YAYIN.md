@@ -7,7 +7,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | Saat | Haber |
 |---|---|
 | 10.30 | ⏳ Reşat Nuri Güntekin eserleri kamu malı oldu: Neler serbest? |
-| 10.00 | ⏳ Galata Köprüsü’nde Gazze için yeni yıl sabahı buluşması |
+| 10.00 | [Galata Köprüsü’nde Gazze için yeni yıl sabahı buluşması](https://www.genclikgazetesi.com/galata-koprusu-gazze-yuruyusu-1-ocak-2027/) |
 | 09.30 | [Altın 1 Ocak 2027: Gram, çeyrek, gümüş, dolar ve euro fiyatları](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-01-ocak-2027/) |
 | 07.30 | [Hafta sonu hava durumu: 1-3 Ocak’ta yağış batı kıyılarında](https://www.genclikgazetesi.com/hafta-sonu-hava-durumu-1-3-ocak-2027/) |
 | 07.01 | [Kademeli emeklilik gündemde mi? AK Parti’den yanıt ve zam takvimi](https://www.genclikgazetesi.com/kademeli-emeklilik-gundemde-mi-emekli-zammi-teklifi-2027/) |
