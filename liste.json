@@ -163,7 +163,6 @@
 {"id": "2026-12-27-avengers-doomsday-hasilat", "surum": 1},
 {"id": "2026-12-27-okullar-tatil-mi-28-aralik", "surum": 2},
 {"id": "2026-12-25-yariyil-tatili-ertelenecek-mi", "surum": 2},
-{"id": "2026-12-28-kademeli-emeklilik-teklifi", "surum": 1},
 {"id": "2026-12-28-trafik-cezalari-2027", "surum": 1},
 {"id": "2026-12-22-saglik-isci-alimi", "surum": 2},
 {"id": "2026-12-26-dosya-memur-sayisi", "surum": 3},
@@ -346,5 +345,6 @@
 {"id": "2026-12-31-milli-piyango-sonuclari", "surum": 13},
 {"id": "2027-01-01-kademeli-emeklilik-gundemde-mi", "surum": 1},
 {"id": "2027-01-01-hafta-sonu-hava-durumu", "surum": 1},
-{"id": "2026-12-31-erzurum-tortum-tur-otobusu-kazasi", "surum": 7}
+{"id": "2026-12-31-erzurum-tortum-tur-otobusu-kazasi", "surum": 7},
+{"id": "2026-12-28-kademeli-emeklilik-teklifi", "surum": 2}
 ]
