@@ -557,5 +557,53 @@
   "kaynak": "Netflix",
   "uyari_denetimi": "temiz",
   "atlanan": []
+ },
+ "satyajit-ray": {
+  "dosya": "Satyajit Ray in New York.jpg",
+  "sahibi": "Dinu Alam Newyork",
+  "lisans": "CC BY-SA 4.0",
+  "tarih": "1981-10-12",
+  "aciklama": "Satyajit Ray in New York captured by Dinu Alam",
+  "boyut": [
+   649,
+   980
+  ],
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Satyajit_Ray_in_New_York.jpg",
+  "kosul": "Creative Commons Attribution-Share Alike 4.0",
+  "kaynak": "Own work",
+  "uyari_denetimi": "temiz",
+  "atlanan": []
+ },
+ "pather-panchali-sahne": {
+  "dosya": "Publicity still from Pather Panchali.jpg",
+  "sahibi": "Satyajit Ray/Government of West Bengal",
+  "lisans": "Public domain",
+  "tarih": "1955",
+  "aciklama": "Karuna Bannerjee , Subir Banerjee , and Uma Dasgupta in Pather Panchali .",
+  "boyut": [
+   1893,
+   1440
+  ],
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Publicity_still_from_Pather_Panchali.jpg",
+  "kosul": "Public domain",
+  "kaynak": "https://www.moma.org/collection/works/301157",
+  "uyari_denetimi": "temiz",
+  "atlanan": []
+ },
+ "pather-panchali-apu": {
+  "dosya": "Subir Banerjee in Pather Panchali (2).jpg",
+  "sahibi": "Satyajit Ray Productions/Janus Films",
+  "lisans": "Public domain",
+  "tarih": "1955",
+  "aciklama": "Still of Subir Banerjee from Pather Panchali .",
+  "boyut": [
+   2048,
+   1477
+  ],
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Subir_Banerjee_in_Pather_Panchali_(2).jpg",
+  "kosul": "Public domain",
+  "kaynak": "https://www.sfmoma.org/event/pather-panchali/",
+  "uyari_denetimi": "temiz",
+  "atlanan": []
  }
 }
