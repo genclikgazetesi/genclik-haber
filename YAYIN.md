@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 1 Ocak Cuma (17 haber)
+## 1 Ocak Cuma (18 haber)
 
 | Saat | Haber |
 |---|---|
-| 19.00 | ⏳ Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi? |
+| 19.16 | ⏳ Beyaz et üretimi durdu mu? Bakanlık: Arzda daralma yok |
+| 19.00 | [Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi?](https://www.genclikgazetesi.com/dosya-dort-gunluk-calisma-haftasi-turkiye/) |
 | 18.40 | [Sapanca Gölü’nde 3 yıl sonra su tahliyesi: Seviye 32,10 metre](https://www.genclikgazetesi.com/sapanca-golu-su-seviyesi-cark-deresi-tahliye/) |
 | 18.00 | [Süper Kupa 2027 maç programı: Yarı finaller ve final ne zaman?](https://www.genclikgazetesi.com/super-kupa-2027-mac-programi-final-ne-zaman/) |
 | 17.18 | [2027 muayene ücreti ne kadar? Hastane ve reçete tutarları](https://www.genclikgazetesi.com/2027-muayene-ucreti-katilim-payi-recete-ne-kadar/) |
