@@ -2,11 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 1 Ocak Cuma (15 haber)
+## 1 Ocak Cuma (17 haber)
 
 | Saat | Haber |
 |---|---|
 | 19.00 | ⏳ Dosya: Dört günlük çalışma haftasında sorun gün mü, saat mi? |
+| 18.40 | ⏳ Sapanca Gölü’nde 3 yıl sonra su tahliyesi: Seviye 32,10 metre |
+| 18.00 | ⏳ Süper Kupa 2027 maç programı: Yarı finaller ve final ne zaman? |
 | 17.18 | [2027 muayene ücreti ne kadar? Hastane ve reçete tutarları](https://www.genclikgazetesi.com/2027-muayene-ucreti-katilim-payi-recete-ne-kadar/) |
 | 15.00 | [Ocak 2027 kira artış oranı ne zaman belli olacak? Tahmin yüzde 31](https://www.genclikgazetesi.com/ocak-2027-kira-artis-orani-ne-zaman-aciklanacak-tahmin/) |
 | 14.45 | [İnce Memed: Yaşar Kemal’in dağa çıkardığı adalet arayışı](https://www.genclikgazetesi.com/ince-memed-yasar-kemal-kitap-incelemesi/) |
