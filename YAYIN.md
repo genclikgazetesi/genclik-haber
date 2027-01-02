@@ -2,10 +2,11 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 2 Ocak Cumartesi (4 haber)
+## 2 Ocak Cumartesi (5 haber)
 
 | Saat | Haber |
 |---|---|
+| 10.02 | ⏳ Ticari borçta geç ödeme faizi 2027’de yüzde 41: Ne kadar eder? |
 | 09.30 | [Altın 2 Ocak 2027: Gram, çeyrek altın, gümüş, dolar ve euro kaç TL?](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-02-ocak-2027/) |
 | 07.40 | [2027 parti kongreleri: MHP, CHP ve DEM Parti’de takvim ne?](https://www.genclikgazetesi.com/2027-parti-kongreleri-mhp-chp-dem-parti-takvimi/) |
 | 07.01 | [Uçuşlar iptal mi? Erbil ve Şam uçakları İstanbul’a geri döndü](https://www.genclikgazetesi.com/erbil-sam-ucuslari-geri-dondu-hava-sahasi-2-ocak-2027/) |
