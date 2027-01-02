@@ -2,6 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
+## 2 Ocak Cumartesi (1 haber)
+
+| Saat | Haber |
+|---|---|
+| 03.33 | ⏳ ABD ve İsrail İran’a yeniden saldırdı: Tahran füzeyle karşılık verdi |
+
 ## 1 Ocak Cuma (22 haber)
 
 | Saat | Haber |
@@ -206,32 +212,6 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 08.28 | [Pendik’te patlama: Valilik 2 yaralı açıkladı, soruşturma başladı](https://www.genclikgazetesi.com/pendik-patlama-bina-kismen-coktu-yaralilar/) |
 | 07.00 | [Yılbaşı sofrası kaça kuruluyor? 4 bin ile 14 bin lira arasındaki fark](https://www.genclikgazetesi.com/yilbasi-sofrasi-maliyeti-2027-hindi-fiyati/) |
 | 06.59 | [Van Muradiye’de okullar tatil: 4-8 Ocak’ta da ders yok](https://www.genclikgazetesi.com/van-muradiye-deprem-okullar-tatil-ercis/) |
-
-## 26 Aralık Cumartesi (21 haber)
-
-| Saat | Haber |
-|---|---|
-| 23.08 | [Dosya: ABD Küba’dan ne istiyor? 1898’den bugüne iki ülke](https://www.genclikgazetesi.com/abd-kubadan-ne-istiyor-abd-kuba-iliskileri-tarihi-dosyasi/) |
-| 21.39 | [Elazığ’da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı](https://www.genclikgazetesi.com/elazig-sinifa-silah-iddiasi-ogretmen-aciga-alindi/) |
-| 21.30 | [Sahte içki nasıl anlaşılır? Belirtiler 24 saat gecikebiliyor](https://www.genclikgazetesi.com/sahte-icki-nasil-anlasilir-metil-alkol-belirtileri/) |
-| 21.11 | [Dosya: Spinoza’nın felsefesi, kaynakları, karşıtları ve kitapları](https://www.genclikgazetesi.com/spinoza-felsefesi-dosyasi-kitaplari-filmleri/) |
-| 21.00 | [Pasaport ve ehliyet harcı 2027 belli oldu: 10 yıllık 18.869 lira](https://www.genclikgazetesi.com/pasaport-harci-2027-yurt-disi-cikis-harci-ne-kadar/) |
-| 18.40 | [Kimlik ve ehliyet yenileme: 487 bin belgenin süresi yıl sonu doluyor](https://www.genclikgazetesi.com/kimlik-ehliyet-yenileme-31-aralik-son-gun-ucret-2027/) |
-| 18.26 | [12 Kızgın Adam: Çoğunluğa karşı tek bir oyun hikâyesi](https://www.genclikgazetesi.com/12-kizgin-adam-sidney-lumet-film-incelemesi/) |
-| 18.00 | [Sağlık Bakanlığı 29 bin personel alımı: Tercihler başladı](https://www.genclikgazetesi.com/saglik-bakanligi-29-bin-61-personel-alimi-basvuru-ne-zaman/) |
-| 16.57 | [Dosya: Hippiler kimdi, ne istediler, Türkiye’den nasıl geçtiler?](https://www.genclikgazetesi.com/dosya-hippi-kulturu-dunyada-ve-turkiyede-hippiler/) |
-| 16.21 | [Dosya: Türkiye’de kaç memur var, maaşları ekonomiye neye mal oluyor?](https://www.genclikgazetesi.com/dosya-turkiyede-kac-memur-var-maas-yuku/) |
-| 15.14 | [İzmir kimin kalesi? Erdoğan’ın sözleri ve 1950’den bugüne sandık](https://www.genclikgazetesi.com/izmir-kimin-kalesi-erdogan-kadifekale-secim-gecmisi/) |
-| 14.45 | [Kürk Mantolu Madonna: Yetmiş yıl sonra çok satan roman](https://www.genclikgazetesi.com/kurk-mantolu-madonna-sabahattin-ali-kitap-incelemesi/) |
-| 14.00 | [Yeni plaka dönemi 1 Ocak’ta başlıyor: Eski plakalar değişecek mi?](https://www.genclikgazetesi.com/yeni-plaka-2027-eski-plakalar-degisecek-mi-karekod/) |
-| 13.57 | [Uludağ’da telesiyej arızası: Mahsur kalan 64 kişinin tamamı kurtarıldı](https://www.genclikgazetesi.com/uludag-telesiyej-arizasi-mahsur-kalanlar-son-durum/) |
-| 13.00 | [Tokyo Hikâyesi: Ozu’nun kapısı açık bıraktığı ev](https://www.genclikgazetesi.com/tokyo-hikayesi-ozu-film-incelemesi/) |
-| 12.23 | [Rekabet Kurumu’ndan 27 restoran ve kahve zincirine soruşturma](https://www.genclikgazetesi.com/rekabet-kurumu-27-restoran-kahve-zinciri-sorusturma/) |
-| 10.30 | [2027’de dava açmak kaç lira? Gider avansı ve bilirkişi ücretleri](https://www.genclikgazetesi.com/2027-dava-masrafi-gider-avansi-bilirkisi-tanik-ucreti/) |
-| 10.01 | [Dünya Satranç Şampiyonası İstanbul: Carlsen şampiyon, Gürel ikinci](https://www.genclikgazetesi.com/dunya-satranc-sampiyonasi-istanbul-2026-program-carlsen/) |
-| 07.40 | [13. Yargı Paketi Meclis yolunda: Af ve nafakada neler belli?](https://www.genclikgazetesi.com/13-yargi-paketi-meclis-af-infaz-nafaka-son-durum/) |
-| 07.03 | [İzmir kentsel dönüşüm desteği 1,75 milyon lira: Kimler alabilecek?](https://www.genclikgazetesi.com/izmir-kentsel-donusum-destegi-2027-hibe-kredi-sartlari/) |
-| 07.03 | [Mersin’de soba zehirlenmesi: Aynı aileden 4 kişi hayatını kaybetti](https://www.genclikgazetesi.com/mersin-camliyayla-soba-zehirlenmesi-4-can-kaybi/) |
 
 ## Her gün yeni haber ne zaman gelir?
 
