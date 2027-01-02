@@ -1,26 +1,26 @@
 {
     "maas": {
-        "yil": 2026,
-        "brut": 33030,
-        "tavan": 297270,
+        "yil": 2027,
+        "brut": 42966,
+        "tavan": 386694,
         "sgk": 0.14,
         "issizlik": 0.01,
         "damga": 0.00759,
         "dilim": [
             [
-                190000,
+                240000,
                 0.15
             ],
             [
-                400000,
+                500000,
                 0.2
             ],
             [
-                1500000,
+                1900000,
                 0.27
             ],
             [
-                5300000,
+                6700000,
                 0.35
             ],
             [
@@ -38,8 +38,8 @@
             "id": "yilbasi",
             "ad": "Yılbaşı",
             "ek": "Yılbaşına",
-            "tarih": "2027-01-01",
-            "not": "1 Ocak 2027 Cuma, resmî tatil."
+            "tarih": "2028-01-01",
+            "not": "1 Ocak 2028 Cumartesi, resmî tatil."
         },
         {
             "id": "yariyil",
