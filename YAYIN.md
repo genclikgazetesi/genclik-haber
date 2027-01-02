@@ -6,8 +6,8 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 14.45 | ⏳ 1984: Orwell’in geçmişi silen iktidarı anlatan romanı |
-| 14.35 | ⏳ George Orwell kimdir? Sömürge polisliğinden 1984’e |
+| 14.45 | [1984: Orwell’in geçmişi silen iktidarı anlatan romanı](https://www.genclikgazetesi.com/1984-george-orwell-kitap-incelemesi/) |
+| 14.35 | [George Orwell kimdir? Sömürge polisliğinden 1984’e](https://www.genclikgazetesi.com/george-orwell-kimdir-hayati-romanlari/) |
 | 14.00 | [Motorine zam mı geliyor? 5 Ocak için 1,66 TL beklentisi](https://www.genclikgazetesi.com/motorine-zam-5-ocak-2027-beklentisi/) |
 | 13.29 | [Dosya: ABD-İsrail ile İran savaşı neden çıktı, neden sürüyor?](https://www.genclikgazetesi.com/dosya-abd-israil-iran-savasi-neden-cikti/) |
 | 13.00 | [Yurttaş Kane: Bir gazete patronunun ardında kalan tek sözcük](https://www.genclikgazetesi.com/yurttas-kane-orson-welles-film-incelemesi/) |
@@ -17,7 +17,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 | 09.30 | [Altın 2 Ocak 2027: Gram, çeyrek altın, gümüş, dolar ve euro kaç TL?](https://www.genclikgazetesi.com/altin-gumus-dolar-euro-fiyatlari-02-ocak-2027/) |
 | 07.40 | [2027 parti kongreleri: MHP, CHP ve DEM Parti’de takvim ne?](https://www.genclikgazetesi.com/2027-parti-kongreleri-mhp-chp-dem-parti-takvimi/) |
 | 07.01 | [Uçuşlar iptal mi? Erbil ve Şam uçakları İstanbul’a geri döndü](https://www.genclikgazetesi.com/erbil-sam-ucuslari-geri-dondu-hava-sahasi-2-ocak-2027/) |
-| 03.33 | [İran’a saldırı: İsrail, Hamaney’i hedef aldığını açıkladı](https://www.genclikgazetesi.com/abd-israil-iran-saldirisi-2-ocak-2027/) |
+| 03.33 | [İran’a saldırı: Arakçi’den “Hamaney hayatta” mesajı aktarıldı](https://www.genclikgazetesi.com/abd-israil-iran-saldirisi-2-ocak-2027/) |
 
 ## 1 Ocak Cuma (22 haber)
 
