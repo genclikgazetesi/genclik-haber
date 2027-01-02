@@ -2,11 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 2 Ocak Cumartesi (9 haber)
+## 2 Ocak Cumartesi (10 haber)
 
 | Saat | Haber |
 |---|---|
-| 13.29 | ⏳ Dosya: ABD-İsrail ile İran savaşı neden çıktı, neden sürüyor? |
+| 14.00 | ⏳ Motorine zam mı geliyor? 5 Ocak için 1,66 TL beklentisi |
+| 13.29 | [Dosya: ABD-İsrail ile İran savaşı neden çıktı, neden sürüyor?](https://www.genclikgazetesi.com/dosya-abd-israil-iran-savasi-neden-cikti/) |
 | 13.00 | [Yurttaş Kane: Bir gazete patronunun ardında kalan tek sözcük](https://www.genclikgazetesi.com/yurttas-kane-orson-welles-film-incelemesi/) |
 | 12.50 | [Orson Welles kimdir? Radyodan Yurttaş Kane’e uzanan hayatı](https://www.genclikgazetesi.com/orson-welles-kimdir-hayati-filmleri-odulleri/) |
 | 12.50 | [Joseph Cotten kimdir? Yurttaş Kane’den Üçüncü Adam’a](https://www.genclikgazetesi.com/joseph-cotten-kimdir-hayati-filmleri-odulleri/) |
