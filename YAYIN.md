@@ -6,7 +6,7 @@ Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oyn
 
 | Saat | Haber |
 |---|---|
-| 07.40 | ⏳ 2027 parti kongreleri: MHP, CHP ve DEM Parti’de takvim ne? |
+| 07.40 | [2027 parti kongreleri: MHP, CHP ve DEM Parti’de takvim ne?](https://www.genclikgazetesi.com/2027-parti-kongreleri-mhp-chp-dem-parti-takvimi/) |
 | 07.01 | [Uçuşlar iptal mi? Erbil ve Şam uçakları İstanbul’a geri döndü](https://www.genclikgazetesi.com/erbil-sam-ucuslari-geri-dondu-hava-sahasi-2-ocak-2027/) |
 | 03.33 | [ABD ve İsrail İran’a saldırdı: Fordo hedefte, Tahran füzeyle yanıtladı](https://www.genclikgazetesi.com/abd-israil-iran-saldirisi-2-ocak-2027/) |
 
