@@ -2,11 +2,13 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 2 Ocak Cumartesi (10 haber)
+## 2 Ocak Cumartesi (12 haber)
 
 | Saat | Haber |
 |---|---|
-| 14.00 | ⏳ Motorine zam mı geliyor? 5 Ocak için 1,66 TL beklentisi |
+| 14.45 | ⏳ 1984: Orwell’in geçmişi silen iktidarı anlatan romanı |
+| 14.35 | ⏳ George Orwell kimdir? Sömürge polisliğinden 1984’e |
+| 14.00 | [Motorine zam mı geliyor? 5 Ocak için 1,66 TL beklentisi](https://www.genclikgazetesi.com/motorine-zam-5-ocak-2027-beklentisi/) |
 | 13.29 | [Dosya: ABD-İsrail ile İran savaşı neden çıktı, neden sürüyor?](https://www.genclikgazetesi.com/dosya-abd-israil-iran-savasi-neden-cikti/) |
 | 13.00 | [Yurttaş Kane: Bir gazete patronunun ardında kalan tek sözcük](https://www.genclikgazetesi.com/yurttas-kane-orson-welles-film-incelemesi/) |
 | 12.50 | [Orson Welles kimdir? Radyodan Yurttaş Kane’e uzanan hayatı](https://www.genclikgazetesi.com/orson-welles-kimdir-hayati-filmleri-odulleri/) |
