@@ -2,10 +2,12 @@
 
 Yeniden eskiye son 7 gün. Saatler yaklaşıktır, haber siteye 10-15 dakika oynayabilir. ⏳ işareti, haberin hazır olduğunu ve saatini beklediğini gösterir.
 
-## 2 Ocak Cumartesi (1 haber)
+## 2 Ocak Cumartesi (3 haber)
 
 | Saat | Haber |
 |---|---|
+| 07.40 | ⏳ 2027 parti kongreleri: MHP, CHP ve DEM Parti’de takvim ne? |
+| 07.01 | ⏳ Uçuşlar iptal mi? Erbil ve Şam uçakları İstanbul’a geri döndü |
 | 03.33 | [ABD ve İsrail İran’a yeniden saldırdı: Tahran füzeyle karşılık verdi](https://www.genclikgazetesi.com/abd-israil-iran-saldirisi-2-ocak-2027/) |
 
 ## 1 Ocak Cuma (22 haber)
